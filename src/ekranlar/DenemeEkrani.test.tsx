@@ -99,3 +99,52 @@ test('görselli soruda resim gösterilir', () => {
   render(<DenemeEkrani deneme={d} harita={gorselli} onDegis={() => {}} onBitir={() => {}} simdi={() => 0} />);
   expect(screen.getByRole('img', { name: 'Soru görseli' }).getAttribute('src')).toBe('gorseller/isaret-dur.svg');
 });
+
+test('onay kapatılınca odak "Sınavı Bitir" düğmesine döner', () => {
+  kur();
+  const dugme = screen.getByRole('button', { name: 'Sınavı Bitir' });
+  dugme.focus();
+  fireEvent.click(dugme);
+  expect(screen.getByRole('dialog').contains(document.activeElement)).toBe(true);
+  fireEvent.keyDown(document, { key: 'Escape' });
+  expect(screen.queryByRole('dialog')).toBeNull();
+  expect(document.activeElement).toBe(dugme);
+});
+test('onay kutusunda Tab odağı kutunun içinde tutar', () => {
+  kur();
+  fireEvent.click(screen.getByRole('button', { name: 'Sınavı Bitir' }));
+  const ilk = screen.getByRole('button', { name: 'Devam et' });
+  const son = screen.getByRole('button', { name: 'Bitir' });
+  son.focus();
+  fireEvent.keyDown(document, { key: 'Tab' });
+  expect(document.activeElement).toBe(ilk);
+  fireEvent.keyDown(document, { key: 'Tab', shiftKey: true });
+  expect(document.activeElement).toBe(son);
+});
+test('onay kutusu açıklamasıyla ilişkilendirilir', () => {
+  kur();
+  fireEvent.click(screen.getByRole('button', { name: 'Sınavı Bitir' }));
+  const kutu = screen.getByRole('dialog');
+  expect(document.getElementById(kutu.getAttribute('aria-describedby')!)!.textContent).toContain('50 soru boş');
+});
+test('soru değişince odak yeni soruya taşınır', () => {
+  kur();
+  fireEvent.click(screen.getByRole('button', { name: /^Soru 17/ }));
+  expect(document.activeElement).toBe(screen.getByRole('region', { name: 'Soru 17' }));
+});
+test('seçili şık ve cevaplanmış gezgin hücresi renkten bağımsız işaret taşır', () => {
+  const d = denemeOlustur(banka, 0);
+  kur({ ...d, cevaplar: d.cevaplar.map((c, i) => (i === 0 ? 2 : c)) });
+  expect(sik('C').closest('label')!.textContent).toContain('✓');
+  expect(sik('A').closest('label')!.textContent).not.toContain('✓');
+  expect(screen.getByRole('button', { name: 'Soru 1, cevaplandı' }).textContent).toContain('✓');
+  expect(screen.getByRole('button', { name: 'Soru 2, boş' }).textContent).not.toContain('✓');
+});
+test('son 5 dakikada süre göstergesi yazıyla da uyarır', () => {
+  kur(denemeOlustur(banka, 0), () => 2_500_000);
+  expect(screen.getByRole('timer').textContent).toContain('Son 5 dk');
+});
+test('5 dakikadan fazla varken süre uyarısı yoktur', () => {
+  kur();
+  expect(screen.getByRole('timer').textContent).not.toContain('Son 5 dk');
+});

@@ -1,10 +1,13 @@
 import type { AktifDeneme, DenemeKaydi } from '../types';
-import { KONU_SIRASI, SORU_SAYISI } from './kurallar';
+import { KONU_SIRASI, SORU_PUANI, SORU_SAYISI, SURE_MS } from './kurallar';
 
 export const ANAHTAR_AKTIF = 'ehliyet.aktifDeneme.v1';
 export const ANAHTAR_GECMIS = 'ehliyet.gecmis.v1';
 
 const sayi = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
+/** Date ile gösterilebilir zaman damgası */
+const zaman = (v: unknown): v is number => sayi(v) && Math.abs(v) <= 8.64e15;
+const adet = (v: unknown, azami: number): v is number => sayi(v) && Number.isInteger(v) && v >= 0 && v <= azami;
 const nesne = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
 
 function soruVeCevaplarGecerli(v: Record<string, unknown>): boolean {
@@ -15,14 +18,15 @@ function soruVeCevaplarGecerli(v: Record<string, unknown>): boolean {
 }
 
 function aktifMi(v: unknown): v is AktifDeneme {
-  return nesne(v) && typeof v.id === 'string' && sayi(v.baslangic) && sayi(v.bitis) && soruVeCevaplarGecerli(v);
+  return nesne(v) && typeof v.id === 'string' && zaman(v.baslangic) && zaman(v.bitis) && soruVeCevaplarGecerli(v);
 }
 
 function kayitMi(v: unknown): v is DenemeKaydi {
   return nesne(v) && typeof v.id === 'string' && soruVeCevaplarGecerli(v)
-    && [v.tarih, v.sureSn, v.dogru, v.yanlis, v.bos, v.puan].every(sayi)
+    && zaman(v.tarih) && adet(v.sureSn, SURE_MS / 1000)
+    && [v.dogru, v.yanlis, v.bos].every(n => adet(n, SORU_SAYISI)) && adet(v.puan, SORU_SAYISI * SORU_PUANI)
     && typeof v.gecti === 'boolean'
-    && nesne(v.konuDogru) && KONU_SIRASI.every(k => sayi((v.konuDogru as Record<string, unknown>)[k]));
+    && nesne(v.konuDogru) && KONU_SIRASI.every(k => adet((v.konuDogru as Record<string, unknown>)[k], SORU_SAYISI));
 }
 
 function oku(anahtar: string): unknown {

@@ -23,6 +23,15 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
   const bitti = useRef(false);
   const bitirRef = useRef(onBitir);
   bitirRef.current = onBitir;
+  const kart = useRef<HTMLElement>(null);
+  const ilkCizim = useRef(true);
+
+  // Soru değişince yeni soruyu görünür yap ve odağı ona taşı (gezgin sayfanın altında kalıyor).
+  useEffect(() => {
+    if (ilkCizim.current) { ilkCizim.current = false; return; }
+    kart.current?.scrollIntoView?.({ block: 'start' });
+    kart.current?.focus({ preventScroll: true });
+  }, [sira]);
 
   useEffect(() => {
     const kontrol = () => {
@@ -36,11 +45,13 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
     kontrol();
     const zamanlayici = setInterval(kontrol, 1000);
     return () => clearInterval(zamanlayici);
-  }, [deneme.bitis, simdi]); // eslint-disable-line react-hooks/exhaustive-deps
+    // deneme nesnesi her cevapta yenilenir; zamanlayıcı yalnızca bitiş zamanına bağlıdır.
+  }, [deneme.bitis, simdi]);
 
   const soru = harita.get(deneme.soruIdleri[sira]);
   const cevap = deneme.cevaplar[sira];
   const kalan = kalanSaniye(deneme, an);
+  const sureAz = kalan <= SON_DAKIKALAR_SN;
   const bosSayisi = deneme.cevaplar.filter(c => c === null).length;
 
   const cevapla = (yeni: Cevap) =>
@@ -50,13 +61,14 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
     <main className="deneme">
       <header className="deneme-ust">
         <span className="soru-no">Soru {sira + 1}/{SORU_SAYISI}</span>
-        <span className={`sure ${kalan <= SON_DAKIKALAR_SN ? 'az' : ''}`} role="timer" aria-label="Kalan süre">
+        <span className={`sure ${sureAz ? 'az' : ''}`} role="timer" aria-label="Kalan süre">
+          {sureAz && <span className="sure-uyari">Son 5 dk · </span>}
           <span aria-hidden="true">⏱ </span>{sureyiBicimle(kalan)}
         </span>
       </header>
-      <p className="gorunmez" aria-live="polite">{kalan <= SON_DAKIKALAR_SN && kalan > 0 ? 'Son 5 dakika' : ''}</p>
+      <p className="gorunmez" aria-live="polite">{sureAz && kalan > 0 ? 'Son 5 dakika' : ''}</p>
 
-      <section className="kart soru-karti" aria-label={`Soru ${sira + 1}`}>
+      <section ref={kart} tabIndex={-1} className="kart soru-karti" aria-label={`Soru ${sira + 1}`}>
         {soru ? (
           <>
             <span className="etiket">{KONU_ADI[soru.konu]}</span>
@@ -74,6 +86,7 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
                   />
                   <span className="sik-harf">{HARFLER[i]}</span>{' '}
                   <span className="sik-metin">{metin}</span>
+                  {cevap === i && <span className="sik-secildi" aria-hidden="true">✓</span>}
                 </label>
               ))}
             </div>
@@ -106,11 +119,12 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
             onClick={() => setSira(i)}
           >
             {i + 1}
+            {c !== null && <span className="gezgin-tik" aria-hidden="true">✓</span>}
           </button>
         ))}
       </nav>
       <p className="gezgin-aciklama" aria-hidden="true">
-        <span className="ornek dolu" /> cevaplandı <span className="ornek" /> boş
+        <span className="ornek dolu">✓</span> cevaplandı <span className="ornek" /> boş
       </p>
 
       <button type="button" className="dugme tehlike genis" onClick={() => setOnayAcik(true)}>Sınavı Bitir</button>

@@ -4,7 +4,9 @@ import { BANKA } from './data/banka';
 import { denemeOlustur } from './sinav/olustur';
 import { puanla } from './sinav/puanla';
 import { sureDolduMu } from './sinav/sure';
-import { aktifOku, aktifSil, aktifYaz, gecmisEkle, gecmisOku, gecmisTemizle } from './sinav/depo';
+import {
+  ANAHTAR_AKTIF, ANAHTAR_GECMIS, aktifOku, aktifSil, aktifYaz, gecmisEkle, gecmisOku, gecmisTemizle,
+} from './sinav/depo';
 import { AnaEkran } from './ekranlar/AnaEkran';
 import { DenemeEkrani } from './ekranlar/DenemeEkrani';
 import { SonucEkrani } from './ekranlar/SonucEkrani';
@@ -12,10 +14,17 @@ import { Onay } from './ekranlar/Onay';
 
 type Rota = { ad: 'ana' } | { ad: 'deneme' } | { ad: 'sonuc'; id: string };
 
+const ANA_ADRESLER = ['', '#', '#/'];
+
 function rotaCoz(hash: string): Rota {
   if (hash === '#/deneme') return { ad: 'deneme' };
   const m = /^#\/sonuc\/(.+)$/.exec(hash);
-  return m ? { ad: 'sonuc', id: decodeURIComponent(m[1]) } : { ad: 'ana' };
+  if (!m) return { ad: 'ana' };
+  try {
+    return { ad: 'sonuc', id: decodeURIComponent(m[1]) };
+  } catch {
+    return { ad: 'ana' }; // bozuk kodlanmış adres
+  }
 }
 
 interface Durum {
@@ -50,10 +59,22 @@ export function App({ banka = BANKA }: { banka?: Soru[] }) {
     return () => window.removeEventListener('hashchange', dinle);
   }, []);
 
-  const git = useCallback((hash: string) => {
-    window.location.hash = hash;
+  // Başka sekmede yapılan değişiklikleri (deneme bitti, geçmiş temizlendi) bu sekmeye yansıt.
+  useEffect(() => {
+    const dinle = (e: StorageEvent) => {
+      if (e.key !== null && e.key !== ANAHTAR_AKTIF && e.key !== ANAHTAR_GECMIS) return;
+      setDurum(d => ({ ...d, aktif: aktifOku(), gecmis: gecmisOku() }));
+    };
+    window.addEventListener('storage', dinle);
+    return () => window.removeEventListener('storage', dinle);
+  }, []);
+
+  /** yerine: geçmişe yeni kayıt eklemeden adresi değiştirir (geri tuşu eski ekrana dönmesin). */
+  const git = useCallback((hash: string, yerine = false) => {
+    if (yerine) window.history.replaceState(null, '', hash);
+    else window.location.hash = hash;
     setRota(rotaCoz(hash));
-    window.scrollTo?.(0, 0);
+    try { window.scrollTo(0, 0); } catch { /* desteklenmiyor */ }
   }, []);
 
   const baslat = () => {
@@ -66,21 +87,30 @@ export function App({ banka = BANKA }: { banka?: Soru[] }) {
   const baslatIste = () => (aktif ? setYeniOnayi(true) : baslat());
 
   const degistir = (yeni: AktifDeneme) => {
+    // Deneme başka sekmede bitirilmiş ya da değiştirilmişse üzerine yazma; depodaki duruma dön.
+    if (!kayitHatasi && aktifOku()?.id !== yeni.id) {
+      setDurum(d => ({ ...d, aktif: aktifOku(), gecmis: gecmisOku() }));
+      return;
+    }
     const yazildi = aktifYaz(yeni);
     setDurum(d => ({ ...d, aktif: yeni, kayitHatasi: d.kayitHatasi || !yazildi }));
   };
 
   const bitir = () => {
     if (!aktif) return;
-    const kayit = puanla(aktif, harita, Date.now());
+    // Aynı deneme başka sekmede zaten bitirilmişse oradaki kayıt geçerlidir.
+    const kayit = gecmisOku().find(k => k.id === aktif.id) ?? puanla(aktif, harita, Date.now());
     const yazildi = gecmisEkle(kayit);
     aktifSil();
-    setDurum(d => ({
-      aktif: null,
-      gecmis: d.gecmis.some(k => k.id === kayit.id) ? d.gecmis : [kayit, ...d.gecmis],
-      kayitHatasi: d.kayitHatasi || !yazildi,
-    }));
-    git(`#/sonuc/${kayit.id}`);
+    setDurum(d => {
+      const depodaki = gecmisOku();
+      return {
+        aktif: null,
+        gecmis: depodaki.some(k => k.id === kayit.id) ? depodaki : [kayit, ...d.gecmis.filter(k => k.id !== kayit.id)],
+        kayitHatasi: d.kayitHatasi || !yazildi,
+      };
+    });
+    git(`#/sonuc/${kayit.id}`, true);
   };
 
   const temizle = () => {
@@ -91,10 +121,11 @@ export function App({ banka = BANKA }: { banka?: Soru[] }) {
   const kayit = rota.ad === 'sonuc' ? gecmis.find(k => k.id === rota.id) : undefined;
   const ekran: Rota['ad'] = rota.ad === 'deneme' && aktif ? 'deneme' : rota.ad === 'sonuc' && kayit ? 'sonuc' : 'ana';
 
-  // Geçersiz rota (aktif deneme yokken #/deneme, bulunamayan kayıt) adres çubuğunda da düzeltilir.
+  // Geçersiz adres (bilinmeyen rota, aktif deneme yokken #/deneme, bulunamayan kayıt) geçmişe
+  // yeni kayıt eklemeden düzeltilir; aksi halde geri tuşu kullanıcıyı aynı yere hapseder.
   useEffect(() => {
-    if (ekran === 'ana' && rota.ad !== 'ana') window.location.hash = '#/';
-  }, [ekran, rota.ad]);
+    if (ekran === 'ana' && !ANA_ADRESLER.includes(window.location.hash)) git('#/', true);
+  }, [ekran, rota, git]);
 
   return (
     <div className="uygulama">

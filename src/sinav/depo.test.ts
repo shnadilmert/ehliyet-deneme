@@ -63,3 +63,14 @@ test('getItem fırlatırsa okuma boş döner', () => {
   expect(aktifOku()).toBeNull();
   expect(gecmisOku()).toEqual([]);
 });
+
+test.each([
+  ['tarih aralık dışı', { tarih: 1e20 }],
+  ['süre negatif', { sureSn: -5 }],
+  ['süre 45 dakikadan uzun', { sureSn: 2701 }],
+  ['puan kesirli', { puan: 12.5 }],
+  ['doğru sayısı negatif', { dogru: -1 }],
+])('değerleri aralık dışı geçmiş kaydı (%s) atlanır', (_ad, bozuk) => {
+  localStorage.setItem(ANAHTAR_GECMIS, JSON.stringify([{ ...kayit('a'), ...bozuk }, kayit('b')]));
+  expect(gecmisOku().map(k => k.id)).toEqual(['b']);
+});
