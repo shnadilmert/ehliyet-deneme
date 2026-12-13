@@ -18,7 +18,7 @@
 - Üyelik, sunucu çağrısı, dış kaynaklı görsel/font/CDN yok. Tüm varlıklar pakette.
 - Arayüz dili Türkçe; önce mobil düzen; durum yalnızca renkle anlatılmaz (ikon/metin eşlik eder).
 - Vite `base: './'`; yönlendirme hash tabanlı (IIS'te Rewrite gerekmesin).
-- Sorular özgün yazılır; başka sitelerden kopyalanmaz.
+- Sorular özgün/yeniden yazılır veya MEB yayınlarından alınır; üçüncü taraf soru bankaları kelimesi kelimesine kopyalanmaz.
 - Her task sonunda `npm test` ve `npm run build` temiz geçer; her task ayrı commit.
 
 ## Review Focus
@@ -64,7 +64,7 @@ src/**/*.test.ts(x)               testler kaynak dosyanın yanında
 // src/types.ts
 export type Konu = 'trafik' | 'ilkyardim' | 'motor' | 'adap';
 export interface Soru { id: string; konu: Konu; metin: string; gorsel?: string;
-  siklar: [string, string, string, string]; dogru: 0|1|2|3; aciklama: string; }
+  siklar: [string, string, string, string]; dogru: 0|1|2|3; aciklama: string; kaynak?: 'ozgun'|'meb'; }
 export type Cevap = 0|1|2|3|null;
 export interface AktifDeneme { id: string; soruIdleri: string[]; cevaplar: Cevap[];
   baslangic: number; bitis: number; /* epoch ms; bitis = baslangic + 45 dk */ }
@@ -327,15 +327,15 @@ test('#/sonuc/yok → ana ekrana düşer', ...);
 - Modify: `src/data/sorular/*.json`; Create: `public/gorseller/*.svg`
 - Test: `src/data/banka.test.ts` (ek)
 
-Hedef: toplam ≥ 200 soru — `trafik` ≥ 92, `ilkyardim` ≥ 48, `motor` ≥ 36, `adap` ≥ 24; `trafik` sorularının ≥ 20'si görselli. SVG'ler elle çizilir (standart işaret biçimleri: üçgen tehlike, yuvarlak yasak/mecburiyet, sekizgen DUR vb.), `viewBox`'lı, ≤ 5 KB, dış referanssız.
+Hedef: toplam ≥ 500 soru — `trafik` ≥ 230, `ilkyardim` ≥ 120, `motor` ≥ 90, `adap` ≥ 60; `trafik` sorularının ≥ 40'ı görselli. Önce internette MEB kaynakları ve güncel örnek sorular incelenir (konu dağılımı, tarz, güncel değerler); sorular buna göre yazılır, MEB'in yayımladığı sorular `kaynak: "meb"` ile alınabilir; üçüncü taraf bankaları kelimesi kelimesine kopyalanmaz. SVG'ler elle çizilir (standart işaret biçimleri: üçgen tehlike, yuvarlak yasak/mecburiyet, sekizgen DUR vb.), `viewBox`'lı, ≤ 5 KB, dış referanssız.
 
 İçerik kuralları: her soruda tek tartışmasız doğru; çeldiriciler makul; açıklama 1–2 cümle ve doğru şıkkın neden doğru olduğunu söyler; sayı içeren kurallarda (hız sınırı, takip mesafesi, promil, ilk yardım oranları) yürürlükteki değer kullanılır ve emin olunamayan değer soruya konmaz; aynı bilgi iki soruda aynı kalıpla sorulmaz; doğru şık konumları A–D arasında dengeli (hiçbir harf %35'i aşmaz).
 
 - [ ] **Step 1: Failing tests (ek)**
 
 ```ts
-test('banka büyüklüğü', () => { /* konu başına 92/48/36/24 alt sınırları */ });
-test('en az 20 görselli trafik sorusu', ...);
+test('banka büyüklüğü', () => { /* konu başına 230/120/90/60 alt sınırları */ });
+test('en az 40 görselli trafik sorusu', ...);
 test('doğru şık dağılımı: hiçbir konum %35’i aşmaz', ...);
 test('aynı metinli iki soru yok (boşluk/büyük-küçük harf yok sayılarak)', ...);
 test('SVG dosyaları dış kaynak (http, href=) içermez', ...);
@@ -344,7 +344,7 @@ test('SVG dosyaları dış kaynak (http, href=) içermez', ...);
 - [ ] **Step 2:** FAIL → **Step 3:** soruları ve SVG'leri yaz (konu konu; her konu sonunda `npm test`).
 - [ ] **Step 4:** Cevap anahtarı gözden geçirmesi: her konu dosyası baştan okunur, her soruda `dogru` indeksi ile açıklama metninin aynı şıkkı gösterdiği teyit edilir; şüpheli sorular çıkarılır.
 - [ ] **Step 5:** PASS; uygulamada görselli bir soruya elle bak.
-- [ ] **Step 6:** Commit: `soru bankası: 200+ soru ve işaret görselleri`.
+- [ ] **Step 6:** Commit: `soru bankası: 500+ soru ve işaret görselleri`.
 
 ### Task 8: README ve yayın paketi
 

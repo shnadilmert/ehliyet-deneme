@@ -28,7 +28,7 @@ Kullanıcının isteği: üyelik yok, sade, "deneme gibi" bir soru çözme deney
 
 ## Kaçınılacaklar (anti-hedef)
 
-- Başka sitelerin soru bankalarını kopyalamak (telif).
+- Başka sitelerin soru bankalarını kelimesi kelimesine toplu kopyalamak.
 - Sayfa yenilenince devam eden denemenin kaybolması.
 - Yanlış cevap anahtarı: her sorunun doğru cevabı ve açıklaması tutarlı olmalı.
 
@@ -108,13 +108,16 @@ renge dayanmadan) ve kısa açıklama. "Yalnızca yanlışlar ve boşlar" filtre
   metin, gorsel?: "dosya-adi.svg", siklar: [A, B, C, D],
   dogru: 0..3, aciklama }
 ```
-- Sorular özgün yazılır (benim kararım; kullanıcı kaynak belirtmedi): MEB
-  sürücü kursu müfredatı konularına göre, ilk sürümde en az 200 soru
-  (trafik 92, ilk yardım 48, motor 36, adap 24 — dört örtüşmesiz deneme
-  yetecek kadar). Kullanıcı elindeki soruları aynı biçimde ekleyebilir.
+- Soru kaynağı (kullanıcı kararı, 2026-12-13): "hepsi" — yüzlerce soru.
+  MEB'in yayımladığı sorular alınabilir; internetteki güncel örnekler konu ve
+  tarz için incelenir ve sorular buna göre yeniden/özgün yazılır. Başka
+  sitelerin soru bankaları kelimesi kelimesine toplu kopyalanmaz (benim
+  sınırım). İlk sürümde en az 500 soru (trafik 230, ilk yardım 120, motor 90,
+  adap 60 — on örtüşmesiz deneme). Her soruda isteğe bağlı `kaynak` alanı
+  ("ozgun" | "meb") tutulur.
 - Görselli sorular: trafik işaretleri ve basit kavşak çizimleri proje içinde
   SVG olarak çizilir; dışarıdan görsel alınmaz. İlk sürümde trafik
-  sorularının en az ~20'si görselli.
+  sorularının en az ~40'ı görselli.
 - Açılışta bankayı doğrulayan bir kontrol/test: kimlikler tekil, 4 şık,
   `dogru` 0–3 aralığında, her konuda kota kadar soru var.
 
