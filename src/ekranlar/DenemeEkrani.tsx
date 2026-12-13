@@ -65,16 +65,16 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
     <main className="deneme">
       <header className="deneme-ust">
         <span className="soru-no">Soru {sira + 1}/{SORU_SAYISI}</span>
+        <ul className="sayac" aria-label="Durum">
+          <li className="dogru"><span aria-hidden="true">✓</span><span className="sayac-ad"> Doğru </span><strong>{say('dogru')}</strong></li>
+          <li className="yanlis"><span aria-hidden="true">✗</span><span className="sayac-ad"> Yanlış </span><strong>{say('yanlis')}</strong></li>
+          <li className="bos"><span className="sayac-ad">Boş </span><strong>{bosSayisi}</strong></li>
+        </ul>
         <span className={`sure ${sureAz ? 'az' : ''}`} role="timer" aria-label="Kalan süre">
           {sureAz && <span className="sure-uyari">Son 5 dk · </span>}
           <span aria-hidden="true">⏱ </span>{sureyiBicimle(kalan)}
         </span>
       </header>
-      <ul className="sayac" aria-label="Durum">
-        <li className="dogru"><span aria-hidden="true">✓ </span>Doğru <strong>{say('dogru')}</strong></li>
-        <li className="yanlis"><span aria-hidden="true">✗ </span>Yanlış <strong>{say('yanlis')}</strong></li>
-        <li className="bos">Boş <strong>{bosSayisi}</strong></li>
-      </ul>
       <div
         className="yol"
         role="progressbar"
@@ -135,6 +135,7 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
         </button>
       </div>
 
+      <aside className="yan">
       <nav className="gezgin" aria-label="Soru gezgini">
         {durumlar.map((d, i) => (
           <button
@@ -156,6 +157,7 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
       </p>
 
       <button type="button" className="dugme tehlike genis" onClick={() => setOnayAcik(true)}>Sınavı Bitir</button>
+      </aside>
 
       {onayAcik && (
         <Onay
