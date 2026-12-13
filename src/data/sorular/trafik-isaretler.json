@@ -1,0 +1,2131 @@
+[
+  {
+    "id": "trf-201",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-saga-tehlikeli-viraj.svg",
+    "siklar": [
+      "Sola tehlikeli viraj",
+      "Sağa tehlikeli viraj",
+      "Sağa mecburi yön",
+      "Sağa dönülmez"
+    ],
+    "dogru": 1,
+    "aciklama": "Kırmızı çerçeveli üçgen içinde sağa kıvrılan ok, ileride sağa tehlikeli viraj olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-202",
+    "konu": "trafik",
+    "metin": "Şekildeki işareti gören sürücünün aşağıdakilerden hangisini yapması doğrudur?",
+    "gorsel": "isaret-sola-tehlikeli-viraj.svg",
+    "siklar": [
+      "Hızını artırarak virajı bir an önce geçmesi",
+      "Sola dönüş yasak olduğu için düz devam etmesi",
+      "Virajda öndeki aracı sollaması",
+      "Hızını azaltıp viraja kendi şeridinden çıkmadan girmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "İşaret sola tehlikeli virajı bildirir; sürücü yavaşlamalı, şeridini korumalı ve virajda geçme yapmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-203",
+    "konu": "trafik",
+    "metin": "Şekildeki tehlike uyarı işareti neyi bildirir?",
+    "gorsel": "isaret-sola-devamli-viraj.svg",
+    "siklar": [
+      "İlki sola olmak üzere tehlikeli devamlı virajları",
+      "İlki sağa olmak üzere tehlikeli devamlı virajları",
+      "Yolun soldan daraldığını",
+      "Yol yüzeyinin kaygan olduğunu"
+    ],
+    "dogru": 0,
+    "aciklama": "Ok önce sola sonra sağa kıvrıldığı için işaret, sola tehlikeli devamlı virajları bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-204",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu yol kesiminde aşağıdakilerden hangisinin yapılması tehlikeli ve yasaktır?",
+    "gorsel": "isaret-saga-devamli-viraj.svg",
+    "siklar": [
+      "Hızı yol durumuna göre azaltmak",
+      "Kendi şeridinde seyretmek",
+      "Öndeki aracı geçmeye çalışmak",
+      "Takip mesafesini artırmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Sağa tehlikeli devamlı virajlar işaretidir; görüşün yetersiz olduğu virajlarda öndeki aracı geçmek yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-205",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-egim-inis.svg",
+    "siklar": [
+      "Tehlikeli eğimi (çıkış)",
+      "Kasisli yolu",
+      "Tehlikeli eğimi (iniş)",
+      "Yolun sona erdiğini"
+    ],
+    "dogru": 2,
+    "aciklama": "Soldan sağa doğru alçalan eğim sembolü, ileride tehlikeli bir iniş eğimi bulunduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-206",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu yolda sürücünün hangisini yapması doğrudur?",
+    "gorsel": "isaret-egim-inis.svg",
+    "siklar": [
+      "Vites küçültüp hızını azaltarak inmesi",
+      "Vitesi boşa alarak inmesi",
+      "Yakıt tasarrufu için motoru durdurması",
+      "Sürekli fren pedalına basarak hızlanması"
+    ],
+    "dogru": 0,
+    "aciklama": "İniş eğimli yollarda araç, çıkarken kullanılan vitesle ve motor freninden yararlanılarak indirilir; vites boşa alınmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-207",
+    "konu": "trafik",
+    "metin": "Şekildeki tehlike uyarı işareti sürücüye neyi bildirir?",
+    "gorsel": "isaret-egim-cikis.svg",
+    "siklar": [
+      "İleride tehlikeli bir iniş eğimi olduğunu",
+      "Yolun her iki taraftan daraldığını",
+      "İleride kasis bulunduğunu",
+      "İleride tehlikeli bir çıkış eğimi olduğunu"
+    ],
+    "dogru": 3,
+    "aciklama": "Soldan sağa doğru yükselen eğim sembolü tehlikeli çıkış eğimini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-208",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-iki-taraftan-daralan-yol.svg",
+    "siklar": [
+      "Yolun yalnızca sağdan daraldığını",
+      "Yolun her iki taraftan daraldığını",
+      "İki yönlü trafiğin başladığını",
+      "Bölünmüş yolun sona erdiğini"
+    ],
+    "dogru": 1,
+    "aciklama": "Birbirine yaklaşan iki çizgi, taşıt yolunun her iki taraftan daraldığını bildiren tehlike uyarı işaretidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-209",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin anlamı aşağıdakilerden hangisidir?",
+    "gorsel": "isaret-sagdan-daralan-yol.svg",
+    "siklar": [
+      "Soldan daralan yol",
+      "Sağdan ana yola giriş",
+      "Sağa tehlikeli viraj",
+      "Sağdan daralan yol"
+    ],
+    "dogru": 3,
+    "aciklama": "Sağdaki çizgi içeri doğru kırıldığı için işaret, yolun sağ taraftan daraldığını bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-210",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-kasisli-yol.svg",
+    "siklar": [
+      "Kaygan yol",
+      "Kasisli yol",
+      "Gevşek malzemeli zemin",
+      "Tehlikeli eğim"
+    ],
+    "dogru": 1,
+    "aciklama": "Yol yüzeyindeki tümsekleri gösteren sembol kasisli yol işaretidir; sürücü hızını azaltmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-211",
+    "konu": "trafik",
+    "metin": "Şekildeki tehlike uyarı işaretinin anlamı nedir?",
+    "gorsel": "isaret-kaygan-yol.svg",
+    "siklar": [
+      "Kasisli yol",
+      "Devamlı virajlar",
+      "Kaygan yol",
+      "Öndeki taşıtı geçmek yasaktır"
+    ],
+    "dogru": 2,
+    "aciklama": "Arkasında kıvrımlı tekerlek izleri bulunan taşıt sembolü, yolun kaygan olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-212",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu yolda sürücünün aşağıdakilerden hangisini yapması yanlıştır?",
+    "gorsel": "isaret-kaygan-yol.svg",
+    "siklar": [
+      "Ani fren yapması",
+      "Hızını azaltması",
+      "Takip mesafesini artırması",
+      "Direksiyonu yumuşak kullanması"
+    ],
+    "dogru": 0,
+    "aciklama": "Kaygan yolda ani fren ve ani direksiyon hareketi aracın kaymasına yol açar; hız azaltılıp takip mesafesi artırılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-213",
+    "konu": "trafik",
+    "metin": "Şekildeki tehlike uyarı işareti neyi bildirir?",
+    "gorsel": "isaret-yaya-gecidi-uyari.svg",
+    "siklar": [
+      "İleride yaya geçidi bulunduğunu",
+      "Yayaların yola girmesinin yasak olduğunu",
+      "Yolun yalnızca yayalara ayrıldığını",
+      "İleride okul geçidi bulunduğunu"
+    ],
+    "dogru": 0,
+    "aciklama": "Üçgen levha içindeki çizgiler üzerinde yürüyen yaya, yaya geçidine yaklaşıldığını bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-214",
+    "konu": "trafik",
+    "metin": "Şekildeki işareti gören sürücü ne yapmalıdır?",
+    "gorsel": "isaret-okul-gecidi.svg",
+    "siklar": [
+      "Korna çalarak hızını artırmalıdır",
+      "Yalnızca okul saatlerinde kurallara uymalıdır",
+      "Hızını azaltmalı, yola çıkabilecek çocuklar için durmaya hazır olmalıdır",
+      "Geçidi kullanan çocuklardan önce geçmeye çalışmalıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "İki çocuk figürlü üçgen levha okul geçidine yaklaşıldığını bildirir; sürücü yavaşlamalı ve öğrencilere yol vermelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-215",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-isikli-isaret-cihazi.svg",
+    "siklar": [
+      "Işıklı işaret cihazının arızalı olduğunu",
+      "İleride ışıklı işaret cihazı bulunduğunu",
+      "İleride kontrolsüz kavşak bulunduğunu",
+      "İleride demiryolu geçidi bulunduğunu"
+    ],
+    "dogru": 1,
+    "aciklama": "Üçgen içindeki kırmızı-sarı-yeşil ışıklar, ileride ışıklı işaret cihazı olduğunu önceden haber verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-216",
+    "konu": "trafik",
+    "metin": "Tek yönlü bir yolda ilerleyen sürücü şekildeki işareti görürse aşağıdakilerden hangisini anlamalıdır?",
+    "gorsel": "isaret-iki-yonlu-trafik.svg",
+    "siklar": [
+      "İleride yolun tek yönlü olarak devam ettiğini",
+      "Karşıdan gelen araçlara göre öncelikli olduğunu",
+      "İleride geçme yasağının sona erdiğini",
+      "İleride yolun iki yönlü trafiğe açıldığını"
+    ],
+    "dogru": 3,
+    "aciklama": "Ters yönlü iki ok, iki yönlü trafiğin başladığını bildirir; sürücü yolun sağından gitmeye özen göstermelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-217",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-dikkat.svg",
+    "siklar": [
+      "Duraklamak ve park etmek yasaktır",
+      "Dikkat (diğer işaretlerle belirtilmeyen bir tehlike)",
+      "Yol trafiğe kapalıdır",
+      "İleride kontrollü kavşak vardır"
+    ],
+    "dogru": 1,
+    "aciklama": "Ünlem işaretli üçgen levha, başka bir levhayla gösterilemeyen bir tehlikeye karşı sürücüyü uyarır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-218",
+    "konu": "trafik",
+    "metin": "Şekildeki tehlike uyarı işareti neyi bildirir?",
+    "gorsel": "isaret-kontrolsuz-kavsak.svg",
+    "siklar": [
+      "Demiryolu geçidine yaklaşıldığını",
+      "Yolun trafiğe kapalı olduğunu",
+      "Ana yol - tali yol kavşağına yaklaşıldığını",
+      "Kontrolsüz kavşağa yaklaşıldığını"
+    ],
+    "dogru": 3,
+    "aciklama": "Üçgen içindeki çarpı biçimli sembol, geçiş hakkının levha ya da ışıkla düzenlenmediği kontrolsüz kavşağı bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-219",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bildirdiği kavşağa yaklaşan otomobil sürücüsü, başka bir işaret yoksa öncelikle hangi araca yol vermelidir?",
+    "gorsel": "isaret-kontrolsuz-kavsak.svg",
+    "siklar": [
+      "Sağından gelen motorlu araca",
+      "Solundan gelen motorlu araca",
+      "Arkasından gelen araca",
+      "Kendisinden yavaş gelen araca"
+    ],
+    "dogru": 0,
+    "aciklama": "Kontrolsüz kavşaklarda motorlu araçlardan soldaki, sağdan gelen araca ilk geçiş hakkını verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-220",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-ana-yol-tali-yol-kavsagi.svg",
+    "siklar": [
+      "Kontrolsüz kavşağı",
+      "Yolun her iki taraftan daraldığını",
+      "Ana yol - tali yol kavşağını",
+      "İleri mecburi yönü"
+    ],
+    "dogru": 2,
+    "aciklama": "Kalın ok seyredilen ana yolu, ince çizgi ise onu kesen tali yolu gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-221",
+    "konu": "trafik",
+    "metin": "Ana yolda seyreden sürücü şekildeki işareti görürse neye dikkat etmelidir?",
+    "gorsel": "isaret-sagdan-ana-yola-giris.svg",
+    "siklar": [
+      "Yolun sağdan daralacağına",
+      "Sağa dönüşün yasak olduğuna",
+      "Sağdan ana yola katılacak araçlar olabileceğine",
+      "Sağ şeridin sona ereceğine"
+    ],
+    "dogru": 2,
+    "aciklama": "İşaret sağdan ana yola giriş bulunduğunu bildirir; sürücü katılan araçlara karşı dikkatli olmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-222",
+    "konu": "trafik",
+    "metin": "Şekildeki tehlike uyarı işareti neyi bildirir?",
+    "gorsel": "isaret-donel-kavsak-yaklasimi.svg",
+    "siklar": [
+      "Dönel kavşağa yaklaşıldığını",
+      "U dönüşü yapılabileceğini",
+      "Yolun kaygan olduğunu",
+      "Ada etrafında dönmenin yasak olduğunu"
+    ],
+    "dogru": 0,
+    "aciklama": "Üçgen içinde birbirini izleyen oklar, ileride dönel kavşak bulunduğunu haber verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-223",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-kontrollu-demiryolu-gecidi.svg",
+    "siklar": [
+      "Kontrolsüz demiryolu geçidi",
+      "Yolda çalışma var",
+      "Taşıt trafiğine kapalı yol",
+      "Kontrollü (bariyerli) demiryolu geçidi"
+    ],
+    "dogru": 3,
+    "aciklama": "Üçgen içindeki çit (bariyer) sembolü, bariyerle kontrol edilen demiryolu geçidine yaklaşıldığını bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-224",
+    "konu": "trafik",
+    "metin": "Şekildeki tehlike uyarı işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-kontrolsuz-demiryolu-gecidi.svg",
+    "siklar": [
+      "Kontrollü demiryolu geçidini",
+      "Kontrolsüz demiryolu geçidini",
+      "Tramvay durağını",
+      "Tren istasyonunu"
+    ],
+    "dogru": 1,
+    "aciklama": "Üçgen içindeki lokomotif sembolü, bariyeri veya ışıklı işareti olmayan kontrolsüz demiryolu geçidini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-225",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bildirdiği geçide gelen sürücü nasıl davranmalıdır?",
+    "gorsel": "isaret-kontrolsuz-demiryolu-gecidi.svg",
+    "siklar": [
+      "Hızını artırarak geçidi çabucak geçmelidir",
+      "Yalnızca gece durmalı, gündüz durmadan geçmelidir",
+      "Korna çalıp yavaşlamadan geçmelidir",
+      "Geçitten önce durmalı, tren gelmediğinden emin olduktan sonra geçmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Bariyersiz ve ışıksız demiryolu geçitlerinde sürücü durmak, yolu kontrol etmek ve tren yaklaşmıyorsa geçmek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-226",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti hangi tehlikeye karşı uyarır?",
+    "gorsel": "isaret-gizli-buzlanma.svg",
+    "siklar": [
+      "Yandan esen rüzgâra",
+      "Gizli buzlanmaya",
+      "Gevşek şeve",
+      "Sis ihtimaline"
+    ],
+    "dogru": 1,
+    "aciklama": "Üçgen içindeki kar tanesi sembolü, yol yüzeyinde gizli buzlanma olabileceğini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-227",
+    "konu": "trafik",
+    "metin": "Şekildeki levha hangi trafik işareti grubuna girer?",
+    "gorsel": "isaret-kontrollu-demiryolu-gecidi.svg",
+    "siklar": [
+      "Trafik tanzim işaretleri",
+      "Bilgi işaretleri",
+      "Tehlike uyarı işaretleri",
+      "Durma ve park etme işaretleri"
+    ],
+    "dogru": 2,
+    "aciklama": "Kırmızı çerçeveli, tepesi yukarıda üçgen levhalar tehlike uyarı işaretleridir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-228",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-yol-ver.svg",
+    "siklar": [
+      "Yol ver",
+      "Dur",
+      "Dikkat",
+      "Girişi olmayan yol"
+    ],
+    "dogru": 0,
+    "aciklama": "Tepesi aşağıda, kırmızı çerçeveli üçgen levha YOL VER işaretidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-229",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu kavşağa yaklaşan sürücü ne yapmalıdır?",
+    "gorsel": "isaret-yol-ver.svg",
+    "siklar": [
+      "Yavaşlamalı, ana yoldan gelen araçlara ilk geçiş hakkını vermelidir",
+      "Hızını artırıp kavşağa ilk o girmelidir",
+      "Yol boş olsa bile motoru durdurup beklemelidir",
+      "Yalnızca sağından gelen araçlara yol vermelidir"
+    ],
+    "dogru": 0,
+    "aciklama": "YOL VER levhası tali yolda bulunur; sürücü yavaşlar, gerekirse durur ve ana yoldaki araçlara yol verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-230",
+    "konu": "trafik",
+    "metin": "Şekildeki işareti gören sürücü ne yapmalıdır?",
+    "gorsel": "isaret-dur.svg",
+    "siklar": [
+      "Yol boşsa durmadan, yavaşlayarak geçmelidir",
+      "Yalnızca trafik polisi varsa durmalıdır",
+      "Yol boş olsa bile mutlaka durmalı, yolu kontrol ettikten sonra geçmelidir",
+      "Korna çalarak dikkatlice geçmelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "DUR levhasında kavşak boş olsa da tam olarak durmak, geçiş hakkı olan araçlara yol verdikten sonra hareket etmek zorunludur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-231",
+    "konu": "trafik",
+    "metin": "Şekildeki levhanın biçimi diğer trafik levhalarından farklıdır. Bu levha hangi işaret grubunda yer alır?",
+    "gorsel": "isaret-dur.svg",
+    "siklar": [
+      "Tehlike uyarı işaretleri",
+      "Trafik tanzim işaretleri",
+      "Bilgi işaretleri",
+      "Yatay işaretlemeler"
+    ],
+    "dogru": 1,
+    "aciklama": "DUR ve YOL VER levhaları, yasaklama ve mecburiyet bildiren trafik tanzim işaretleri grubundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-232",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-girisi-olmayan-yol.svg",
+    "siklar": [
+      "Duraklamanın yasak olduğunu",
+      "Yolun her iki yönde trafiğe kapalı olduğunu",
+      "Gümrük kontrol noktasını",
+      "Girişi olmayan yolu"
+    ],
+    "dogru": 3,
+    "aciklama": "Kırmızı zemin üzerinde beyaz yatay şerit, o yönden yola girilemeyeceğini (girişi olmayan yol) bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-233",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu yol ağzına gelen sürücü için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "isaret-girisi-olmayan-yol.svg",
+    "siklar": [
+      "Yalnızca sağa dönerek girebilir",
+      "Bu yoldan içeri taşıtla giremez",
+      "Hızını 20 km/saate düşürerek girebilir",
+      "Karşıdan araç gelmiyorsa girebilir"
+    ],
+    "dogru": 1,
+    "aciklama": "Girişi olmayan yol levhası genellikle tek yönlü yolların çıkışında bulunur; bu yönden giriş her durumda yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-234",
+    "konu": "trafik",
+    "metin": "İçinde hiçbir sembol bulunmayan şekildeki levhanın anlamı nedir?",
+    "gorsel": "isaret-tasit-trafigine-kapali-yol.svg",
+    "siklar": [
+      "Bütün yasaklamaların sonu",
+      "Azami hız sınırlamasının sonu",
+      "Park etmek yasaktır",
+      "Taşıt trafiğine kapalı yol"
+    ],
+    "dogru": 3,
+    "aciklama": "Kırmızı çerçeveli, içi boş beyaz yuvarlak levha yolun her iki yönde taşıt trafiğine kapalı olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-235",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-azami-hiz-50.svg",
+    "siklar": [
+      "Saatte 50 kilometreden daha hızlı gitmek yasaktır",
+      "Saatte en az 50 kilometre hızla gidilmelidir",
+      "Öndeki araç 50 metreden yakın takip edilemez",
+      "50 metre sonra hız sınırlaması sona erer"
+    ],
+    "dogru": 0,
+    "aciklama": "Kırmızı çerçeveli yuvarlak levha içindeki rakam, aşılmaması gereken azami hızı gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-236",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-hiz-sinirlamasi-sonu.svg",
+    "siklar": [
+      "Azami hızın 50 km/saat olduğunu",
+      "Mecburi asgari hızın sona erdiğini",
+      "Hız sınırlamasının sona erdiğini",
+      "Geçme yasağının sona erdiğini"
+    ],
+    "dogru": 2,
+    "aciklama": "Üzeri çapraz çizgilerle çizilmiş soluk hız rakamı, daha önce konulan hız sınırlamasının bittiğini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-237",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-gecme-yasagi.svg",
+    "siklar": [
+      "Yan yana seyretmek zorunludur",
+      "Otomobillerin girmesi yasaktır",
+      "Öndeki taşıtı geçmek yasaktır",
+      "İki şeritli yol başlangıcı"
+    ],
+    "dogru": 2,
+    "aciklama": "Yan yana duran kırmızı ve siyah iki otomobil, öndeki taşıtı geçmenin yasak olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-238",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-gecme-yasagi-sonu.svg",
+    "siklar": [
+      "Geçme yasağının sona erdiğini",
+      "Geçme yasağının başladığını",
+      "Otomobillerin giremeyeceğini",
+      "Hız sınırlamasının sona erdiğini"
+    ],
+    "dogru": 0,
+    "aciklama": "Gri renkli iki otomobilin üzerindeki çapraz çizgiler, öndeki taşıtı geçme yasağının bittiğini gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-239",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-saga-donulmez.svg",
+    "siklar": [
+      "Sağa mecburi yön",
+      "Sağa tehlikeli viraj",
+      "Sağdan gidiniz",
+      "Sağa dönülmez"
+    ],
+    "dogru": 3,
+    "aciklama": "Kırmızı çerçeve içinde üzeri çizilmiş sağa dönük ok, sağa dönüşün yasak olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-240",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu kavşakta sürücü aşağıdakilerden hangisini yapamaz?",
+    "gorsel": "isaret-sola-donulmez.svg",
+    "siklar": [
+      "Sağa dönüş",
+      "Sola dönüş",
+      "Düz devam etme",
+      "Yavaşlama"
+    ],
+    "dogru": 1,
+    "aciklama": "İşaret sola dönülmez anlamındadır; sürücü düz gidebilir veya sağa dönebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-241",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi yasaklar?",
+    "gorsel": "isaret-u-donusu-yapilmaz.svg",
+    "siklar": [
+      "Sola dönmeyi",
+      "Geri gitmeyi",
+      "Dönel kavşağa girmeyi",
+      "U dönüşü yapmayı"
+    ],
+    "dogru": 3,
+    "aciklama": "Üzeri çizilmiş U biçimli ok, bu yol kesiminde geriye (U) dönüş yapılamayacağını bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-242",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-azami-yukseklik.svg",
+    "siklar": [
+      "Genişliği 3,5 metreden fazla olan taşıt giremez",
+      "Yüksekliği 3,5 metreden fazla olan taşıt giremez",
+      "Uzunluğu 3,5 metreden fazla olan taşıt giremez",
+      "Öndeki taşıt 3,5 metreden yakın takip edilemez"
+    ],
+    "dogru": 1,
+    "aciklama": "Rakamın altında ve üstünde yer alan üçgenler, sınırlamanın yükseklikle ilgili olduğunu gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-243",
+    "konu": "trafik",
+    "metin": "Şekildeki levhanın bulunduğu yola aşağıdaki taşıtlardan hangisi giremez?",
+    "gorsel": "isaret-azami-genislik.svg",
+    "siklar": [
+      "Yüksekliği 2,6 metre olan minibüs",
+      "Uzunluğu 5 metre olan otomobil",
+      "Genişliği 2,6 metre olan kamyon",
+      "Genişliği 2,4 metre olan otobüs"
+    ],
+    "dogru": 2,
+    "aciklama": "Rakamın iki yanındaki oklar genişlik sınırını gösterir; genişliği 2,5 metreden fazla olan taşıtlar giremez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-244",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-azami-agirlik.svg",
+    "siklar": [
+      "Yüklü ağırlığı 10 tondan fazla olan taşıtın giremeyeceğini",
+      "En az 10 ton yük taşınması gerektiğini",
+      "Dingil başına 10 tondan fazla yük düşen taşıtın giremeyeceğini",
+      "Yolun 10 kilometre sonra sona ereceğini"
+    ],
+    "dogru": 0,
+    "aciklama": "Kırmızı çerçeve içinde ton (t) birimiyle verilen değer, taşıtın toplam yüklü ağırlık sınırını gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-245",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini yasaklar?",
+    "gorsel": "isaret-sesli-uyari-yasak.svg",
+    "siklar": [
+      "Sesli uyarı cihazlarının (korna) kullanılmasını",
+      "Araçta müzik dinlenmesini",
+      "Hoparlörlü araçların girmesini",
+      "Motorlu taşıtların girmesini"
+    ],
+    "dogru": 0,
+    "aciklama": "Üzeri çizilmiş korna sembolü, sesli uyarı cihazlarının kullanılmasının yasak olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-246",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu yola aşağıdakilerden hangisi giremez?",
+    "gorsel": "isaret-kamyon-giremez.svg",
+    "siklar": [
+      "Otomobil",
+      "Motosiklet",
+      "Kamyon",
+      "Minibüs"
+    ],
+    "dogru": 2,
+    "aciklama": "Kırmızı çerçeve içindeki kamyon sembolü, kamyonların bu yola giremeyeceğini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-247",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-yaya-giremez.svg",
+    "siklar": [
+      "Mecburi yaya yolu",
+      "Yaya giremez",
+      "Yaya geçidi",
+      "Okul geçidi"
+    ],
+    "dogru": 1,
+    "aciklama": "Kırmızı çerçeveli yuvarlak levhalar yasaklama bildirir; içindeki yaya figürü yayaların giremeyeceğini gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-248",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-butun-yasaklarin-sonu.svg",
+    "siklar": [
+      "Yolun trafiğe kapalı olduğunu",
+      "Park etmenin yasak olduğunu",
+      "Yalnızca geçme yasağının sona erdiğini",
+      "Bütün yasaklama ve kısıtlamaların sona erdiğini"
+    ],
+    "dogru": 3,
+    "aciklama": "Üzerinde yalnızca çapraz siyah çizgiler bulunan beyaz yuvarlak levha, önceki bütün yasaklama ve kısıtlamaların bittiğini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-249",
+    "konu": "trafik",
+    "metin": "Dar bir yol kesiminde şekildeki işareti gören sürücü ne yapmalıdır?",
+    "gorsel": "isaret-karsidan-gelene-yol-ver.svg",
+    "siklar": [
+      "Karşıdan gelen araçlardan önce geçmelidir",
+      "Karşıdan gelen araçlara yol vermelidir",
+      "Öndeki aracı geçmemelidir",
+      "Geri dönmelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Kırmızı çerçeveli yuvarlak levhada kendi yönünü gösteren ok kırmızıdır; geçiş önceliği karşıdan gelen araçtadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-250",
+    "konu": "trafik",
+    "metin": "Dar bir yol kesiminde şekildeki işareti gören sürücü için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "isaret-karsidan-gelene-gore-oncelik.svg",
+    "siklar": [
+      "Karşıdan gelen araca yol vermek zorundadır",
+      "Bu yola girmesi yasaktır",
+      "Yol tek yönlüdür, karşıdan araç gelmez",
+      "Karşıdan gelen araca göre geçiş önceliğine sahiptir"
+    ],
+    "dogru": 3,
+    "aciklama": "Mavi zeminli levhada kendi yönünü gösteren büyük beyaz ok, önceliğin levhayı gören sürücüde olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-251",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-park-yasak.svg",
+    "siklar": [
+      "Park etmek yasaktır",
+      "Duraklamak ve park etmek yasaktır",
+      "Taşıt trafiğine kapalı yol",
+      "Park yeri sonu"
+    ],
+    "dogru": 0,
+    "aciklama": "Mavi zemin üzerinde tek çapraz kırmızı çizgi, park etmenin yasak olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-252",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu yerde sürücü aşağıdakilerden hangisini yapabilir?",
+    "gorsel": "isaret-park-yasak.svg",
+    "siklar": [
+      "Aracını kilitleyip alışverişe gitme",
+      "Aracını gece boyunca bırakma",
+      "Yolcu indirmek için kısa süreli duraklama",
+      "Yarım saat araç içinde bekleme"
+    ],
+    "dogru": 2,
+    "aciklama": "Park yasağı levhası duraklamayı yasaklamaz; yolcu indirip bindirmek gibi kısa süreli duraklama yapılabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-253",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-duraklama-park-yasak.svg",
+    "siklar": [
+      "Yalnızca park etmenin yasak olduğunu",
+      "Yolun trafiğe kapalı olduğunu",
+      "Duraklamanın ve park etmenin yasak olduğunu",
+      "Demiryolu geçidine yaklaşıldığını"
+    ],
+    "dogru": 2,
+    "aciklama": "Mavi zemin üzerindeki çift çapraz kırmızı çizgi, hem duraklamanın hem park etmenin yasak olduğunu gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-254",
+    "konu": "trafik",
+    "metin": "Sürücü, şekildeki işaretin bulunduğu yol kenarında yolcu indirmek için duraklayabilir mi?",
+    "gorsel": "isaret-duraklama-park-yasak.svg",
+    "siklar": [
+      "Hayır, burada duraklamak da park etmek de yasaktır",
+      "Evet, beş dakikayı geçmemek şartıyla duraklayabilir",
+      "Evet, dörtlü ikaz ışıklarını yakarsa duraklayabilir",
+      "Evet, motoru durdurmazsa duraklayabilir"
+    ],
+    "dogru": 0,
+    "aciklama": "Çift çapraz çizgili levha duraklamayı da yasaklar; yolcu indirmek için bile durulamaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-255",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-park-yeri.svg",
+    "siklar": [
+      "Polis kontrol noktasını",
+      "Park etmenin yasak olduğunu",
+      "Petrol istasyonunu",
+      "Park yerini"
+    ],
+    "dogru": 3,
+    "aciklama": "Mavi zemin üzerindeki beyaz P harfi, araçların park edebileceği yeri gösteren bilgi işaretidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-256",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-saga-mecburi-yon.svg",
+    "siklar": [
+      "Tek yönlü yol",
+      "Sağa mecburi yön",
+      "Sağa tehlikeli viraj",
+      "Sağa dönülmez"
+    ],
+    "dogru": 1,
+    "aciklama": "Mavi yuvarlak levha mecburiyet bildirir; sağı gösteren ok sürücünün sağa dönmek zorunda olduğunu belirtir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-257",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu kavşakta sürücü ne yapmak zorundadır?",
+    "gorsel": "isaret-ileri-mecburi-yon.svg",
+    "siklar": [
+      "Sağa veya sola dönmek",
+      "Durup beklemek",
+      "Geri dönmek",
+      "Düz devam etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Mavi yuvarlak levhadaki yukarı ok ileri mecburi yön anlamındadır; sağa ve sola dönülemez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-258",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu kavşakta aşağıdakilerden hangisi yapılamaz?",
+    "gorsel": "isaret-ileri-ve-saga-mecburi-yon.svg",
+    "siklar": [
+      "Sağa dönmek",
+      "Sola dönmek",
+      "Düz devam etmek",
+      "Hız azaltmak"
+    ],
+    "dogru": 1,
+    "aciklama": "İşaret ileri ve sağa mecburi yönü bildirir; sürücü yalnızca düz gidebilir veya sağa dönebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-259",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-ileriden-sola-mecburi-yon.svg",
+    "siklar": [
+      "Sola dönmenin yasak olduğunu",
+      "Sola tehlikeli virajı",
+      "İleriden sola mecburi yönü",
+      "Soldan gidilmesi gerektiğini"
+    ],
+    "dogru": 2,
+    "aciklama": "Mavi yuvarlak levhada önce yukarı çıkıp sola kıvrılan ok, ileriden sola dönmenin zorunlu olduğunu gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-260",
+    "konu": "trafik",
+    "metin": "Yol ortasındaki bir refüjün başında şekildeki işareti gören sürücü ne yapmalıdır?",
+    "gorsel": "isaret-sagdan-gidiniz.svg",
+    "siklar": [
+      "Refüjün sağından geçmelidir",
+      "Refüjün solundan geçmelidir",
+      "İlk kavşaktan sağa dönmelidir",
+      "Sağ şeritte durmalıdır"
+    ],
+    "dogru": 0,
+    "aciklama": "Sağ alt yönü gösteren oklu mavi levha sağdan gidiniz anlamındadır; engelin sağından geçilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-261",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-her-iki-yandan-gidiniz.svg",
+    "siklar": [
+      "Her iki yandan gidiniz",
+      "İki yönlü trafik",
+      "Yol her iki taraftan daralıyor",
+      "Sağa veya sola mecburi yön"
+    ],
+    "dogru": 0,
+    "aciklama": "Aşağıya doğru iki yana açılan oklar, engelin sağından da solundan da geçilebileceğini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-262",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu kavşakta sürücü nasıl hareket etmelidir?",
+    "gorsel": "isaret-ada-etrafinda-donunuz.svg",
+    "siklar": [
+      "Orta adanın solundan en kısa yoldan dönmelidir",
+      "Kavşakta U dönüşü yapmamalıdır",
+      "Orta adanın etrafında okların gösterdiği yönde dönmelidir",
+      "Kavşağa girmeden geri dönmelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Mavi yuvarlak levhadaki dairesel oklar ada etrafında dönünüz anlamındadır; dönüş okların yönünde yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-263",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-mecburi-yaya-yolu.svg",
+    "siklar": [
+      "Yayaların giremeyeceği yolu",
+      "Yalnızca yayaların kullanacağı mecburi yaya yolunu",
+      "İleride yaya geçidi olduğunu",
+      "Okul geçidini"
+    ],
+    "dogru": 1,
+    "aciklama": "Mavi yuvarlak levha içindeki beyaz yaya figürü, yolun yayalara ayrıldığını ve yayaların bu yolu kullanması gerektiğini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-264",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretle belirtilen yolu aşağıdakilerden hangisi kullanmalıdır?",
+    "gorsel": "isaret-mecburi-bisiklet-yolu.svg",
+    "siklar": [
+      "Motosiklet sürücüleri",
+      "Otomobil sürücüleri",
+      "Traktör sürücüleri",
+      "Bisiklet sürücüleri"
+    ],
+    "dogru": 3,
+    "aciklama": "Mavi yuvarlak levhadaki bisiklet sembolü mecburi bisiklet yolunu gösterir; bu yol bisikletlere ayrılmıştır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-265",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-mecburi-asgari-hiz.svg",
+    "siklar": [
+      "Saatte 30 kilometreden hızlı gidilemez",
+      "Saatte en az 30 kilometre hızla gidilmelidir",
+      "30 metre takip mesafesi bırakılmalıdır",
+      "Hız sınırlaması 30 kilometre sonra biter"
+    ],
+    "dogru": 1,
+    "aciklama": "Mavi yuvarlak levhadaki rakam mecburi asgari hızı gösterir; kırmızı çerçeveli levhadaki rakam ise azami hızdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-266",
+    "konu": "trafik",
+    "metin": "Şekildeki gibi mavi zeminli, yuvarlak ve içinde beyaz sembol bulunan levhalar genel olarak neyi bildirir?",
+    "gorsel": "isaret-saga-mecburi-yon.svg",
+    "siklar": [
+      "Bir yasaklamayı",
+      "Bir tehlikeyi",
+      "Bir tesisin yerini",
+      "Bir mecburiyeti"
+    ],
+    "dogru": 3,
+    "aciklama": "Mavi zeminli yuvarlak levhalar trafik tanzim işaretlerinin mecburiyet bildiren grubudur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-267",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-hastane.svg",
+    "siklar": [
+      "Hastaneyi",
+      "Oteli",
+      "Helikopter pistini",
+      "Hız sınırını"
+    ],
+    "dogru": 0,
+    "aciklama": "Mavi zemin üzerindeki H harfi ve yatak sembolü, yakında hastane bulunduğunu bildiren bilgi işaretidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-268",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretin bulunduğu bölgede sürücünün özellikle kaçınması gereken davranış hangisidir?",
+    "gorsel": "isaret-hastane.svg",
+    "siklar": [
+      "Hızını azaltmak",
+      "Yayalara yol vermek",
+      "Gereksiz yere korna çalmak",
+      "Kısa farları yakmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Hastane çevresinde hastaları rahatsız edecek gürültüden, özellikle gereksiz korna kullanımından kaçınılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-269",
+    "konu": "trafik",
+    "metin": "Şekildeki bilgi işareti aşağıdakilerden hangisini gösterir?",
+    "gorsel": "isaret-ilk-yardim.svg",
+    "siklar": [
+      "Eczaneyi",
+      "Yolun sağa döndüğünü",
+      "İlk yardım yerini",
+      "Dinlenme tesisini"
+    ],
+    "dogru": 2,
+    "aciklama": "Mavi levha içindeki beyaz zemin üzerinde kırmızı hilal, ilk yardım hizmeti verilen yeri bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-270",
+    "konu": "trafik",
+    "metin": "Şekildeki levha hangi trafik işareti grubuna girer?",
+    "gorsel": "isaret-yaya-gecidi.svg",
+    "siklar": [
+      "Bilgi işaretleri",
+      "Tehlike uyarı işaretleri",
+      "Yasaklama işaretleri",
+      "Mecburiyet işaretleri"
+    ],
+    "dogru": 0,
+    "aciklama": "Mavi kare zeminli yaya geçidi levhası, geçidin bulunduğu yeri gösteren bir bilgi işaretidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-271",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-tek-yonlu-yol.svg",
+    "siklar": [
+      "Sağa mecburi yön",
+      "Sağdan gidiniz",
+      "Sağa dönülmez",
+      "Tek yönlü yol"
+    ],
+    "dogru": 3,
+    "aciklama": "Mavi dikdörtgen levha içindeki beyaz ok, yolun ok yönünde tek yönlü olduğunu bildiren bilgi işaretidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-272",
+    "konu": "trafik",
+    "metin": "Kare biçimli şekildeki levha sürücüye neyi bildirir?",
+    "gorsel": "isaret-ileri-tek-yonlu-yol.svg",
+    "siklar": [
+      "Düz gitmenin mecburi olduğunu",
+      "Girdiği yolun tek yönlü olduğunu",
+      "İleride çıkmaz yol olduğunu",
+      "Otoyolun başladığını"
+    ],
+    "dogru": 1,
+    "aciklama": "Mavi kare levhadaki yukarı ok tek yönlü yolu bildirir; ileri mecburi yön levhası ise yuvarlaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-273",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-cikmaz-yol.svg",
+    "siklar": [
+      "Girişi olmayan yol",
+      "Ana yol - tali yol kavşağı",
+      "Yol ver",
+      "Çıkmaz yol"
+    ],
+    "dogru": 3,
+    "aciklama": "Mavi zemin üzerinde ucu kırmızı bantla kapatılmış beyaz yol sembolü, yolun çıkışı olmadığını bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-274",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-otoyol-baslangici.svg",
+    "siklar": [
+      "Otoyolun sona erdiğini",
+      "Otoyolun başladığını",
+      "İleride üst geçit olduğunu",
+      "İleride tünel olduğunu"
+    ],
+    "dogru": 1,
+    "aciklama": "Yeşil zemin üzerindeki çift şeritli yol ve üst geçit sembolü otoyol başlangıcını gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-275",
+    "konu": "trafik",
+    "metin": "Şekildeki işaretle başlayan yola aşağıdakilerden hangisinin girmesi yasaktır?",
+    "gorsel": "isaret-otoyol-baslangici.svg",
+    "siklar": [
+      "Otomobil",
+      "Otobüs",
+      "Bisiklet",
+      "Kamyon"
+    ],
+    "dogru": 2,
+    "aciklama": "Otoyola yayalar, hayvanlar, motorsuz taşıtlar, bisikletler, traktörler ve iş makineleri giremez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-276",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretinin anlamı nedir?",
+    "gorsel": "isaret-otoyol-sonu.svg",
+    "siklar": [
+      "Otoyol sonu",
+      "Otoyol başlangıcı",
+      "Otoyola giriş yasaktır",
+      "Köprü sonu"
+    ],
+    "dogru": 0,
+    "aciklama": "Otoyol sembolünün üzerindeki kırmızı çapraz çizgi, otoyolun sona erdiğini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-277",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işareti neyi bildirir?",
+    "gorsel": "isaret-ana-yol.svg",
+    "siklar": [
+      "Ana yolu",
+      "Ana yolun sona erdiğini",
+      "Kontrolsüz kavşağı",
+      "Park yerini"
+    ],
+    "dogru": 0,
+    "aciklama": "Beyaz kenarlı sarı baklava biçimli levha, üzerinde bulunulan yolun ana yol olduğunu gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-278",
+    "konu": "trafik",
+    "metin": "Şekildeki levhanın bulunduğu yolda seyreden sürücü için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "isaret-ana-yol.svg",
+    "siklar": [
+      "Her kavşakta durup sağından gelen araçlara yol vermelidir",
+      "Bu yolda öndeki aracı geçmesi yasaktır",
+      "Kavşaklarda tali yoldan gelen araçlara göre ilk geçiş hakkına sahiptir",
+      "Bu yolda park etmesi serbesttir"
+    ],
+    "dogru": 2,
+    "aciklama": "Ana yol levhası, kavşaklarda geçiş hakkının bu yoldaki araçlarda olduğunu bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-279",
+    "konu": "trafik",
+    "metin": "Şekildeki trafik işaretini gören sürücü ne anlamalıdır?",
+    "gorsel": "isaret-ana-yol-sonu.svg",
+    "siklar": [
+      "Ana yola girdiğini",
+      "Üzerinde bulunduğu ana yolun sona erdiğini",
+      "Yolun trafiğe kapandığını",
+      "Bütün yasaklamaların sona erdiğini"
+    ],
+    "dogru": 1,
+    "aciklama": "Sarı baklava levhanın üzerindeki çapraz siyah çizgi ana yolun bittiğini bildirir; sonraki kavşaklarda öncelik kendiliğinden yoktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-280",
+    "konu": "trafik",
+    "metin": "Şekildeki bilgi işareti aşağıdakilerden hangisini bildirir?",
+    "gorsel": "isaret-akaryakit-istasyonu.svg",
+    "siklar": [
+      "Tamirhaneyi",
+      "Telefonu",
+      "Çeşmeyi",
+      "Akaryakıt istasyonunu"
+    ],
+    "dogru": 3,
+    "aciklama": "Mavi levha içindeki yakıt pompası sembolü, yakında akaryakıt istasyonu bulunduğunu gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-281",
+    "konu": "trafik",
+    "metin": "Kavşağa yaklaşan sürücü, ışıklı işaret cihazında şekildeki ışığın yandığını görürse ne yapmalıdır?",
+    "gorsel": "isik-kirmizi.svg",
+    "siklar": [
+      "Yavaşlayarak dikkatle geçmelidir",
+      "Durmalı ve yeşil ışık yanıncaya kadar beklemelidir",
+      "Yol boşsa durmadan geçmelidir",
+      "Hızını artırarak kavşağı boşaltmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kırmızı ışık yolun trafiğe kapalı olduğunu bildirir; sürücü dur çizgisinde durur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-282",
+    "konu": "trafik",
+    "metin": "Yeşil ışıktan sonra şekildeki gibi sarı ışığın yandığını gören ve güvenle durabilecek mesafede olan sürücü ne yapmalıdır?",
+    "gorsel": "isik-sari.svg",
+    "siklar": [
+      "Hızlanarak kavşağı geçmelidir",
+      "Korna çalarak geçmelidir",
+      "Yol trafiğe açıldığı için geçmelidir",
+      "Durmalıdır, çünkü yol trafiğe kapanmak üzeredir"
+    ],
+    "dogru": 3,
+    "aciklama": "Yeşilden sonra yanan sarı ışık yolun kapanmak üzere olduğunu bildirir; güvenle durabilecek sürücü durmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-283",
+    "konu": "trafik",
+    "metin": "Işıklı işaret cihazında şekildeki gibi kırmızı ve sarı ışığın birlikte yanması ne anlama gelir?",
+    "gorsel": "isik-kirmizi-sari.svg",
+    "siklar": [
+      "Yol trafiğe açılmak üzeredir, harekete hazırlanılmalıdır",
+      "Yol trafiğe kapanmak üzeredir",
+      "Cihaz arızalıdır, ışıklara uyulmaz",
+      "Yalnızca sağa dönen araçlar geçebilir"
+    ],
+    "dogru": 0,
+    "aciklama": "Kırmızı ile sarının birlikte yanması yeşilin yanacağını haber verir; sürücü hareket için hazırlanır ancak yeşil yanmadan geçmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-284",
+    "konu": "trafik",
+    "metin": "Şekildeki ışık yanarken kavşağa gelen sürücü için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "isik-yesil.svg",
+    "siklar": [
+      "Mutlaka durup yolu kontrol etmelidir",
+      "Yalnızca düz gidebilir, dönüş yapamaz",
+      "Yol trafiğe açıktır, kavşak uygunsa durmadan geçebilir",
+      "Sarı ışığın yanmasını beklemelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Yeşil ışık yolun trafiğe açık olduğunu bildirir; sürücü kurallara uyarak geçebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-285",
+    "konu": "trafik",
+    "metin": "Şekildeki gibi sarı ışığın fasılalı (aralıklı) olarak yanıp söndüğünü gören sürücü ne yapmalıdır?",
+    "gorsel": "isik-fasilali-sari.svg",
+    "siklar": [
+      "Mutlaka durmalı ve yeşili beklemelidir",
+      "Hızını artırarak geçmelidir",
+      "Yavaşlamalı, yolu kontrol ederek dikkatli geçmelidir",
+      "Geri dönmelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Fasılalı yanıp sönen sarı ışık uyarı anlamındadır; yavaşlanır ve kavşak dikkatle geçilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-286",
+    "konu": "trafik",
+    "metin": "Şekildeki gibi fasılalı (aralıklı) yanıp sönen kırmızı ışık, hangi trafik levhası ile aynı anlamı taşır?",
+    "gorsel": "isik-fasilali-kirmizi.svg",
+    "siklar": [
+      "DUR levhası",
+      "YOL VER levhası",
+      "Girişi olmayan yol levhası",
+      "Taşıt trafiğine kapalı yol levhası"
+    ],
+    "dogru": 0,
+    "aciklama": "Fasılalı kırmızı ışıkta sürücü mutlaka durur, yolu kontrol eder ve uygunsa geçer; bu DUR levhasının anlamıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-287",
+    "konu": "trafik",
+    "metin": "Şekildeki gibi kırmızı ışıkla birlikte sağı gösteren yeşil oklu ışık yanarken sağa dönecek sürücü ne yapmalıdır?",
+    "gorsel": "isik-kirmizi-yesil-ok.svg",
+    "siklar": [
+      "Kırmızı ışık sönene kadar kesinlikle beklemelidir",
+      "Ok yönüne bakmadan düz devam edebilir",
+      "Durmadan ve yavaşlamadan dönmelidir",
+      "Yayalara ve geçiş hakkı olan araçlara engel olmadan ok yönünde dönebilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Yeşil oklu ışık, kırmızı yansa bile ok yönündeki trafiğe yolun açık olduğunu bildirir; dönüş dikkatle yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-288",
+    "konu": "trafik",
+    "metin": "Dikey olarak yerleştirilmiş üç ışıklı bir trafik işaret cihazında ışıkların yukarıdan aşağıya sıralanışı nasıldır?",
+    "siklar": [
+      "Yeşil - sarı - kırmızı",
+      "Kırmızı - sarı - yeşil",
+      "Kırmızı - yeşil - sarı",
+      "Sarı - kırmızı - yeşil"
+    ],
+    "dogru": 1,
+    "aciklama": "Işıklı işaret cihazlarında en üstte kırmızı, ortada sarı, en altta yeşil ışık bulunur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-289",
+    "konu": "trafik",
+    "metin": "Yeşil ışık yanmasına rağmen kavşağın içinde trafik tıkanmış ve araçlar durmaktadır. Kavşağa gelen sürücü ne yapmalıdır?",
+    "siklar": [
+      "Yeşil yandığı için kavşağa girip içeride beklemelidir",
+      "Korna çalarak öndekileri uyarmalıdır",
+      "Karşı şeride geçerek ilerlemelidir",
+      "Kavşağa girmeyip trafiğin açılmasını beklemelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Işık yeşil olsa bile kavşak içinde kalıp diğer yönlerin trafiğini engelleyecekse kavşağa girilmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-290",
+    "konu": "trafik",
+    "metin": "Yayalar için konulmuş ışıklı işaret cihazında kırmızı ışık yanıyorsa yaya ne yapmalıdır?",
+    "siklar": [
+      "Araç gelmiyorsa koşarak geçmelidir",
+      "Taşıt yoluna girmeden beklemelidir",
+      "El işaretiyle araçları durdurup geçmelidir",
+      "Yolun ortasına kadar ilerleyip beklemelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Yaya ışığının kırmızı olması yolun yayalara kapalı olduğunu gösterir; yaya kaldırımda bekler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-291",
+    "konu": "trafik",
+    "metin": "Şekildeki gibi yol ortası kesik çizgiyle ayrılmış iki yönlü yolda sürücü için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "yer-kesik-cizgi.svg",
+    "siklar": [
+      "Çizgiyi hiçbir şekilde aşamaz",
+      "Yol tek yönlüdür, her iki şeridi de kullanabilir",
+      "Kurallara uymak şartıyla çizgiyi aşarak öndeki aracı geçebilir",
+      "Sürekli olarak çizginin üzerinde seyredebilir"
+    ],
+    "dogru": 2,
+    "aciklama": "Kesik yol çizgisi, karşı yön uygunsa ve kurallara uyularak şerit değiştirilebileceğini ve geçme yapılabileceğini gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-292",
+    "konu": "trafik",
+    "metin": "Şekildeki gibi yol ortasında tek devamlı çizgi bulunan yolda aşağıdakilerden hangisi yasaktır?",
+    "gorsel": "yer-devamli-cizgi.svg",
+    "siklar": [
+      "Çizgiyi aşarak öndeki aracı geçmek",
+      "Kendi şeridinde seyretmek",
+      "Hız azaltmak",
+      "Takip mesafesi bırakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Devamlı yol çizgisi aşılmaz; çizginin soluna geçilerek sollama yapılamaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-293",
+    "konu": "trafik",
+    "metin": "Şekildeki gibi yan yana iki devamlı çizgi ile ayrılmış yol için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "yer-cift-devamli-cizgi.svg",
+    "siklar": [
+      "Her iki yöndeki araçların çizgileri aşması yasaktır",
+      "Yalnızca sağdaki araçlar çizgileri aşabilir",
+      "Yalnızca soldaki araçlar çizgileri aşabilir",
+      "Her iki yöndeki araçlar geçme yapabilir"
+    ],
+    "dogru": 0,
+    "aciklama": "Çift devamlı çizgi bölünmüş yol gibi kabul edilir; iki yönde de çizgilerin karşı tarafına geçilemez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-294",
+    "konu": "trafik",
+    "metin": "Şekildeki yolda yan yana devamlı ve kesik çizgi bulunmaktadır. Buna göre hangi araç, kurallara uymak şartıyla çizgiyi aşarak geçme yapabilir?",
+    "gorsel": "yer-kesik-devamli-cizgi.svg",
+    "siklar": [
+      "Yalnız 2 numaralı araç",
+      "Her iki araç da",
+      "Yalnız 1 numaralı araç",
+      "Hiçbiri"
+    ],
+    "dogru": 2,
+    "aciklama": "Devamlı ve kesik çizgi yan yana ise kesik çizgi tarafındaki araç geçebilir; 1 numaralı aracın tarafındaki çizgi kesiktir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-295",
+    "konu": "trafik",
+    "metin": "Şekildeki yolda 2 numaralı aracın sürücüsü için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "yer-kesik-devamli-cizgi.svg",
+    "siklar": [
+      "Karşıdan araç gelmiyorsa çizgiyi aşabilir",
+      "Kendi tarafındaki çizgi devamlı olduğundan çizgiyi aşamaz",
+      "Yalnızca gündüz çizgiyi aşabilir",
+      "Sinyal verirse çizgiyi aşabilir"
+    ],
+    "dogru": 1,
+    "aciklama": "Sürücü kendi tarafındaki çizgiye uyar; 2 numaralı aracın tarafındaki çizgi devamlıdır ve aşılamaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-296",
+    "konu": "trafik",
+    "metin": "Şekilde taşıt yolunu enine kesen, yan yana geniş beyaz çizgilerden oluşan işaretleme neyi gösterir?",
+    "gorsel": "yer-yaya-gecidi.svg",
+    "siklar": [
+      "Dur çizgisini",
+      "Park yerini",
+      "Hız kesici kasisi",
+      "Yaya geçidini"
+    ],
+    "dogru": 3,
+    "aciklama": "Yola paralel geniş beyaz bantlardan oluşan işaretleme, yayaların karşıya geçmesine ayrılmış yaya geçididir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-297",
+    "konu": "trafik",
+    "metin": "Işıklı işaret veya görevli bulunmayan, şekildeki işaretlemenin yapıldığı yere yaklaşan sürücü, geçmekte olan yayaları görürse ne yapmalıdır?",
+    "gorsel": "yer-yaya-gecidi.svg",
+    "siklar": [
+      "Korna çalarak yayaları durdurmalıdır",
+      "Yavaşlamalı, gerekirse durarak yayalara ilk geçiş hakkını vermelidir",
+      "Yayaların arasından dikkatle geçmelidir",
+      "Hızını artırıp yayalardan önce geçmelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Görevli ve ışıklı işaret bulunmayan yaya geçitlerinde ilk geçiş hakkı yayalarındır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-298",
+    "konu": "trafik",
+    "metin": "Şekilde 1 numaralı aracın şeridini kavşaktan önce enine kesen kalın beyaz çizgi neyi ifade eder?",
+    "gorsel": "yer-dur-cizgisi.svg",
+    "siklar": [
+      "Park yerinin sınırını",
+      "Geçme yasağının başladığı yeri",
+      "Yolun tek yönlü olduğunu",
+      "Durulması gerektiğinde aracın duracağı yeri gösteren dur çizgisini"
+    ],
+    "dogru": 3,
+    "aciklama": "Dur çizgisi; kırmızı ışıkta, DUR levhasında veya görevlinin dur işaretinde aracın geçmemesi gereken sınırı gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-299",
+    "konu": "trafik",
+    "metin": "Şekildeki yolda her iki şerit de aynı yöne gitmektedir. Kavşakta sola dönecek sürücü hangi şeritte bulunmalıdır?",
+    "gorsel": "yer-serit-oklari.svg",
+    "siklar": [
+      "1 numaralı şeritte",
+      "2 numaralı şeritte",
+      "İki şeridin ortasında",
+      "Hangisi boşsa o şeritte"
+    ],
+    "dogru": 0,
+    "aciklama": "Şerit içindeki oklar o şeritten gidilebilecek yönü gösterir; sola dönüş oku 1 numaralı şerittedir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-300",
+    "konu": "trafik",
+    "metin": "Şekildeki yolda 2 numaralı şeritte kavşağa giren sürücü, yerdeki oka göre ne yapmalıdır?",
+    "gorsel": "yer-serit-oklari.svg",
+    "siklar": [
+      "Sola dönmelidir",
+      "U dönüşü yapmalıdır",
+      "Düz devam etmelidir",
+      "Şeritte durup beklemelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "2 numaralı şeritteki ok ileriyi göstermektedir; bu şeritten yalnızca düz gidilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-301",
+    "konu": "trafik",
+    "metin": "Şekilde yolun ortasında çapraz çizgilerle taranmış alan için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "yer-tarali-alan.svg",
+    "siklar": [
+      "Bu alan kısa süreli park için ayrılmıştır",
+      "Bu alan geçme (sollama) şerididir",
+      "Araçların bu alana girmesi ve üzerinde seyretmesi yasaktır",
+      "Bu alan yalnızca motosikletlere ayrılmıştır"
+    ],
+    "dogru": 2,
+    "aciklama": "Taralı alanlar trafik akımlarını ayırmak için yapılır; araçlar bu alana giremez, üzerinde duramaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-302",
+    "konu": "trafik",
+    "metin": "Taşıt yolunun en sağında, kaplama kenarı boyunca uzanan devamlı beyaz çizgi neyi belirtir?",
+    "siklar": [
+      "Taşıt yolunun kenarını (banket sınırını)",
+      "Park edilebilecek alanı",
+      "Geçme yasağını",
+      "Yaya geçidini"
+    ],
+    "dogru": 0,
+    "aciklama": "Kenar çizgisi, özellikle gece ve kötü hava koşullarında taşıt yolunun sınırını belirginleştirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-303",
+    "konu": "trafik",
+    "metin": "Şekildeki kontrolsüz kavşakta araçlar okların gösterdiği yönde düz gidecektir. İlk geçiş hakkı hangi araçtadır?",
+    "gorsel": "kavsak-kontrolsuz-sagdan-gelen.svg",
+    "siklar": [
+      "1 numaralı araçta",
+      "Kavşağa hızlı gelen araçta",
+      "Korna çalan araçta",
+      "2 numaralı araçta"
+    ],
+    "dogru": 3,
+    "aciklama": "Kontrolsüz kavşakta soldaki araç sağdan gelene yol verir; 2 numaralı araç 1 numaralı aracın sağından gelmektedir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-304",
+    "konu": "trafik",
+    "metin": "Trafik işareti bulunmayan şekildeki kavşakta her iki otomobil de düz gidecektir. Hangi araç önce geçmelidir?",
+    "gorsel": "kavsak-kontrolsuz-bati-kuzey.svg",
+    "siklar": [
+      "2 numaralı araç",
+      "1 numaralı araç",
+      "Daha büyük olan araç",
+      "Kavşağa önce yaklaşan araç"
+    ],
+    "dogru": 1,
+    "aciklama": "2 numaralı aracın sürücüsüne göre 1 numaralı araç sağdan gelmektedir; bu nedenle ilk geçiş hakkı 1 numaralı araçtadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-305",
+    "konu": "trafik",
+    "metin": "Şekildeki kontrolsüz kavşakta üç otomobil de düz gidecektir. Araçların kavşaktan geçiş sırası nasıl olmalıdır?",
+    "gorsel": "kavsak-kontrolsuz-uc-arac.svg",
+    "siklar": [
+      "1 - 2 - 3",
+      "3 - 1 - 2",
+      "1 - 3 - 2",
+      "2 - 1 - 3"
+    ],
+    "dogru": 3,
+    "aciklama": "Sağı boş olan 2 numaralı araç önce geçer; sonra sağı boşalan 1, en son 1'e yol veren 3 numaralı araç geçer.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-306",
+    "konu": "trafik",
+    "metin": "Şekildeki kavşakta levhalara göre ilk geçiş hakkı hangi araçtadır?",
+    "gorsel": "kavsak-ana-yol-tali-yol.svg",
+    "siklar": [
+      "2 numaralı araçta",
+      "1 numaralı araçta",
+      "Sağdan geldiği için 2 numaralı araçta",
+      "Hangisi önce hareket ederse onda"
+    ],
+    "dogru": 1,
+    "aciklama": "1 numaralı araç ana yol levhası bulunan yoldadır; YOL VER levhası olan tali yoldaki 2 numaralı araç bekler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-307",
+    "konu": "trafik",
+    "metin": "Şekildeki kavşakta 2 numaralı aracın sürücüsü, 1 numaralı aracın sağından geldiği hâlde neden beklemek zorundadır?",
+    "gorsel": "kavsak-ana-yol-tali-yol.svg",
+    "siklar": [
+      "Aracı daha küçük olduğu için",
+      "Düz gittiği için",
+      "Kendi yolunda YOL VER levhası bulunduğu için",
+      "Kavşağa daha geç geldiği için"
+    ],
+    "dogru": 2,
+    "aciklama": "Sağdan gelen aracın önceliği yalnızca kontrolsüz kavşaklarda geçerlidir; levha varsa levhaya uyulur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-308",
+    "konu": "trafik",
+    "metin": "Şekildeki kavşakta 1 numaralı aracın sürücüsü ne yapmalıdır?",
+    "gorsel": "kavsak-dur-levhasi.svg",
+    "siklar": [
+      "Mutlaka durmalı, 2 ve 3 numaralı araçlar geçtikten sonra geçmelidir",
+      "Yavaşlayıp 2 numaralı araçtan önce geçmelidir",
+      "Durmadan, 3 numaralı araca yol vererek geçmelidir",
+      "Korna çalarak ilk önce geçmelidir"
+    ],
+    "dogru": 0,
+    "aciklama": "1 numaralı aracın yolunda DUR levhası vardır; sürücü durur ve ana yoldaki araçlara yol verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-309",
+    "konu": "trafik",
+    "metin": "Şekildeki kavşakta ana yolda seyreden araçlar hangileridir?",
+    "gorsel": "kavsak-dur-levhasi.svg",
+    "siklar": [
+      "2 ve 3 numaralı araçlar",
+      "1 ve 2 numaralı araçlar",
+      "1 ve 3 numaralı araçlar",
+      "Yalnız 1 numaralı araç"
+    ],
+    "dogru": 0,
+    "aciklama": "Sarı baklava biçimli ana yol levhaları 2 ve 3 numaralı araçların bulunduğu yoldadır; 1 numaralı araç DUR levhalı tali yoldadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-310",
+    "konu": "trafik",
+    "metin": "Şekildeki kontrolsüz kavşakta 1 numaralı araç sola dönecek, 2 numaralı araç düz gidecektir. İlk geçiş hakkı hangisindedir?",
+    "gorsel": "kavsak-sola-donen-duz-giden.svg",
+    "siklar": [
+      "1 numaralı araçta",
+      "Sinyal veren araçta",
+      "2 numaralı araçta",
+      "Kavşağa önce giren araçta"
+    ],
+    "dogru": 2,
+    "aciklama": "Kavşakta dönüş yapan sürücüler, karşıdan gelip düz geçmekte olan araçlara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-311",
+    "konu": "trafik",
+    "metin": "Şekildeki kontrolsüz kavşakta 2 numaralı araç, sesli ve ışıklı uyarı işaretlerini kullanarak görev hâlinde seyreden bir ambulanstır. İlk geçiş hakkı hangi araçtadır?",
+    "gorsel": "kavsak-gecis-ustunlugu.svg",
+    "siklar": [
+      "1 numaralı araçta",
+      "2 numaralı araçta",
+      "Sağdan geldiği için 1 numaralı araçta",
+      "Kavşağa önce yaklaşan araçta"
+    ],
+    "dogru": 1,
+    "aciklama": "Bütün sürücüler, görev hâlindeki geçiş üstünlüğüne sahip araçlara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-312",
+    "konu": "trafik",
+    "metin": "Şekildeki kavşakta 1 numaralı araç düz gidecek, 3 numaralı araç sola dönecek, 2 numaralı araç ise YOL VER levhası bulunan yoldan gelmektedir. Geçiş sırası nasıl olmalıdır?",
+    "gorsel": "kavsak-ana-yolda-sola-donen.svg",
+    "siklar": [
+      "3 - 1 - 2",
+      "2 - 1 - 3",
+      "1 - 2 - 3",
+      "1 - 3 - 2"
+    ],
+    "dogru": 3,
+    "aciklama": "Ana yolda düz giden 1 önce geçer; ana yolda dönüş yapan 3 ona yol verir; tali yoldaki 2 en son geçer.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-313",
+    "konu": "trafik",
+    "metin": "Şekildeki kavşakta sağa dönmekte olan 1 numaralı aracın sürücüsü, gireceği yoldaki yaya geçidinden bir yayanın geçtiğini görürse ne yapmalıdır?",
+    "gorsel": "kavsak-saga-donus-yaya.svg",
+    "siklar": [
+      "Korna çalarak yayayı durdurmalıdır",
+      "Durup yayanın geçmesini beklemelidir",
+      "Yayanın önünden hızla geçmelidir",
+      "Yayanın etrafından dolanarak dönmelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Dönüş yapan sürücüler, girecekleri yolda karşıya geçen yayalara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-314",
+    "konu": "trafik",
+    "metin": "Şekildeki kontrolsüz kavşakta 1 numaralı araç otomobil, 2 numaralı araç bisiklettir. İlk geçiş hakkı hangisindedir?",
+    "gorsel": "kavsak-motorsuz-arac.svg",
+    "siklar": [
+      "2 numaralı araçta, çünkü sağdan gelmektedir",
+      "2 numaralı araçta, çünkü daha küçüktür",
+      "Kavşağa önce giren araçta",
+      "1 numaralı araçta, çünkü motorsuz araçlar motorlu araçlara yol verir"
+    ],
+    "dogru": 3,
+    "aciklama": "Kontrolsüz kavşaklarda motorsuz araç sürücüleri motorlu araçlara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-315",
+    "konu": "trafik",
+    "metin": "Şekildeki dönel kavşakta 1 numaralı araç kavşağın içinde dönmekte, 2 numaralı araç ise kavşağa girmek üzeredir. İlk geçiş hakkı hangi araçtadır?",
+    "gorsel": "kavsak-donel.svg",
+    "siklar": [
+      "1 numaralı araçta",
+      "2 numaralı araçta",
+      "Sağdan geldiği için 2 numaralı araçta",
+      "Hızı fazla olan araçta"
+    ],
+    "dogru": 0,
+    "aciklama": "Dönel kavşağa gelen sürücüler, dönel kavşak içindeki araçlara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-316",
+    "konu": "trafik",
+    "metin": "Trafik polisi, ışıklı trafik işaret cihazı ve trafik levhası bulunmayan kavşaklara ne ad verilir?",
+    "siklar": [
+      "Kontrollü kavşak",
+      "Dönel kavşak",
+      "Kontrolsüz kavşak",
+      "Köprülü kavşak"
+    ],
+    "dogru": 2,
+    "aciklama": "Geçiş hakkının görevli, ışık veya levhayla düzenlenmediği kavşaklar kontrolsüz kavşaktır; genel geçiş hakkı kuralları uygulanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-317",
+    "konu": "trafik",
+    "metin": "Kontrolsüz bir kavşağa aynı anda gelen lastik tekerlekli traktör ile otomobilden hangisi ötekine yol vermelidir?",
+    "siklar": [
+      "Otomobil sürücüsü traktöre yol vermelidir",
+      "Soldan gelen sağdakine yol vermelidir",
+      "Traktör sürücüsü otomobile yol vermelidir",
+      "Hangisi daha yavaşsa o yol vermelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Kontrolsüz kavşaklarda lastik tekerlekli traktör ve iş makinesi sürücüleri diğer motorlu araçlara ilk geçiş hakkını verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-318",
+    "konu": "trafik",
+    "metin": "Tali yoldan ana yola çıkmak isteyen sürücü ne yapmalıdır?",
+    "siklar": [
+      "Ana yoldan gelen araçlara ilk geçiş hakkını vermelidir",
+      "Sağından gelmiyorsa hiçbir araca yol vermemelidir",
+      "Ana yoldaki araçların durmasını beklemelidir",
+      "Sinyal vererek doğrudan ana yola girmelidir"
+    ],
+    "dogru": 0,
+    "aciklama": "Tali yoldan ana yola çıkan sürücüler, ana yoldan gelen araçlara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-319",
+    "konu": "trafik",
+    "metin": "Bir otoparktan veya garajdan karayoluna çıkan sürücü, karayolundan gelen araçlara karşı nasıl davranmalıdır?",
+    "siklar": [
+      "Sağdan geldiği için önce kendisi geçmelidir",
+      "Korna çalarak yol istemelidir",
+      "Karayolundaki araçları durdurarak çıkmalıdır",
+      "Karayolundan gelen araçlara ilk geçiş hakkını vermelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir iz veya mülkten karayoluna çıkan sürücüler, karayolundan gelen araçlara yol vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-320",
+    "konu": "trafik",
+    "metin": "Bölünmüş bir yola çıkmak isteyen sürücü, ilk geçiş hakkını kime vermelidir?",
+    "siklar": [
+      "Arkasından gelen araçlara",
+      "Bölünmüş yoldan geçmekte olan araçlara",
+      "Yalnızca toplu taşıma araçlarına",
+      "Hiçbir araca; geçiş hakkı kendisindedir"
+    ],
+    "dogru": 1,
+    "aciklama": "Bölünmüş yola çıkan sürücüler, bu yoldan geçen araçlara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-321",
+    "konu": "trafik",
+    "metin": "Kavşağa yaklaşan sürücü, doğru geçmekte olan bir tramvayla karşılaşırsa ne yapmalıdır?",
+    "siklar": [
+      "Tramvaydan önce geçmelidir",
+      "Tramvayın durmasını işaret etmelidir",
+      "Tramvay sağdan gelmiyorsa beklemeden geçmelidir",
+      "Tramvaya ilk geçiş hakkını vermelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Bütün sürücüler, doğru geçmekte olan tramvaylara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-322",
+    "konu": "trafik",
+    "metin": "Sesli ve ışıklı uyarı işareti vererek yaklaşan bir itfaiye aracını fark eden sürücü ne yapmalıdır?",
+    "siklar": [
+      "Hızını artırarak önünden gitmelidir",
+      "Yolu açmalı, gerekiyorsa sağa yanaşıp durmalıdır",
+      "Şeridini koruyup aynı hızla devam etmelidir",
+      "Aracı hemen arkasından takip etmelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Geçiş üstünlüğüne sahip araçların uyarısını alan sürücüler, bu araçların geçişini kolaylaştırmak için yer açmak ve gerekirse durmak zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-323",
+    "konu": "trafik",
+    "metin": "Kavşakta trafiği yöneten polisin şekildeki gibi bir kolunu dik olarak yukarı kaldırması ne anlama gelir?",
+    "gorsel": "isaret-polis-kol-yukari.svg",
+    "siklar": [
+      "Yol bütün yönlere açıktır",
+      "Yalnızca sağa dönen araçlar geçebilir",
+      "Yol bütün yönlere kapalıdır",
+      "Araçlar hızlanmalıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Trafik polisinin kolunu yukarı kaldırması bütün yönlerdeki trafiğin durması gerektiğini bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-324",
+    "konu": "trafik",
+    "metin": "Trafik polisi şekildeki gibi kollarını iki yana açmış durumdadır. Buna göre aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "isaret-polis-kollar-yana.svg",
+    "siklar": [
+      "Polisin önünde ve arkasında kalan trafiğe yol kapalı, kollarının gösterdiği yöndeki trafiğe açıktır",
+      "Yol bütün yönlere kapalıdır",
+      "Polisin önünde ve arkasında kalan trafiğe yol açık, kollarının gösterdiği yöndeki trafiğe kapalıdır",
+      "Yol bütün yönlere açıktır"
+    ],
+    "dogru": 0,
+    "aciklama": "Kolların yana açılması, polisin yüzünün ve sırtının dönük olduğu yönlerdeki trafiği durdurur; kol doğrultusundaki trafik akar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-325",
+    "konu": "trafik",
+    "metin": "Trafik polisinin, avuç içi yere bakacak şekilde kolunu aşağı yukarı sallaması sürücüye neyi bildirir?",
+    "siklar": [
+      "Yavaşlaması gerektiğini",
+      "Hızlanması gerektiğini",
+      "Sağa dönmesi gerektiğini",
+      "Geri gitmesi gerektiğini"
+    ],
+    "dogru": 0,
+    "aciklama": "Kolun avuç içi aşağıda olacak şekilde aşağı yukarı hareket ettirilmesi yavaşlama işaretidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-326",
+    "konu": "trafik",
+    "metin": "Gece vakti trafik polisinin, kırmızı ışıklı işaret çubuğunu yaklaşan araca doğru sallaması ne anlama gelir?",
+    "siklar": [
+      "Sürücünün hızlanması gerektiği",
+      "Yolun bütün araçlara açık olduğu",
+      "Sürücünün durması gerektiği",
+      "Sürücünün uzun farlarını yakması gerektiği"
+    ],
+    "dogru": 2,
+    "aciklama": "Geceleyin kırmızı ışıklı çubuğun ya da kırmızı ışığın sallanması, yöneltildiği sürücü için dur işaretidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-327",
+    "konu": "trafik",
+    "metin": "Işıklı trafik işaret cihazında kırmızı ışık yanarken trafik polisi sürücüye geç işareti vermektedir. Sürücü ne yapmalıdır?",
+    "siklar": [
+      "Yeşil ışık yanana kadar beklemelidir",
+      "Polisin işaretine uyarak geçmelidir",
+      "Sarı ışığın yanmasını beklemelidir",
+      "Önce durup sonra kendi kararına göre davranmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Trafik polisinin işaretleri, ışıklı işaretlerden ve levhalardan önce gelir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-328",
+    "konu": "trafik",
+    "metin": "Okul geçidinde görevli, elindeki DUR levhasını kaldırarak araçlara işaret vermektedir. Sürücü ne yapmalıdır?",
+    "siklar": [
+      "Görevli trafik polisi olmadığı için durmadan geçmelidir",
+      "Yavaşlayıp öğrencilerin arasından geçmelidir",
+      "Korna çalarak öğrencileri uyarıp geçmelidir",
+      "Durmalı ve görevli yol verene kadar beklemelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Okul geçidi görevlilerinin verdiği dur işaretine bütün sürücüler uymak zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-329",
+    "konu": "trafik",
+    "metin": "Trafiği düzenleyen işaretlerin öncelik sırası aşağıdakilerden hangisinde doğru verilmiştir?",
+    "siklar": [
+      "Işıklı trafik işaretleri - trafik polisi - trafik levhaları - yer işaretlemeleri",
+      "Trafik polisi - ışıklı trafik işaretleri - trafik levhaları - yer işaretlemeleri",
+      "Trafik levhaları - ışıklı trafik işaretleri - trafik polisi - yer işaretlemeleri",
+      "Yer işaretlemeleri - trafik levhaları - ışıklı trafik işaretleri - trafik polisi"
+    ],
+    "dogru": 1,
+    "aciklama": "Öncelik sırası; trafik görevlisinin işaretleri, ışıklı işaretler, trafik levhaları ve yer işaretlemeleri biçimindedir; en son genel kurallar uygulanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-330",
+    "konu": "trafik",
+    "metin": "Işıklı trafik işaret cihazı ile trafik levhasının birlikte bulunduğu ve cihazın çalıştığı bir kavşakta sürücü öncelikle hangisine uymalıdır?",
+    "siklar": [
+      "Trafik levhasına",
+      "Yer işaretlemelerine",
+      "Sağdan gelen araç kuralına",
+      "Işıklı trafik işaret cihazına"
+    ],
+    "dogru": 3,
+    "aciklama": "Işıklı trafik işaretleri, trafik levhalarından ve yer işaretlemelerinden önce gelir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-331",
+    "konu": "trafik",
+    "metin": "Bir yol kesiminde trafik levhasının bildirdiği ile yer işaretlemesinin bildirdiği birbirinden farklıysa sürücü hangisine uymalıdır?",
+    "siklar": [
+      "Trafik levhasına",
+      "Yer işaretlemesine",
+      "Hangisi işine gelirse ona",
+      "Hiçbirine; kendi kararına göre davranmalıdır"
+    ],
+    "dogru": 0,
+    "aciklama": "Öncelik sırasında trafik levhaları yer işaretlemelerinden önce gelir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-332",
+    "konu": "trafik",
+    "metin": "Işıklı trafik işaret cihazı arızalı olan ve trafik polisi bulunmayan bir kavşakta YOL VER levhası gören sürücü neye göre hareket etmelidir?",
+    "siklar": [
+      "Arızalı ışık yeşil kabul edilerek geçmelidir",
+      "Yalnızca sağdan gelen araçlara yol vermelidir",
+      "Levhaya uyarak diğer yoldaki araçlara yol vermelidir",
+      "Levha geçersiz sayıldığından önce kendisi geçmelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Görevli yoksa ve ışıklı cihaz çalışmıyorsa sıradaki işaret olan trafik levhalarına uyulur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-333",
+    "konu": "trafik",
+    "metin": "Tehlike uyarı işaretlerinin ortak biçimi aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Kırmızı çerçeveli daire",
+      "Mavi zeminli daire",
+      "Kırmızı çerçeveli, tepesi yukarıda üçgen",
+      "Mavi zeminli dikdörtgen"
+    ],
+    "dogru": 2,
+    "aciklama": "Tehlike uyarı işaretleri genel olarak beyaz zeminli, kırmızı çerçeveli ve tepesi yukarıda eşkenar üçgen biçimindedir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-334",
+    "konu": "trafik",
+    "metin": "Kırmızı çerçeveli, beyaz zeminli yuvarlak levhalar genel olarak neyi bildirir?",
+    "siklar": [
+      "Yasaklama veya kısıtlamayı",
+      "Mecburiyeti",
+      "Yaklaşılan tehlikeyi",
+      "Hizmet tesislerini"
+    ],
+    "dogru": 0,
+    "aciklama": "Kırmızı çerçeveli yuvarlak levhalar trafik tanzim işaretlerinin yasaklama ve kısıtlama bildiren grubudur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-335",
+    "konu": "trafik",
+    "metin": "Aşağıdakilerden hangisi, arkadan bakıldığında bile tanınabilmesi için sekizgen biçiminde yapılmış tek trafik levhasıdır?",
+    "siklar": [
+      "YOL VER levhası",
+      "Ana yol levhası",
+      "Girişi olmayan yol levhası",
+      "DUR levhası"
+    ],
+    "dogru": 3,
+    "aciklama": "DUR levhası kırmızı zeminli sekizgen biçimiyle diğer bütün levhalardan ayrılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-336",
+    "konu": "trafik",
+    "metin": "Tepesi aşağıya bakan, kırmızı çerçeveli üçgen biçimindeki levha aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Dikkat",
+      "Yol ver",
+      "Kontrolsüz kavşak",
+      "Dur"
+    ],
+    "dogru": 1,
+    "aciklama": "Tehlike uyarı üçgenlerinin tepesi yukarıdadır; tepesi aşağıda olan tek üçgen levha YOL VER levhasıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-337",
+    "konu": "trafik",
+    "metin": "Tehlike uyarı işaretini gören sürücünün genel olarak yapması gereken ilk şey nedir?",
+    "siklar": [
+      "Hızını artırarak tehlikeli bölgeden çıkmak",
+      "Aracını hemen durdurmak",
+      "Dörtlü ikaz ışıklarını yakıp geri dönmek",
+      "Hızını azaltmak ve dikkatini artırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Tehlike uyarı işaretleri sürücüye ilerideki tehlikeyi önceden bildirir; sürücü yavaşlayıp kontrollü ilerlemelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-338",
+    "konu": "trafik",
+    "metin": "Bilgi işaretlerinin temel amacı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Sürücülere belirli davranışları yasaklamak",
+      "Yol, yer, yön, mesafe ve hizmet tesisleri hakkında bilgi vermek",
+      "Yoldaki tehlikeleri önceden haber vermek",
+      "Araçların teknik durumunu denetlemek"
+    ],
+    "dogru": 1,
+    "aciklama": "Bilgi işaretleri sürücülere yolculukta kolaylık sağlayacak yer, yön, mesafe ve tesis bilgilerini verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-339",
+    "konu": "trafik",
+    "metin": "Otoyollarda kullanılan yön ve bilgi levhalarının zemin rengi hangisidir?",
+    "siklar": [
+      "Mavi",
+      "Kahverengi",
+      "Yeşil",
+      "Sarı"
+    ],
+    "dogru": 2,
+    "aciklama": "Otoyollardaki bilgi levhaları yeşil zemin üzerine beyaz yazılıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-340",
+    "konu": "trafik",
+    "metin": "Tarihî ve turistik yerleri gösteren bilgi levhalarının zemin rengi hangisidir?",
+    "siklar": [
+      "Kahverengi",
+      "Yeşil",
+      "Kırmızı",
+      "Sarı"
+    ],
+    "dogru": 0,
+    "aciklama": "Tarihî ve turistik yerlerin yön ve bilgi levhaları kahverengi zemin üzerine beyaz yazılıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-341",
+    "konu": "trafik",
+    "metin": "Yol yapım, bakım ve onarım çalışmaları sırasında geçici olarak kullanılan uyarı levhalarının zemin rengi hangisidir?",
+    "siklar": [
+      "Sarı",
+      "Mavi",
+      "Yeşil",
+      "Kahverengi"
+    ],
+    "dogru": 0,
+    "aciklama": "Yol çalışması bölgelerindeki geçici trafik levhaları, dikkat çekmesi için sarı zeminli yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-342",
+    "konu": "trafik",
+    "metin": "Trafik işaretleri ile ilgili olarak aşağıdakilerden hangisinin yapılması yasaktır?",
+    "siklar": [
+      "Levhaların bildirdiği kurallara uymak",
+      "Hasar görmüş bir levhayı yetkililere bildirmek",
+      "Levhaların üzerine yazı yazmak veya yerlerini değiştirmek",
+      "Levhaları görebilmek için hızı azaltmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Trafik işaretlerini kaldırmak, yerini değiştirmek, üzerine yazı yazmak veya görünmelerini engellemek yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-343",
+    "konu": "trafik",
+    "metin": "Trafik tanzim işaretleri grubunda aşağıdakilerden hangileri yer alır?",
+    "siklar": [
+      "Yalnızca tehlike bildiren üçgen levhalar",
+      "Yasaklama, kısıtlama ve mecburiyet bildiren levhalar",
+      "Yalnızca yer ve yön bildiren levhalar",
+      "Yalnızca yol çizgileri ve oklar"
+    ],
+    "dogru": 1,
+    "aciklama": "Trafik tanzim işaretleri, yol kullanıcılarının uyması gereken yasaklama, kısıtlama ve mecburiyetleri bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-344",
+    "konu": "trafik",
+    "metin": "Demiryolu geçidinin hemen önünde bulunan, kırmızı-beyaz renkli çapraz (X) biçimindeki levha neyi bildirir?",
+    "siklar": [
+      "Geçidin trafiğe kapatıldığını",
+      "Yolun çıkmaz olduğunu",
+      "Geçitte park edilebileceğini",
+      "Demiryolu hemzemin geçidinin bulunduğu yeri"
+    ],
+    "dogru": 3,
+    "aciklama": "Çapraz biçimli levha demiryolu hemzemin geçidinin hemen önüne konur ve geçidin yerini gösterir.",
+    "kaynak": "ozgun"
+  }
+]
