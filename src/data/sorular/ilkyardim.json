@@ -1,0 +1,2074 @@
+[
+  {
+    "id": "ilk-001",
+    "konu": "ilkyardim",
+    "metin": "Ani hastalık veya kaza durumunda, sağlık görevlileri gelene kadar olay yerinde eldeki imkânlarla yapılan ilaçsız uygulamalara ne ad verilir?",
+    "siklar": [
+      "Rehabilitasyon",
+      "Ameliyat",
+      "İlk yardım",
+      "Acil tedavi"
+    ],
+    "dogru": 2,
+    "aciklama": "İlk yardım; olay yerinde, mevcut araç gereçle ve ilaç kullanılmadan yapılan geçici uygulamalardır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-002",
+    "konu": "ilkyardim",
+    "metin": "İlk yardım ile acil tedaviyi birbirinden ayıran temel özellik aşağıdakilerden hangisidir?",
+    "siklar": [
+      "İlk yardımın yalnızca hastanede, acil tedavinin ise olay yerinde yapılması",
+      "İlk yardımın ilaçsız ve eldeki malzemelerle, acil tedavinin ise sağlık personelince tıbbi yöntemlerle yapılması",
+      "Acil tedavide hiçbir tıbbi araç gereç kullanılmaması",
+      "İlk yardımın yalnızca doktorlar tarafından uygulanabilmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "İlk yardımı eğitim almış herkes ilaçsız olarak uygular; acil tedavi ise sağlık personelinin tıbbi araç ve ilaçla yaptığı müdahaledir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-003",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdakilerden hangisi ilk yardımın öncelikli amaçlarından biri değildir?",
+    "siklar": [
+      "İyileşmeyi kolaylaştırmak",
+      "Hasta veya yaralının durumunun kötüleşmesini önlemek",
+      "Hasta veya yaralının kesin tedavisini olay yerinde tamamlamak",
+      "Yaşamsal fonksiyonların sürdürülmesini sağlamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Kesin tedavi sağlık kuruluşunda yapılır; ilk yardımın amacı yaşamı korumak, kötüleşmeyi önlemek ve iyileşmeyi kolaylaştırmaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-004",
+    "konu": "ilkyardim",
+    "metin": "İlk yardımın temel uygulamaları doğru sırasıyla aşağıdakilerden hangisinde verilmiştir?",
+    "siklar": [
+      "Kurtarma - Koruma - Bildirme",
+      "Bildirme - Kurtarma - Koruma",
+      "Koruma - Bildirme - Kurtarma",
+      "Koruma - Kurtarma - Bildirme"
+    ],
+    "dogru": 2,
+    "aciklama": "İlk yardımın temel uygulamaları KBK olarak bilinir: önce olay yeri güvenliği sağlanır (koruma), sonra 112'ye haber verilir (bildirme), ardından müdahale edilir (kurtarma).",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-005",
+    "konu": "ilkyardim",
+    "metin": "İlk yardımın temel uygulamalarından olan \"Koruma\" ile anlatılmak istenen aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Yaralıyı en yakın hastaneye götürmek",
+      "Olay yerinde yeni tehlikeleri önlemek için güvenlik önlemleri almak",
+      "Yaralının üzerini battaniye ile örtmek",
+      "Olayı telefonla sağlık kuruluşuna bildirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Koruma, kaza sonrası oluşabilecek ikinci bir kazayı ve yeni tehlikeleri önlemek için olay yerinin güvenliğini sağlamaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-006",
+    "konu": "ilkyardim",
+    "metin": "Türkiye'de acil sağlık yardımı istemek için aranması gereken telefon numarası aşağıdakilerden hangisidir?",
+    "siklar": [
+      "182",
+      "184",
+      "118",
+      "112"
+    ],
+    "dogru": 3,
+    "aciklama": "Ambulans dâhil tüm acil yardım çağrıları tek numara olan 112 Acil Çağrı Merkezi üzerinden yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-007",
+    "konu": "ilkyardim",
+    "metin": "112 arandığında aşağıdakilerden hangisinin yapılması yanlıştır?",
+    "siklar": [
+      "Olayı kısaca söyleyip karşı tarafın sorularını beklemeden telefonu kapatmak",
+      "Yaralı sayısını ve yaralıların durumunu bildirmek",
+      "Sakin olmak ve sorulara net cevap vermek",
+      "Olay yerinin adresini bilinen noktalarla tarif etmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Çağrı merkezi gerekli bilgileri aldığını söylemeden telefon kapatılmamalıdır; aksi hâlde ekip eksik bilgiyle yola çıkar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-008",
+    "konu": "ilkyardim",
+    "metin": "I. Kesin yer ve adres\nII. Hasta/yaralı sayısı ve durumu\nIII. Yaralıların kimlik ve meslek bilgileri\n\n112 arandığında verilenlerden hangilerinin bildirilmesi önceliklidir?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 1,
+    "aciklama": "Ekiplerin doğru yere, doğru donanımla ulaşması için adres ile yaralı sayısı ve durumu bildirilir; kimlik ve meslek bilgisi öncelikli değildir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-009",
+    "konu": "ilkyardim",
+    "metin": "I. Sağlık kuruluşuna haber verilmesi\nII. Olay yerinde temel yaşam desteği yapılması\nIII. Ambulans ekiplerince müdahale edilmesi\nIV. Hastane acil servisinde müdahale edilmesi\n\nHayat kurtarma zincirinin halkalarından hangilerini ilk yardımcı gerçekleştirir?",
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "dogru": 0,
+    "aciklama": "Zincirin ilk iki halkası olan haber verme ve olay yerinde temel yaşam desteği ilk yardımcının görevidir; diğer iki halka sağlık personelince yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-010",
+    "konu": "ilkyardim",
+    "metin": "Hayat kurtarma zincirinin son halkası aşağıdakilerden hangisidir?",
+    "siklar": [
+      "112'nin aranması",
+      "Hastane acil servisinde yapılan müdahale",
+      "Ambulans ekibinin olay yerine ulaşması",
+      "Olay yerinde temel yaşam desteği yapılması"
+    ],
+    "dogru": 1,
+    "aciklama": "Zincir; haber verme, olay yerinde temel yaşam desteği, ambulans ekibinin müdahalesi ve son olarak hastane acil servisindeki müdahale ile tamamlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-011",
+    "konu": "ilkyardim",
+    "metin": "İlk yardımın ABC'sinde \"A\" harfi neyi ifade eder?",
+    "siklar": [
+      "Hava yolu açıklığının sağlanmasını",
+      "Solunumun değerlendirilmesini",
+      "Kan dolaşımının değerlendirilmesini",
+      "Ambulansın çağrılmasını"
+    ],
+    "dogru": 0,
+    "aciklama": "ABC'de A hava yolunun açılmasını, B solunumun, C ise dolaşımın değerlendirilmesini ifade eder.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-012",
+    "konu": "ilkyardim",
+    "metin": "İlk yardımın ABC'sindeki \"C\" basamağında aşağıdakilerden hangisi değerlendirilir?",
+    "siklar": [
+      "Vücut sıcaklığı",
+      "Hava yolu açıklığı",
+      "Dolaşım",
+      "Solunum"
+    ],
+    "dogru": 2,
+    "aciklama": "C basamağı dolaşımın değerlendirilmesi ve sağlanmasıdır; A hava yolu, B ise solunumdur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-013",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdakilerden hangisi iyi bir ilk yardımcıda bulunması gereken özelliklerden biri değildir?",
+    "siklar": [
+      "İnsan vücudu hakkında temel bilgiye sahip olması",
+      "Telaşlı ve aceleci davranması",
+      "Önce kendi can güvenliğini koruması",
+      "Çevredeki imkânları değerlendirebilmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "İlk yardımcı sakin ve kendine güvenli olmalıdır; telaş hem ilk yardımcıyı hem de yaralıyı tehlikeye atar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-014",
+    "konu": "ilkyardim",
+    "metin": "Olay yerine ulaşan ilk yardımcının her şeyden önce dikkat etmesi gereken husus aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Yaralıların eşyalarını toplamak",
+      "Kendisinin ve çevredekilerin can güvenliğini sağlamak",
+      "Yaralıları hemen araçtan dışarı çıkarmak",
+      "Kazanın nasıl olduğunu araştırmak"
+    ],
+    "dogru": 1,
+    "aciklama": "İlk yardımcı zarar görürse kimseye yardım edemez; bu nedenle ilk iş olay yerinin ve kendisinin güvenliğini sağlamaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-015",
+    "konu": "ilkyardim",
+    "metin": "Kaza yerinde ilk yardımcının aşağıdakilerden hangisini yapması yanlıştır?",
+    "siklar": [
+      "Olay yerini görünür biçimde işaretlemesi",
+      "Yaralıların hepsini hemen kucaklayıp yol kenarına taşıması",
+      "Meraklı kişileri olay yerinden uzaklaştırması",
+      "Kazaya karışan aracın kontağını kapatması"
+    ],
+    "dogru": 1,
+    "aciklama": "Hayati bir tehlike yoksa yaralılar yerinden oynatılmaz; gereksiz hareket özellikle omurga yaralanmalarında kalıcı hasara yol açabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-016",
+    "konu": "ilkyardim",
+    "metin": "I. Aracın kontağını kapatmak\nII. El frenini çekmek\nIII. Araç LPG'li ise bagajı açarak havalandırmak\n\nKaza yapmış bir araçta yangın ve patlama riskini azaltmak için verilenlerden hangileri yapılmalıdır?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 3,
+    "aciklama": "Kontağın kapatılması, el freninin çekilmesi ve LPG'li araçta bagajın açılması olay yerini güvenli hâle getiren önlemlerdir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-017",
+    "konu": "ilkyardim",
+    "metin": "Kaza yerinde akaryakıt sızıntısı varsa aşağıdakilerden hangisinin yapılması en tehlikelidir?",
+    "siklar": [
+      "112'ye haber verilmesi",
+      "Olay yerinde sigara içilmesi",
+      "Aracın kontağının kapatılması",
+      "Çevredekilerin uzaklaştırılması"
+    ],
+    "dogru": 1,
+    "aciklama": "Yakıt sızıntısı olan yerde sigara, kibrit ve çakmak gibi ateş kaynakları yangın ve patlamaya neden olabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-018",
+    "konu": "ilkyardim",
+    "metin": "Çok sayıda yaralının bulunduğu bir kazada, yaralıların durumlarının ağırlığına göre sıralanıp müdahale önceliğinin belirlenmesine ne ad verilir?",
+    "siklar": [
+      "Reanimasyon",
+      "Triyaj",
+      "Atel",
+      "Turnike"
+    ],
+    "dogru": 1,
+    "aciklama": "Triyaj, sınırlı imkânla en çok kişinin kurtarılabilmesi için yaralıların öncelik sırasına göre ayrılmasıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-019",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdaki yaralılardan hangisine ilk yardımda öncelik verilmelidir?",
+    "siklar": [
+      "Kolunda sıyrık bulunan",
+      "Ayak bileği burkulmuş olan",
+      "Ön kolunda kapalı kırık olan",
+      "Solunumu durmuş olan"
+    ],
+    "dogru": 3,
+    "aciklama": "Solunumu durmuş kişi dakikalar içinde hayatını kaybedebileceği için öncelik her zaman solunum ve dolaşımı tehlikede olan yaralıdadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-020",
+    "konu": "ilkyardim",
+    "metin": "Bir kazada aşağıdaki yaralılardan hangisi en son sevk edilir?",
+    "siklar": [
+      "Bilinci kapalı olan",
+      "Solunum güçlüğü çeken",
+      "Bacağında sıyrık ve hafif ezik olan",
+      "Şiddetli dış kanaması olan"
+    ],
+    "dogru": 2,
+    "aciklama": "Hayati tehlikesi bulunmayan hafif yaralılar, ağır yaralılardan sonra sevk edilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-021",
+    "konu": "ilkyardim",
+    "metin": "Kazazedenin bilinç durumunu kontrol etmek için aşağıdakilerden hangisi yapılır?",
+    "siklar": [
+      "Ayağa kaldırılıp yürütülmeye çalışılır",
+      "Yüzüne soğuk su dökülür",
+      "Omuzlarına hafifçe dokunup yüksek sesle \"İyi misiniz?\" diye sorulur",
+      "Ağzına su verilerek yutup yutmadığına bakılır"
+    ],
+    "dogru": 2,
+    "aciklama": "Bilinç, omuzlara hafifçe dokunup seslenerek kontrol edilir; tepki vermiyorsa bilinci kapalı kabul edilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-022",
+    "konu": "ilkyardim",
+    "metin": "Bilinci kapalı kazazedenin solunum yapıp yapmadığı hangi yöntemle değerlendirilir?",
+    "siklar": [
+      "Rentek manevrasıyla",
+      "Heimlich manevrasıyla",
+      "Turnike uygulamasıyla",
+      "Bak - Dinle - Hisset yöntemiyle"
+    ],
+    "dogru": 3,
+    "aciklama": "Göğüs hareketlerine bakılır, solunum sesi dinlenir ve nefes yanakta hissedilmeye çalışılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-023",
+    "konu": "ilkyardim",
+    "metin": "Bak - Dinle - Hisset yöntemiyle solunum kontrolü ne kadar süreyle yapılır?",
+    "siklar": [
+      "3 dakika",
+      "10 saniye",
+      "1 dakika",
+      "5 dakika"
+    ],
+    "dogru": 1,
+    "aciklama": "Solunum kontrolü 10 saniye sürdürülür; bu sürede normal solunum yoksa temel yaşam desteğine geçilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-024",
+    "konu": "ilkyardim",
+    "metin": "Bak - Dinle - Hisset yönteminde \"bak\" basamağında neye bakılır?",
+    "siklar": [
+      "Göz bebeklerinin büyüklüğüne",
+      "Yaradaki kanamanın miktarına",
+      "Cildin rengine",
+      "Göğüs kafesinin solunum hareketlerine"
+    ],
+    "dogru": 3,
+    "aciklama": "İlk yardımcı göğsün inip kalkmasına bakar, solunum sesini dinler ve nefesi yanağında hisseder.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-025",
+    "konu": "ilkyardim",
+    "metin": "Bilinci kapalı kazazedelerde hava yolunun tıkanmasına en sık yol açan durum aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Dilin geriye kaçması",
+      "Nabzın hızlanması",
+      "Kaburgaların kırılması",
+      "Kan basıncının düşmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Bilinç kaybında kaslar gevşer ve dil geriye düşerek hava yolunu kapatabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-026",
+    "konu": "ilkyardim",
+    "metin": "Boyun yaralanması şüphesi bulunmayan bilinçsiz kazazedenin hava yolunu açmak için hangi pozisyon verilir?",
+    "siklar": [
+      "Ayakların yukarı kaldırıldığı pozisyon",
+      "Yüzüstü yatış pozisyonu",
+      "Baş geri - çene yukarı pozisyonu",
+      "Çenenin göğse değdirildiği pozisyon"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir el alına, diğer elin parmakları çeneye konup baş geriye itilerek dil kökü hava yolundan uzaklaştırılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-027",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdakilerden hangisi yaşam bulgularından biri değildir?",
+    "siklar": [
+      "Nabız",
+      "Boy uzunluğu",
+      "Solunum",
+      "Vücut sıcaklığı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yaşam bulguları bilinç, solunum, dolaşım (nabız), vücut sıcaklığı ve kan basıncıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-028",
+    "konu": "ilkyardim",
+    "metin": "Sağlıklı yetişkin bir insanın dinlenme hâlindeki dakikadaki solunum sayısı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "12-20",
+      "50-60",
+      "30-40",
+      "4-8"
+    ],
+    "dogru": 0,
+    "aciklama": "Sağlıklı yetişkinlerde dakikadaki solunum sayısı 12-20 arasındadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-029",
+    "konu": "ilkyardim",
+    "metin": "Sağlıklı yetişkin bir insanın dinlenme hâlindeki dakikadaki nabız sayısı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "60-100",
+      "180-200",
+      "20-40",
+      "140-160"
+    ],
+    "dogru": 0,
+    "aciklama": "Yetişkinlerde dinlenme hâlindeki normal nabız dakikada 60-100 atımdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-030",
+    "konu": "ilkyardim",
+    "metin": "Kalbin kasılıp gevşemesi sırasında kanın atardamar duvarına yaptığı basınca ne ad verilir?",
+    "siklar": [
+      "Kan basıncı (tansiyon)",
+      "Nabız",
+      "Solunum",
+      "Vücut ısısı"
+    ],
+    "dogru": 0,
+    "aciklama": "Kanın damar duvarına uyguladığı basınç kan basıncıdır; nabız ise bu atımın damarda hissedilmesidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-031",
+    "konu": "ilkyardim",
+    "metin": "Yetişkinlerde ve çocuklarda dolaşımın değerlendirilmesi için nabız öncelikle nereden alınır?",
+    "siklar": [
+      "Topuk damarından",
+      "Şakak atardamarından",
+      "Ayak sırtı atardamarından",
+      "Şah damarından"
+    ],
+    "dogru": 3,
+    "aciklama": "Yetişkin ve çocuklarda dolaşım, boynun iki yanındaki şah damarından nabız alınarak değerlendirilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-032",
+    "konu": "ilkyardim",
+    "metin": "Bebeklerde dolaşımın değerlendirilmesi için nabız nereden alınır?",
+    "siklar": [
+      "Kol atardamarından",
+      "Şakak atardamarından",
+      "Bilek atardamarından",
+      "Şah damarından"
+    ],
+    "dogru": 0,
+    "aciklama": "Bebeklerin boynu kısa olduğundan nabız, kolun iç yüzündeki kol atardamarından alınır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-033",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdakilerden hangisi kazazedenin ikinci değerlendirmesi kapsamında yapılır?",
+    "siklar": [
+      "Solunumun 10 saniye kontrol edilmesi",
+      "Kalp masajına başlanması",
+      "Baştan aşağı kontrol edilerek yara, kırık ve kanama aranması",
+      "Hava yolunun açılması"
+    ],
+    "dogru": 2,
+    "aciklama": "Birinci değerlendirmede hava yolu, solunum ve dolaşım kontrol edilir; ikinci değerlendirmede görüşerek bilgi alınır ve baştan aşağı kontrol yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-034",
+    "konu": "ilkyardim",
+    "metin": "Kalbi durmuş bir insanda beyin hücreleri oksijensizliğe bağlı olarak ortalama ne kadar süre sonra hasar görmeye başlar?",
+    "siklar": [
+      "15-20 dakika",
+      "4-6 dakika",
+      "1 saat",
+      "30-40 dakika"
+    ],
+    "dogru": 1,
+    "aciklama": "Beyin oksijensizliğe çok duyarlıdır; dolaşım durduktan 4-6 dakika sonra beyin hasarı başlar, bu yüzden temel yaşam desteği gecikmemelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-035",
+    "konu": "ilkyardim",
+    "metin": "Solunumu ve/veya kalbi durmuş kişiye yapay solunum ve dış kalp masajı uygulanarak yaşamsal işlevlerin sürdürülmesine ne ad verilir?",
+    "siklar": [
+      "Koma pozisyonu",
+      "Heimlich manevrası",
+      "Temel yaşam desteği",
+      "Şok pozisyonu"
+    ],
+    "dogru": 2,
+    "aciklama": "Temel yaşam desteği; hava yolunun açılması, yapay solunum ve dış kalp masajı ile kan ve oksijen dolaşımının sürdürülmesidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-036",
+    "konu": "ilkyardim",
+    "metin": "Yetişkinlerde temel yaşam desteği uygulanırken kalp masajı ve yapay solunum hangi oranda yapılır?",
+    "siklar": [
+      "15 kalp masajı - 5 yapay solunum",
+      "5 kalp masajı - 1 yapay solunum",
+      "30 kalp masajı - 2 yapay solunum",
+      "2 kalp masajı - 30 yapay solunum"
+    ],
+    "dogru": 2,
+    "aciklama": "Temel yaşam desteğinde 30 göğüs basısının ardından 2 yapay solunum verilir ve bu döngü kesintisiz sürdürülür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-037",
+    "konu": "ilkyardim",
+    "metin": "Yetişkine dış kalp masajı yapılırken göğüs kemiği yaklaşık kaç santimetre aşağı inecek şekilde bası uygulanır?",
+    "siklar": [
+      "10 cm",
+      "15 cm",
+      "5 cm",
+      "1 cm"
+    ],
+    "dogru": 2,
+    "aciklama": "Yetişkinde bası, göğüs kemiği yaklaşık 5 cm çökecek kuvvette yapılır; daha yüzeysel bası kanı pompalamaya yetmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-038",
+    "konu": "ilkyardim",
+    "metin": "Dış kalp masajında dakikadaki bası hızı ne olmalıdır?",
+    "siklar": [
+      "200-220",
+      "100-120",
+      "20-30",
+      "40-50"
+    ],
+    "dogru": 1,
+    "aciklama": "Kalp masajı dakikada 100-120 bası olacak ritimde uygulanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-039",
+    "konu": "ilkyardim",
+    "metin": "Yetişkine dış kalp masajı yapılırken eller nereye yerleştirilir?",
+    "siklar": [
+      "Karın boşluğunun üzerine",
+      "Göğüs kemiğinin alt yarısına, göğsün ortasına",
+      "Sol köprücük kemiğinin üzerine",
+      "Boynun ön yüzüne"
+    ],
+    "dogru": 1,
+    "aciklama": "Bası, bir elin topuğu göğsün ortasına (göğüs kemiğinin alt yarısına) konup diğer el üzerine kenetlenerek yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-040",
+    "konu": "ilkyardim",
+    "metin": "Dış kalp masajı yapılacak kazazede nasıl bir zemine ve hangi pozisyonda yatırılmalıdır?",
+    "siklar": [
+      "Yumuşak bir zemine yan yatar şekilde",
+      "Sert bir zemine yüzüstü",
+      "Sert ve düz bir zemine sırtüstü",
+      "Yumuşak bir yatağa sırtüstü"
+    ],
+    "dogru": 2,
+    "aciklama": "Basının etkili olabilmesi için kazazede sert ve düz zeminde sırtüstü yatmalıdır; yumuşak zeminde bası kuvveti kaybolur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-041",
+    "konu": "ilkyardim",
+    "metin": "Yetişkine dış kalp masajı yaparken ilk yardımcının kolları nasıl olmalıdır?",
+    "siklar": [
+      "Dirsekler bükülü ve gevşek",
+      "Bir kol gergin, diğeri yaralının alnında",
+      "Dirsekler bükülmeden, kollar gergin ve göğse dik",
+      "Kollar göğse yatay konumda"
+    ],
+    "dogru": 2,
+    "aciklama": "İlk yardımcı dirseklerini bükmeden, omuzları göğsün üzerine gelecek şekilde vücut ağırlığıyla dik olarak bası yapar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-042",
+    "konu": "ilkyardim",
+    "metin": "Bebeklerde dış kalp masajı nasıl uygulanır?",
+    "siklar": [
+      "Bir elin iki parmağıyla",
+      "İki elin topuğuyla",
+      "Yumrukla",
+      "Tek elin topuğuyla"
+    ],
+    "dogru": 0,
+    "aciklama": "Bebeklerde göğüs yapısı küçük ve hassas olduğundan masaj iki parmakla, göğüs kemiği yaklaşık 4 cm çökecek şekilde yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-043",
+    "konu": "ilkyardim",
+    "metin": "Çocuklarda (1-8 yaş) dış kalp masajı nasıl uygulanır?",
+    "siklar": [
+      "Yalnızca başparmakla",
+      "Bir elin iki parmağıyla",
+      "İki elin topuğuyla tüm vücut ağırlığı verilerek",
+      "Tek elin topuğuyla"
+    ],
+    "dogru": 3,
+    "aciklama": "Çocuklarda kalp masajı tek elin topuğuyla, göğüs kemiği yaklaşık 5 cm çökecek şekilde yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-044",
+    "konu": "ilkyardim",
+    "metin": "Bebeklere yapay solunum hangi yöntemle uygulanır?",
+    "siklar": [
+      "Göğse bası yapılarak",
+      "Yalnızca ağızdan ağza",
+      "Yalnızca ağızdan buruna",
+      "Ağızdan ağız ve buruna"
+    ],
+    "dogru": 3,
+    "aciklama": "Bebeğin yüzü küçük olduğundan ilk yardımcı ağzını bebeğin ağız ve burnunu birlikte kavrayacak şekilde yerleştirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-045",
+    "konu": "ilkyardim",
+    "metin": "Yetişkine ağızdan ağza yapay solunum yapılırken kazazedenin burnu neden kapatılır?",
+    "siklar": [
+      "Kazazedenin bilincini açmak için",
+      "Mideye hava gitmesini sağlamak için",
+      "Verilen havanın burundan dışarı kaçmasını önlemek için",
+      "Burun kanamasını önlemek için"
+    ],
+    "dogru": 2,
+    "aciklama": "Burun kapatılmazsa üflenen hava akciğerlere gitmeden burundan dışarı çıkar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-046",
+    "konu": "ilkyardim",
+    "metin": "Yapay solunumun etkili olduğunu gösteren bulgu aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Göz bebeklerinin büyümesi",
+      "Hava verildiğinde göğsün yükselmesi",
+      "Dudakların morarması",
+      "Midenin şişmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Verilen hava akciğerlere ulaşıyorsa göğüs kafesi yükselir; midenin şişmesi havanın yanlış yere gittiğini gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-047",
+    "konu": "ilkyardim",
+    "metin": "Temel yaşam desteğine başlayan ilk yardımcı uygulamayı ne zamana kadar sürdürmelidir?",
+    "siklar": [
+      "Kazazedenin yakınları gelene kadar",
+      "En fazla 2 dakika boyunca",
+      "İlk 30 bası tamamlanana kadar",
+      "Kazazede normal solumaya başlayana veya sağlık ekibi gelene kadar"
+    ],
+    "dogru": 3,
+    "aciklama": "Temel yaşam desteği; yaşam belirtileri geri dönene, sağlık ekibi devralana ya da ilk yardımcı tükenene kadar kesintisiz sürdürülür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-048",
+    "konu": "ilkyardim",
+    "metin": "Bilinci kapalı olan ve normal solunumu bulunmayan yetişkin bir kazazede için 112 arandıktan sonra ilk olarak ne yapılmalıdır?",
+    "siklar": [
+      "Ayakları 30 cm yükseltilmelidir",
+      "30 kalp masajı ile temel yaşam desteğine başlanmalıdır",
+      "Ağzından su verilmelidir",
+      "Koma pozisyonuna getirilmelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Solunumu olmayan bilinçsiz kişiye vakit kaybetmeden 30 kalp masajı - 2 yapay solunum döngüsüyle temel yaşam desteği uygulanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-049",
+    "konu": "ilkyardim",
+    "metin": "Dış kalp masajında bası ile gevşeme süreleri arasındaki ilişki nasıl olmalıdır?",
+    "siklar": [
+      "Gevşeme hiç beklenmeden üst üste bası yapılmalıdır",
+      "Her basıdan sonra 10 saniye beklenmelidir",
+      "Bası süresi gevşeme süresinin üç katı olmalıdır",
+      "Bası ve gevşeme süreleri birbirine eşit olmalıdır"
+    ],
+    "dogru": 3,
+    "aciklama": "Kalbin yeniden kanla dolabilmesi için her basıdan sonra göğsün eski hâline dönmesine eşit süreyle izin verilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-050",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdakilerden hangisi kısmi hava yolu tıkanıklığının belirtisidir?",
+    "siklar": [
+      "Kişinin konuşamaması ve renginin morarması",
+      "Kişinin hiç nefes alamaması",
+      "Kişinin öksürebilmesi ve konuşabilmesi",
+      "Kişinin bilincini tamamen kaybetmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Kısmi tıkanmada hava geçişi sürdüğü için kişi öksürebilir, nefes alabilir ve konuşabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-051",
+    "konu": "ilkyardim",
+    "metin": "Yemek yerken boğazına lokma kaçan, öksürebilen ve konuşabilen kişiye nasıl davranılmalıdır?",
+    "siklar": [
+      "Hemen Heimlich manevrası yapılmalıdır",
+      "Dokunulmamalı, öksürmeye teşvik edilmelidir",
+      "Bol su içirilmelidir",
+      "Sırtüstü yatırılıp kalp masajı yapılmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kısmi tıkanmada en etkili yöntem kişinin kendi öksürüğüdür; müdahale edilmeden öksürmesi desteklenir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-052",
+    "konu": "ilkyardim",
+    "metin": "Nefes alamayan, konuşamayan, rengi morarmaya başlayan ve ellerini boynuna götüren kişide aşağıdakilerden hangisinden şüphelenilir?",
+    "siklar": [
+      "Kısmi hava yolu tıkanıklığından",
+      "Güneş çarpmasından",
+      "Tam hava yolu tıkanıklığından",
+      "Kan şekeri düşüklüğünden"
+    ],
+    "dogru": 2,
+    "aciklama": "Hava giriş çıkışının tümüyle kesildiği tam tıkanmada kişi konuşamaz, öksüremez ve acı çekerek ellerini boynuna götürür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-053",
+    "konu": "ilkyardim",
+    "metin": "Tam hava yolu tıkanıklığı olan bilinci açık yetişkine yapılan karına bası uygulaması hangi adla bilinir?",
+    "siklar": [
+      "Triyaj",
+      "Heimlich manevrası",
+      "Trendelenburg pozisyonu",
+      "Rentek manevrası"
+    ],
+    "dogru": 1,
+    "aciklama": "Heimlich manevrasında karına yapılan basılarla akciğerlerdeki hava yabancı cismi dışarı iter.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-054",
+    "konu": "ilkyardim",
+    "metin": "Heimlich manevrasında ilk yardımcı yumruk yaptığı elini kazazedenin neresine yerleştirir?",
+    "siklar": [
+      "Göbek ile göğüs kemiğinin alt ucu arasına",
+      "Göğüs kemiğinin tam üzerine",
+      "Boynun ön yüzüne",
+      "Göbeğin altına, kasık bölgesine"
+    ],
+    "dogru": 0,
+    "aciklama": "Yumruk, göbeğin üstünde ve göğüs kemiğinin alt ucunun altında kalan bölgeye konur; bası içe ve yukarı doğru yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-055",
+    "konu": "ilkyardim",
+    "metin": "Heimlich manevrasında karına yapılan bası hangi yönde uygulanır?",
+    "siklar": [
+      "Yalnızca aşağı doğru",
+      "İçe ve yukarı doğru",
+      "Dışa ve aşağı doğru",
+      "Sağdan sola doğru"
+    ],
+    "dogru": 1,
+    "aciklama": "Bası içe ve yukarı doğru yapılarak diyafram itilir ve akciğerlerdeki havanın cismi dışarı atması sağlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-056",
+    "konu": "ilkyardim",
+    "metin": "Tam hava yolu tıkanıklığı olan bilinci açık bebeğe hangi ilk yardım uygulanır?",
+    "siklar": [
+      "Yetişkinlerdeki gibi ayakta karnına bası yapılır",
+      "Ağzına su verilerek cismin yutulması sağlanır",
+      "Ayaklarından tutulup baş aşağı sallanır",
+      "Baş aşağıda olacak şekilde yüzüstü ön kola yatırılıp sırtına vurulur"
+    ],
+    "dogru": 3,
+    "aciklama": "Bebek ön kola yüzüstü, başı gövdesinden aşağıda yatırılır ve kürek kemikleri arasına 5 kez vurulur; gerekirse sırtüstü çevrilip göğse bası yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-057",
+    "konu": "ilkyardim",
+    "metin": "Heimlich manevrası uygulanırken kazazedenin bilinci kapanır ve solunumu durursa ne yapılmalıdır?",
+    "siklar": [
+      "Koma pozisyonuna getirilip beklenmelidir",
+      "Karına basıya ayakta devam edilmelidir",
+      "Ağzına su dökülmelidir",
+      "Yere yatırılıp temel yaşam desteğine başlanmalıdır"
+    ],
+    "dogru": 3,
+    "aciklama": "Bilinci kapanan ve solumayan kişi sert zemine yatırılır, 112 aranır ve temel yaşam desteği uygulanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-058",
+    "konu": "ilkyardim",
+    "metin": "Açık kırmızı renkte olan ve kalp atımlarına uyumlu biçimde kesik kesik fışkırarak akan kanama türü hangisidir?",
+    "siklar": [
+      "Kılcal damar kanaması",
+      "İç kanama",
+      "Atardamar kanaması",
+      "Toplardamar kanaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Atardamarlar oksijenli kanı yüksek basınçla taşıdığından kan açık kırmızıdır ve fışkırır tarzda akar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-059",
+    "konu": "ilkyardim",
+    "metin": "Koyu kırmızı renkte olan ve taşma tarzında sürekli akan kanama türü hangisidir?",
+    "siklar": [
+      "Atardamar kanaması",
+      "Burun kanaması",
+      "Toplardamar kanaması",
+      "Kılcal damar kanaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplardamarlar oksijeni azalmış kanı düşük basınçla taşır; kan koyu renklidir ve sızarak akar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-060",
+    "konu": "ilkyardim",
+    "metin": "Küçük kabarcıklar şeklinde, sızıntı tarzında olan ve genellikle kendiliğinden duran kanama türü hangisidir?",
+    "siklar": [
+      "Atardamar kanaması",
+      "Kılcal damar kanaması",
+      "İç kanama",
+      "Toplardamar kanaması"
+    ],
+    "dogru": 1,
+    "aciklama": "Kılcal damar kanamaları yüzeysel sıyrıklarda görülür, sızıntı şeklindedir ve hafif baskıyla durur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-061",
+    "konu": "ilkyardim",
+    "metin": "Dış kanamalarda ilk yardım olarak öncelikle aşağıdakilerden hangisi yapılır?",
+    "siklar": [
+      "Yara sıcak suyla yıkanır",
+      "Hemen turnike uygulanır",
+      "Yara üzerine temiz bir bezle doğrudan baskı uygulanır",
+      "Yaraya pamuk yapıştırılır"
+    ],
+    "dogru": 2,
+    "aciklama": "Kanamayı durdurmanın ilk ve en etkili yolu yara üzerine temiz bezle doğrudan bası yapmaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-062",
+    "konu": "ilkyardim",
+    "metin": "Kanayan yara üzerine konulan bez kanla ıslanırsa ne yapılmalıdır?",
+    "siklar": [
+      "Bez kaldırılıp yara pamukla silinmelidir",
+      "Bez kaldırılıp yara açık bırakılmalıdır",
+      "Bası tamamen bırakılmalıdır",
+      "Bez kaldırılmadan üzerine ikinci bir bez konup baskıya devam edilmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "İlk bez kaldırılırsa oluşmaya başlayan pıhtı bozulur; bu yüzden bez alınmaz, üzerine yenisi eklenir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-063",
+    "konu": "ilkyardim",
+    "metin": "Kolunda kanama olan ve kırık şüphesi bulunmayan yaralıda, baskıya ek olarak aşağıdakilerden hangisi kanamanın azalmasına yardım eder?",
+    "siklar": [
+      "Kanayan kolun kalp seviyesinin üzerine kaldırılması",
+      "Kanayan kolun sürekli hareket ettirilmesi",
+      "Kanayan bölgeye sıcak uygulama yapılması",
+      "Kanayan kolun aşağı sarkıtılması"
+    ],
+    "dogru": 0,
+    "aciklama": "Kanayan bölge kalp seviyesinden yukarıda tutulursa o bölgeye giden kan basıncı azalır ve kanama yavaşlar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-064",
+    "konu": "ilkyardim",
+    "metin": "Kol ve bacaklardaki kanamalarda, başka yöntemlerle durdurulamayan durumlarda en son çare olarak başvurulan uygulama hangisidir?",
+    "siklar": [
+      "Turnike",
+      "Atel",
+      "Soğuk uygulama",
+      "Elastik bandaj"
+    ],
+    "dogru": 0,
+    "aciklama": "Turnike (boğucu sargı), dokulara zarar verebileceği için ancak diğer yöntemler yetersiz kaldığında uygulanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-065",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdaki durumlardan hangisinde turnike uygulanması uygundur?",
+    "siklar": [
+      "Burun kanamasında",
+      "Baştaki yüzeysel kesikte",
+      "Kılcal damar kanamasında",
+      "Uzuv kopması ile birlikte durdurulamayan kanamada"
+    ],
+    "dogru": 3,
+    "aciklama": "Turnike; uzuv kopması gibi hayatı tehdit eden ve basıyla durdurulamayan kol-bacak kanamalarında kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-066",
+    "konu": "ilkyardim",
+    "metin": "Turnike uygulamasında aşağıdakilerden hangisinin kullanılması sakıncalıdır?",
+    "siklar": [
+      "İp veya tel",
+      "Üçgen sargı",
+      "Kravat",
+      "Geniş kumaş şerit"
+    ],
+    "dogru": 0,
+    "aciklama": "İp ve tel gibi ince malzemeler dokuyu keser; turnike için en az 8-10 cm genişliğinde kumaş türü malzeme kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-067",
+    "konu": "ilkyardim",
+    "metin": "Turnike kol ve bacağın hangi bölgelerine uygulanır?",
+    "siklar": [
+      "Doğrudan dirsek ve diz ekleminin üzerine",
+      "Yalnızca el ve ayak bileğine",
+      "Kolda bilek ile dirsek arasına, bacakta ayak bileği ile diz arasına",
+      "Kolda dirsek ile omuz arasına, bacakta diz ile kalça arasına"
+    ],
+    "dogru": 3,
+    "aciklama": "Turnike tek kemik bulunan üst kol ve uyluk bölgelerine uygulanır; çift kemikli bölgelerde damar kemikler arasında kaldığından sıkıştırılamaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-068",
+    "konu": "ilkyardim",
+    "metin": "Turnike uygulanan yaralı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "siklar": [
+      "Yaralı en kısa sürede sağlık kuruluşuna ulaştırılır",
+      "Turnikenin üzeri görünmeyecek şekilde örtülür",
+      "Turnike için geniş ve esnemeyen malzeme kullanılır",
+      "Turnikenin uygulandığı saat yazılır"
+    ],
+    "dogru": 1,
+    "aciklama": "Turnikenin üzeri kapatılmaz; sağlık ekibinin fark edebilmesi için açıkta bırakılır ve uygulama saati yaralının üzerine yazılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-069",
+    "konu": "ilkyardim",
+    "metin": "Kopan uzuv parçası sağlık kuruluşuna nasıl ulaştırılmalıdır?",
+    "siklar": [
+      "Sıcak suyla dolu bir kaba konularak",
+      "Açıkta, bir gazete kâğıdına sarılarak",
+      "Temiz, su geçirmez bir torbaya konup bu torba buzlu su bulunan ikinci bir torbaya yerleştirilerek",
+      "Doğrudan buz kalıplarının arasına gömülerek"
+    ],
+    "dogru": 2,
+    "aciklama": "Kopan parça buzla doğrudan temas etmemelidir; su geçirmez torbaya konur, bu torba buzlu suda taşınır ve yaralıyla aynı araçla sevk edilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-070",
+    "konu": "ilkyardim",
+    "metin": "Burun kanaması olan kişiye yapılacak ilk yardımda baş hangi pozisyonda tutulur?",
+    "siklar": [
+      "Sağa çevrilmiş",
+      "Ayaklardan aşağıda",
+      "Hafifçe öne eğik",
+      "Geriye doğru yatırılmış"
+    ],
+    "dogru": 2,
+    "aciklama": "Kişi oturtulur, başı hafifçe öne eğilir ve burun kanatları yaklaşık 5 dakika sıkılır; baş geriye atılırsa kan genze kaçar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-071",
+    "konu": "ilkyardim",
+    "metin": "Burun kanamasında aşağıdakilerden hangisinin yapılması yanlıştır?",
+    "siklar": [
+      "Kişinin oturtulması",
+      "Kişinin sakinleştirilmesi",
+      "Burun kanatlarının iki parmakla sıkılması",
+      "Başın geriye doğru yatırılması"
+    ],
+    "dogru": 3,
+    "aciklama": "Baş geriye yatırılırsa kan boğaza ve mideye kaçarak bulantıya ve solunum yolunun tıkanmasına neden olabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-072",
+    "konu": "ilkyardim",
+    "metin": "Trafik kazası geçiren ve kulağından kan gelen bilinci açık yaralıya nasıl ilk yardım uygulanır?",
+    "siklar": [
+      "Başı geriye yatırılarak sırtüstü bekletilir",
+      "Kulağı tıkanmadan temiz bezle kapatılır ve kanayan kulak altta kalacak şekilde yan yatırılır",
+      "Kulağına sıkıca pamuk tıkanır",
+      "Kulağının içi suyla yıkanır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kulak kanaması kafa travmasının belirtisi olabilir; kanın dışarı akması engellenmez, kulak tıkanmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-073",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdakilerden hangisi iç kanama belirtilerinden biri değildir?",
+    "siklar": [
+      "Huzursuzluk ve baş dönmesi",
+      "Nabzın yavaş ve güçlü olması",
+      "Cildin soğuk, soluk ve nemli olması",
+      "Kişinin susuzluk hissetmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "İç kanamada kan kaybına bağlı şok gelişir; nabız hızlı ve zayıftır, cilt soğuk ve soluktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-074",
+    "konu": "ilkyardim",
+    "metin": "İç kanama şüphesi olan bilinci açık yaralıya aşağıdakilerden hangisi yapılmaz?",
+    "siklar": [
+      "Üzerinin örtülerek sıcak tutulması",
+      "Sırtüstü yatırılıp ayaklarının 30 cm yükseltilmesi",
+      "Yaşam bulgularının sık sık kontrol edilmesi",
+      "Ağızdan yiyecek ve içecek verilmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "İç kanamada yaralıya ağızdan hiçbir şey verilmez; şok pozisyonu verilir, üzeri örtülür ve hızla sevk edilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-075",
+    "konu": "ilkyardim",
+    "metin": "Kalp-damar sisteminin yaşamsal organlara yeterince kanlanma sağlayamaması sonucu ortaya çıkan ve tansiyon düşüklüğüyle seyreden duruma ne ad verilir?",
+    "siklar": [
+      "Şok",
+      "Burkulma",
+      "Koma",
+      "Havale"
+    ],
+    "dogru": 0,
+    "aciklama": "Şok, dolaşımın yetersiz kalması sonucu doku ve organların yeterince kanlanamamasıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-076",
+    "konu": "ilkyardim",
+    "metin": "Şoktaki bir kişide aşağıdaki belirtilerden hangisi görülür?",
+    "siklar": [
+      "Cildin sıcak, kuru ve kırmızı olması",
+      "Kan basıncının yükselmesi",
+      "Solunumun yavaş ve derin olması",
+      "Nabzın hızlı ve zayıf olması"
+    ],
+    "dogru": 3,
+    "aciklama": "Şokta kan basıncı düşer; nabız hızlı ve zayıf, solunum hızlı ve yüzeysel, cilt soğuk, soluk ve nemlidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-077",
+    "konu": "ilkyardim",
+    "metin": "Şok pozisyonu aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Sırtüstü yatırıp bacakları yaklaşık 30 cm yukarı kaldırmak",
+      "Yüzüstü yatırıp başı yana çevirmek",
+      "Yan yatırıp dizleri karna çekmek",
+      "Oturtup başı öne eğmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Bacakların 30 cm yükseltilmesi kanın beyin ve kalp gibi hayati organlara yönelmesini sağlar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-078",
+    "konu": "ilkyardim",
+    "metin": "Şok pozisyonunda bacakların yukarı kaldırılmasının amacı nedir?",
+    "siklar": [
+      "Vücut ısısını düşürmek",
+      "Bacaklardaki kırığın kaynamasını sağlamak",
+      "Beyin ve kalp gibi hayati organlara giden kan miktarını artırmak",
+      "Yaralının rahat uyumasını sağlamak"
+    ],
+    "dogru": 2,
+    "aciklama": "Bacaklar yükseltildiğinde kan yer çekimiyle gövdeye döner ve hayati organların kanlanması artar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-079",
+    "konu": "ilkyardim",
+    "metin": "Şoktaki yaralının üzerinin örtülmesinin nedeni aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Yaralının terlemesini sağlamak",
+      "Vücut ısısının düşmesini önlemek",
+      "Yaralının hareket etmesini engellemek",
+      "Kanamayı durdurmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Şokta vücut ısısı düşer; yaralı örtülerek sıcak tutulur, ancak aşırı ısıtılmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-080",
+    "konu": "ilkyardim",
+    "metin": "Bilinci kapalı olan ancak solunumu ve nabzı bulunan kazazedeye hangi pozisyon verilir?",
+    "siklar": [
+      "Yarı oturuş pozisyonu",
+      "Şok pozisyonu",
+      "Koma (iyileşme) pozisyonu",
+      "Baş aşağı pozisyon"
+    ],
+    "dogru": 2,
+    "aciklama": "Yan yatış şeklindeki koma pozisyonu, dilin geriye kaçmasını ve kusmuğun soluk borusuna gitmesini önler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-081",
+    "konu": "ilkyardim",
+    "metin": "Koma pozisyonunun kazazedeye sağladığı en önemli yarar aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Hava yolunun açık kalması ve kusmuğun dışarı akması",
+      "Kanamanın tamamen durması",
+      "Kırık kemiklerin sabitlenmesi",
+      "Vücut ısısının yükselmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Yan yatırılan bilinçsiz kişide dil geriye kaçmaz, ağızdaki sıvılar dışarı akar ve hava yolu açık kalır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-082",
+    "konu": "ilkyardim",
+    "metin": "Solunum güçlüğü çeken bilinci açık kazazedeye hangi pozisyon verilmelidir?",
+    "siklar": [
+      "Sırtüstü, baş aşağıda pozisyon",
+      "Ayaklar 30 cm yukarıda sırtüstü pozisyon",
+      "Yarı oturuş pozisyonu",
+      "Yüzüstü yatış pozisyonu"
+    ],
+    "dogru": 2,
+    "aciklama": "Yarı oturuş pozisyonunda akciğerler daha rahat genişler ve solunum kolaylaşır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-083",
+    "konu": "ilkyardim",
+    "metin": "Kısa süreli ve yüzeysel bilinç kaybına ne ad verilir?",
+    "siklar": [
+      "Felç",
+      "Şok",
+      "Koma",
+      "Bayılma"
+    ],
+    "dogru": 3,
+    "aciklama": "Bayılma (senkop), beyne giden kan akışının geçici olarak azalmasıyla oluşan kısa süreli bilinç kaybıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-084",
+    "konu": "ilkyardim",
+    "metin": "Başının döndüğünü ve bayılacağını söyleyen kişiye nasıl ilk yardım uygulanır?",
+    "siklar": [
+      "Sıcak bir ortama alınıp üzeri kalın örtülür",
+      "Sırtüstü yatırılıp ayakları 30 cm kadar yükseltilir",
+      "Yüzüne tokat atılır",
+      "Ayakta tutulup yürütülür"
+    ],
+    "dogru": 1,
+    "aciklama": "Ayakların yükseltilmesi beyne giden kan akışını artırır; ayrıca sıkan giysiler gevşetilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-085",
+    "konu": "ilkyardim",
+    "metin": "Yutkunma ve öksürük gibi reflekslerin ve dış uyaranlara karşı tepkinin kaybolduğu uzun süreli bilinç kaybına ne ad verilir?",
+    "siklar": [
+      "Koma",
+      "Bayılma",
+      "Kramp",
+      "Baş dönmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Koma, reflekslerin ve uyaranlara tepkinin azaldığı ya da yok olduğu uzun süreli bilinç kaybıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-086",
+    "konu": "ilkyardim",
+    "metin": "Sara (epilepsi) krizi geçiren kişiye yapılan aşağıdaki uygulamalardan hangisi doğrudur?",
+    "siklar": [
+      "Kasılmalarını engellemek için kollarını ve bacaklarını sıkıca tutmak",
+      "Kendine gelmesi için soğan veya kolonya koklatmak",
+      "Kilitlenen çenesini açmak için ağzına kaşık sokmak",
+      "Başını çarpmaması için çevresindeki sert ve kesici cisimleri uzaklaştırmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Sara krizinde kasılmalar engellenmez, ağza bir şey sokulmaz; kişinin kendine zarar vermesini önlemek için çevresi güvenli hâle getirilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-087",
+    "konu": "ilkyardim",
+    "metin": "Yüksek ateşe bağlı havale geçiren çocuğa yapılacak ilk yardım aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Giysilerini çıkarıp ılık suyla vücudunu silmek veya ılık duş aldırmak",
+      "Kalın battaniyeye sarmak",
+      "Buzlu suyla dolu küvete yatırmak",
+      "Sıcak içecek içirmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Ateşli havalede amaç vücut ısısını düşürmektir; ılık su uygulaması ısıyı yavaş ve güvenli biçimde azaltır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-088",
+    "konu": "ilkyardim",
+    "metin": "Kan şekeri düştüğü için terleyen, titreyen ve hâlsizleşen bilinci açık şeker hastasına ne verilmelidir?",
+    "siklar": [
+      "Şekerli içecek veya şeker",
+      "Tuzlu ayran",
+      "Acı kahve",
+      "Sade maden suyu"
+    ],
+    "dogru": 0,
+    "aciklama": "Kan şekeri düşen ve bilinci açık olan kişiye ağızdan şeker ya da şekerli içecek verilerek kan şekeri yükseltilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-089",
+    "konu": "ilkyardim",
+    "metin": "Göğsünde sıkıştırıcı tarzda şiddetli ağrı olan, bu ağrı sol kola ve çeneye yayılan bilinci açık kişiye hangi pozisyon verilmelidir?",
+    "siklar": [
+      "Ayaklar yukarıda sırtüstü pozisyon",
+      "Baş aşağıda yan yatış pozisyonu",
+      "Yüzüstü yatış pozisyonu",
+      "Yarı oturuş pozisyonu"
+    ],
+    "dogru": 3,
+    "aciklama": "Kalp krizi şüphesinde kişi hareket ettirilmez, kalbin yükünü azaltan yarı oturuş pozisyonunda dinlendirilir ve 112 aranır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-090",
+    "konu": "ilkyardim",
+    "metin": "Bilinci kapalı kazazedeye aşağıdakilerden hangisinin yapılması yanlıştır?",
+    "siklar": [
+      "Solunumunun kontrol edilmesi",
+      "Sıkan giysilerinin gevşetilmesi",
+      "Solunumu varsa yan yatırılması",
+      "Ağzından su veya başka içecek verilmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Bilinci kapalı kişi yutamaz; verilen sıvı soluk borusuna kaçarak boğulmaya neden olabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-091",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdakilerden hangisi ciddi yara olarak kabul edilir ve sağlık kuruluşuna başvurmayı gerektirir?",
+    "siklar": [
+      "Hayvan ısırığı sonucu oluşan yara",
+      "Kâğıt kenarının oluşturduğu çizik",
+      "Kanaması hemen duran yüzeysel sıyrık",
+      "Dizdeki küçük ve yüzeysel sıyrık"
+    ],
+    "dogru": 0,
+    "aciklama": "Isırıklar, delici yaralar, kenarları birleşmeyen ve kanaması durmayan yaralar enfeksiyon ve doku hasarı riski nedeniyle ciddi yaradır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-092",
+    "konu": "ilkyardim",
+    "metin": "Vücuda saplanmış bıçak, cam gibi yabancı cisimlere nasıl müdahale edilir?",
+    "siklar": [
+      "Cisim daha derine itilir",
+      "Cisim sağa sola oynatılarak gevşetilir",
+      "Cisim çıkarılmaz, çevresi sargı beziyle desteklenerek sabitlenir",
+      "Cisim hemen çekilip çıkarılır"
+    ],
+    "dogru": 2,
+    "aciklama": "Saplanan cisim damarı tıkıyor olabilir; çıkarılırsa kanama artar. Bu yüzden sabitlenir ve yaralı sevk edilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-093",
+    "konu": "ilkyardim",
+    "metin": "Göğsüne delici bir cisim batmış ve açık yarası olan yaralının yarası nasıl kapatılır?",
+    "siklar": [
+      "Naylon gibi hava geçirmeyen bir malzemeyle, bir kenarı açık kalacak şekilde",
+      "Islak ve soğuk bir havluyla sarılarak",
+      "Yara açık bırakılarak",
+      "Pamukla, dört kenarı sıkıca bantlanarak"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir ucu açık bırakılan hava geçirmez örtü nefes alırken yaradan hava girmesini önler, nefes verirken içerideki havanın çıkmasına izin verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-094",
+    "konu": "ilkyardim",
+    "metin": "Göğsünde delici yaralanma olan bilinci açık yaralıya hangi pozisyon verilir?",
+    "siklar": [
+      "Yüzüstü yatış pozisyonu",
+      "Ayaklar 30 cm yukarıda sırtüstü pozisyon",
+      "Baş aşağıda pozisyon",
+      "Yarı oturuş pozisyonu"
+    ],
+    "dogru": 3,
+    "aciklama": "Göğüs yaralanmasında yarı oturuş pozisyonu akciğerlerin genişlemesini kolaylaştırarak solunumu rahatlatır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-095",
+    "konu": "ilkyardim",
+    "metin": "Karın bölgesindeki yaralanma sonucu bağırsakları dışarı çıkmış yaralıya nasıl ilk yardım uygulanır?",
+    "siklar": [
+      "Organlar içeri sokulmaz, üzeri temiz ve nemli bir bezle örtülür",
+      "Organların üzeri kuru pamukla kapatılır",
+      "Organlar elle yerine yerleştirilir",
+      "Yaralıya bol su içirilir"
+    ],
+    "dogru": 0,
+    "aciklama": "Dışarı çıkan organlara dokunulmaz ve içeri itilmez; kurumaması için temiz, nemli bir bezle örtülür ve yaralıya ağızdan bir şey verilmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-096",
+    "konu": "ilkyardim",
+    "metin": "Karın yaralanması olan bilinci açık yaralıya hangi pozisyon verilir?",
+    "siklar": [
+      "Sırtüstü yatırılıp dizleri bükülerek bacakları karnına doğru çekilir",
+      "Bacakları dümdüz uzatılıp başı aşağı sarkıtılır",
+      "Yüzüstü yatırılır",
+      "Ayakta bekletilir"
+    ],
+    "dogru": 0,
+    "aciklama": "Dizlerin bükülmesi karın kaslarını gevşetir, yaradaki gerginliği ve ağrıyı azaltır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-097",
+    "konu": "ilkyardim",
+    "metin": "Kafa ve omurga yaralanması şüphesi olan kazazedede aşağıdakilerden hangisine özellikle dikkat edilir?",
+    "siklar": [
+      "Baş - boyun - gövde ekseninin bozulmamasına",
+      "Yaralının hemen ayağa kaldırılmasına",
+      "Başın sağa sola çevrilerek kontrol edilmesine",
+      "Yaralıya bol sıvı içirilmesine"
+    ],
+    "dogru": 0,
+    "aciklama": "Omurganın hareket etmesi omuriliğe zarar verip felce yol açabilir; baş, boyun ve gövde tek bir hat hâlinde tutulur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-098",
+    "konu": "ilkyardim",
+    "metin": "Trafik kazası geçiren yaralının burnundan ve kulağından kan ile birlikte açık renkli sıvı gelmesi aşağıdakilerden hangisini düşündürür?",
+    "siklar": [
+      "Kafatası kırığını",
+      "Mide kanamasını",
+      "Kan şekeri düşüklüğünü",
+      "Kaburga kırığını"
+    ],
+    "dogru": 0,
+    "aciklama": "Kulaktan ve burundan kan ile beyin omurilik sıvısı gelmesi kafatası kırığı ve beyin hasarının belirtisidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-099",
+    "konu": "ilkyardim",
+    "metin": "Kaza geçiren ve bilinci açık olan motosiklet sürücüsünün kaskı ile ilgili doğru davranış hangisidir?",
+    "siklar": [
+      "Kask sağa sola çevrilerek gevşetilir",
+      "Solunumu engelleyen bir durum yoksa kask çıkarılmaz",
+      "Kaskın içine su dökülür",
+      "Kask hızlıca çekilerek hemen çıkarılır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kaskın çıkarılması boyun omurlarını hareket ettirebilir; hava yolunu açmak gerekmedikçe kask yerinde bırakılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-100",
+    "konu": "ilkyardim",
+    "metin": "Paslı bir çivi ayağına batan kişi için aşağıdakilerden hangisi önerilir?",
+    "siklar": [
+      "Yaraya tentürdiyot sürüp evde beklemesi",
+      "Yaranın üzerine sıcak su torbası koyması",
+      "Tetanos aşısı yönünden değerlendirilmek üzere sağlık kuruluşuna başvurması",
+      "Yarayı toprakla kapatması"
+    ],
+    "dogru": 2,
+    "aciklama": "Delici ve kirli yaralar tetanos riski taşır; yara yıkanıp temiz bezle kapatılır ve kişi sağlık kuruluşuna yönlendirilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-101",
+    "konu": "ilkyardim",
+    "metin": "Kemik bütünlüğünün darbe veya zorlama sonucu bozulmasına ne ad verilir?",
+    "siklar": [
+      "Kırık",
+      "Burkulma",
+      "Kramp",
+      "Çıkık"
+    ],
+    "dogru": 0,
+    "aciklama": "Kırık, kemiğin bütünlüğünün bozulmasıdır; çıkık ve burkulma ise eklemle ilgili yaralanmalardır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-102",
+    "konu": "ilkyardim",
+    "metin": "Kırık kemik uçlarının deriyi delerek dışarı çıktığı veya kırık bölgesinde açık yara bulunan kırık türü hangisidir?",
+    "siklar": [
+      "Kapalı kırık",
+      "Burkulma",
+      "Çıkık",
+      "Açık kırık"
+    ],
+    "dogru": 3,
+    "aciklama": "Açık kırıkta deri bütünlüğü bozulmuştur; kanama ve enfeksiyon riski kapalı kırığa göre daha fazladır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-103",
+    "konu": "ilkyardim",
+    "metin": "Açık kırıklarda kapalı kırıklara göre daha fazla olan tehlike aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Kanama ve enfeksiyon",
+      "Kan şekerinin yükselmesi",
+      "Vücut ısısının düşmesi",
+      "Kan basıncının yükselmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Açık kırıkta deri bütünlüğü bozulduğundan dış kanama olur ve yaraya mikrop bulaşma riski artar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-104",
+    "konu": "ilkyardim",
+    "metin": "Eklem yüzeylerinin zorlanma sonucu kalıcı olarak birbirinden ayrılmasına ne ad verilir?",
+    "siklar": [
+      "Çıkık",
+      "Burkulma",
+      "Kırık",
+      "Ezilme"
+    ],
+    "dogru": 0,
+    "aciklama": "Çıkıkta eklem yüzeyleri birbirinden kalıcı olarak ayrılır ve kendiliğinden eski hâline dönmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-105",
+    "konu": "ilkyardim",
+    "metin": "Eklem yüzeylerinin anlık olarak ayrılıp tekrar yerine gelmesiyle oluşan, eklem bağlarının zorlandığı duruma ne ad verilir?",
+    "siklar": [
+      "Burkulma",
+      "Açık kırık",
+      "Çıkık",
+      "Kapalı kırık"
+    ],
+    "dogru": 0,
+    "aciklama": "Burkulmada eklem yüzeyleri anlık ayrılır ve yerine döner; eklem bağları gerilir veya yırtılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-106",
+    "konu": "ilkyardim",
+    "metin": "Kırık, çıkık ve burkulmalarda yaralı bölgenin hareketsiz hâle getirilmesi için kullanılan sert malzemelere ne ad verilir?",
+    "siklar": [
+      "Tampon",
+      "Atel",
+      "Sedye",
+      "Turnike"
+    ],
+    "dogru": 1,
+    "aciklama": "Atel; tahta, karton gibi sert malzemelerden yapılan ve yaralı bölgeyi sabitleyen tespit aracıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-107",
+    "konu": "ilkyardim",
+    "metin": "Kırık bir kemiğe atel uygulanırken aşağıdakilerden hangisine dikkat edilir?",
+    "siklar": [
+      "Atel bağlanmadan önce kemiğin çekilip düzeltilmesine",
+      "Atelin yalnızca kırık noktasını kapatacak kadar kısa olmasına",
+      "Atelin çıplak deriye doğrudan ve çok sıkı bağlanmasına",
+      "Atelin kırık bölgenin altındaki ve üstündeki eklemleri de içine alacak uzunlukta olmasına"
+    ],
+    "dogru": 3,
+    "aciklama": "Kırığın hareket etmemesi için bir alttaki ve bir üstteki eklem de tespit edilir; atel ile deri arası yumuşak malzemeyle desteklenir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-108",
+    "konu": "ilkyardim",
+    "metin": "Kırık şüphesi olan yaralıya aşağıdakilerden hangisinin yapılması yanlıştır?",
+    "siklar": [
+      "Yaralının sıcak tutulması",
+      "Kırık kemik uçlarının çekilerek yerine oturtulmaya çalışılması",
+      "Kırık bölgenin hareketsiz hâle getirilmesi",
+      "Açık kırıkta yaranın temiz bir bezle kapatılması"
+    ],
+    "dogru": 1,
+    "aciklama": "Kırığı düzeltmeye çalışmak damar ve sinirleri yaralayabilir; kırık, bulunduğu şekilde tespit edilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-109",
+    "konu": "ilkyardim",
+    "metin": "Çıkık olan ekleme ilk yardımcı tarafından aşağıdakilerden hangisi yapılır?",
+    "siklar": [
+      "Ekleme sıcak su torbası konur",
+      "Eklem ovularak hareket ettirilir",
+      "Eklem bulunduğu şekilde tespit edilip yaralı sağlık kuruluşuna sevk edilir",
+      "Eklem çekilerek yerine oturtulur"
+    ],
+    "dogru": 2,
+    "aciklama": "Çıkık yerine oturtulmaya çalışılmaz; bulunduğu pozisyonda sabitlenir, çünkü yanlış müdahale damar ve sinirlere zarar verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-110",
+    "konu": "ilkyardim",
+    "metin": "Ayak bileği burkulan kişiye aşağıdaki uygulamalardan hangisi yapılmaz?",
+    "siklar": [
+      "Burkulan bileğin üzerine basarak yürümesinin sağlanması",
+      "Bileğin sıkıştırıcı bandajla tespit edilmesi",
+      "Bileğe soğuk uygulama yapılması",
+      "Bileğin kalp seviyesinden yukarıda tutulması"
+    ],
+    "dogru": 0,
+    "aciklama": "Burkulan eklem hareket ettirilmez; soğuk uygulama, bandaj ve yükseltme ile şişlik ve ağrı azaltılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-111",
+    "konu": "ilkyardim",
+    "metin": "Ön kol kemiklerinde kırık olan yaralının kolu atele alındıktan sonra nasıl desteklenir?",
+    "siklar": [
+      "Baş üzerinde yukarıda tutularak",
+      "Sırt tarafına bağlanarak",
+      "Üçgen sargı ile boyuna asılarak",
+      "Aşağı doğru serbest bırakılarak"
+    ],
+    "dogru": 2,
+    "aciklama": "Atele alınan kol, üçgen sargıyla boyuna asılarak hem desteklenir hem de hareketsiz kalması sağlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-112",
+    "konu": "ilkyardim",
+    "metin": "Kaburga kırığı olan ve nefes alırken ağrı duyan bilinci açık yaralıya hangi pozisyon verilir?",
+    "siklar": [
+      "Baş aşağıda sırtüstü pozisyon",
+      "Ayaklar yukarıda sırtüstü pozisyon",
+      "Yarı oturuş pozisyonu",
+      "Yüzüstü yatış pozisyonu"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaburga kırıklarında solunum güçleşir; yarı oturuş pozisyonu nefes almayı kolaylaştırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-113",
+    "konu": "ilkyardim",
+    "metin": "Deride kızarıklık, ağrı ve hafif şişlik görülen, su toplanması olmayan yanık kaçıncı derecedir?",
+    "siklar": [
+      "Üçüncü derece",
+      "Birinci derece",
+      "İkinci derece",
+      "Dördüncü derece"
+    ],
+    "dogru": 1,
+    "aciklama": "Birinci derece yanıkta yalnızca derinin üst tabakası etkilenir; kızarıklık ve ağrı vardır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-114",
+    "konu": "ilkyardim",
+    "metin": "Deride içi su dolu kabarcıkların (bül) oluştuğu ve çok ağrılı olan yanık kaçıncı derecedir?",
+    "siklar": [
+      "Üçüncü derece",
+      "Birinci derece",
+      "İkinci derece",
+      "Yanık sayılmaz"
+    ],
+    "dogru": 2,
+    "aciklama": "İkinci derece yanıkta derinin alt tabakası da etkilenir; su toplanması bu derecenin ayırt edici belirtisidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-115",
+    "konu": "ilkyardim",
+    "metin": "Üçüncü derece yanıklarda ağrının az olmasının veya hiç olmamasının nedeni aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Sinir uçlarının hasar görmüş olması",
+      "Deride su toplanması",
+      "Yanığın yüzeysel olması",
+      "Kan dolaşımının hızlanması"
+    ],
+    "dogru": 0,
+    "aciklama": "Üçüncü derece yanıkta derinin tüm tabakaları ile sinir uçları tahrip olduğundan ağrı duyusu azalır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-116",
+    "konu": "ilkyardim",
+    "metin": "Sıcak su dökülmesi sonucu elinde yanık oluşan kişiye ilk olarak ne yapılmalıdır?",
+    "siklar": [
+      "Yanık bölge pamukla sıkıca sarılmalıdır",
+      "Yanık bölgeye yoğurt veya salça sürülmelidir",
+      "Yanık bölge akan temiz su altında tutulmalıdır",
+      "Yanık bölgeye diş macunu sürülmelidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Akan su yanığın derinleşmesini önler ve ağrıyı azaltır; yanığa macun, yoğurt gibi maddeler sürülmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-117",
+    "konu": "ilkyardim",
+    "metin": "Yanık nedeniyle deride oluşan içi su dolu kabarcıklar için doğru davranış hangisidir?",
+    "siklar": [
+      "Üzerine tuz dökülmelidir",
+      "İğneyle patlatılıp suyu boşaltılmalıdır",
+      "Üzeri kesilerek alınmalıdır",
+      "Patlatılmamalı, üzeri temiz ve nemli bir bezle örtülmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Su dolu kabarcıklar deriyi mikroplara karşı korur; patlatılırsa enfeksiyon riski artar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-118",
+    "konu": "ilkyardim",
+    "metin": "Yanık bölgesine yapışmış giysi parçaları için ne yapılmalıdır?",
+    "siklar": [
+      "Üzerine yağ sürülerek kazınmalıdır",
+      "Kuru pamukla ovularak temizlenmelidir",
+      "Hızla çekilerek çıkarılmalıdır",
+      "Çekilip koparılmamalı, yapışmayan kısımlar çevresinden kesilmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Yapışan giysi çekilirse deri de birlikte soyulur; bu nedenle yapışan kısımlara dokunulmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-119",
+    "konu": "ilkyardim",
+    "metin": "Giysileri alev almış bir kişiye yapılacak ilk müdahale aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Hızla koşarak uzaklaşması söylenir",
+      "Üzerine kolonya dökülür",
+      "Ayakta tutulup rüzgâra karşı döndürülür",
+      "Koşması engellenir ve üzeri battaniye gibi bir örtüyle kapatılarak alevler söndürülür"
+    ],
+    "dogru": 3,
+    "aciklama": "Koşmak alevleri körükler; kişi durdurulur, yere yatırılıp örtüyle sarılarak alevin havayla teması kesilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-120",
+    "konu": "ilkyardim",
+    "metin": "Elektrik çarpması sonucu yerde yatan kişiye müdahale edilmeden önce ne yapılmalıdır?",
+    "siklar": [
+      "Kişinin üzerine su dökülmelidir",
+      "Elektrik akımı kesilmelidir",
+      "Kişi kollarından tutulup çekilmelidir",
+      "Kişiye hemen yapay solunum yapılmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Akım kesilmeden dokunulursa ilk yardımcı da çarpılır; akım kesilemiyorsa kuru tahta gibi yalıtkan bir cisimle temas kesilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-121",
+    "konu": "ilkyardim",
+    "metin": "Elektrik akımının kesilemediği durumda kazazedeyi akımdan uzaklaştırmak için aşağıdakilerden hangisi kullanılır?",
+    "siklar": [
+      "Demir boru",
+      "Kuru tahta çubuk",
+      "Çıplak el",
+      "Islak bez"
+    ],
+    "dogru": 1,
+    "aciklama": "Kuru tahta ve plastik gibi yalıtkan maddeler elektriği iletmez; metal ve ıslak cisimler iletkendir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-122",
+    "konu": "ilkyardim",
+    "metin": "Cilde kimyasal madde dökülmesi sonucu oluşan yanıklarda ilk yardım olarak ne yapılır?",
+    "siklar": [
+      "Bölge bol suyla uzun süre yıkanır ve kimyasal bulaşmış giysiler çıkarılır",
+      "Bölgeye başka bir kimyasal madde sürülür",
+      "Bölge kuru bezle sıkıca sarılıp beklenir",
+      "Bölge alkolle ovulur"
+    ],
+    "dogru": 0,
+    "aciklama": "Kimyasal maddenin deriyle teması bol akan suyla en az 15-20 dakika yıkanarak kesilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-123",
+    "konu": "ilkyardim",
+    "metin": "Sıcak çarpması geçiren kişiye aşağıdakilerden hangisinin yapılması yanlıştır?",
+    "siklar": [
+      "Serin ve havadar bir yere alınması",
+      "Güneş altında bekletilerek üzerinin kalın örtüyle örtülmesi",
+      "Giysilerinin çıkarılıp gevşetilmesi",
+      "Bilinci açıksa su veya soda içirilerek sıvı ve tuz kaybının giderilmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Sıcak çarpmasında amaç vücut ısısını düşürmektir; kişi serin yere alınır, giysileri gevşetilir ve sıvı kaybı giderilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-124",
+    "konu": "ilkyardim",
+    "metin": "Donma tehlikesi geçiren kişiye yapılacak ilk yardımda aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Donan bölgeleri kar ile ovulur",
+      "Ilık bir ortama alınıp ıslak giysileri çıkarılarak kuru giysiler giydirilir",
+      "Doğrudan sobanın veya ateşin karşısına oturtulur",
+      "Donan bölgedeki su dolu kabarcıklar patlatılır"
+    ],
+    "dogru": 1,
+    "aciklama": "Donmada vücut yavaş ve kontrollü ısıtılır; ovmak ve doğrudan yüksek ısı uygulamak dokulara zarar verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-125",
+    "konu": "ilkyardim",
+    "metin": "Donmuş bölgenin kar veya buzla ovulması neden sakıncalıdır?",
+    "siklar": [
+      "Bilincin kapanmasına yol açtığı için",
+      "Kan basıncını yükselttiği için",
+      "Vücut ısısını aşırı yükselttiği için",
+      "Doku hasarını artırdığı için"
+    ],
+    "dogru": 3,
+    "aciklama": "Donmuş doku çok hassastır; ovmak hücrelere mekanik hasar verir, kar ise bölgeyi daha da soğutur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-126",
+    "konu": "ilkyardim",
+    "metin": "Bozulmuş besinlerin yenmesiyle oluşan zehirlenme hangi yolla meydana gelir?",
+    "siklar": [
+      "Sindirim yoluyla",
+      "Cilt yoluyla",
+      "Solunum yoluyla",
+      "Dolaşım yoluyla"
+    ],
+    "dogru": 0,
+    "aciklama": "Ağızdan alınan besin, ilaç ve kimyasal maddelerle oluşan zehirlenmeler sindirim yoluyla zehirlenmedir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-127",
+    "konu": "ilkyardim",
+    "metin": "Kapalı garajda motoru çalışır durumdaki araçta uzun süre kalan kişide baş ağrısı, baş dönmesi ve bulantı başlamıştır. Bu kişide hangi yolla zehirlenme söz konusudur?",
+    "siklar": [
+      "Solunum yoluyla",
+      "Cilt yoluyla",
+      "Sindirim yoluyla",
+      "Enjeksiyon yoluyla"
+    ],
+    "dogru": 0,
+    "aciklama": "Egzoz gazındaki karbonmonoksit solunarak kana geçer ve solunum yoluyla zehirlenmeye neden olur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-128",
+    "konu": "ilkyardim",
+    "metin": "Egzoz gazından zehirlenen kişiye öncelikle ne yapılmalıdır?",
+    "siklar": [
+      "Temiz havaya çıkarılmalıdır",
+      "Sıcak bir odada uyutulmalıdır",
+      "Yoğurt yedirilmelidir",
+      "Kusturulmalıdır"
+    ],
+    "dogru": 0,
+    "aciklama": "Solunum yoluyla zehirlenmelerde ilk iş kişiyi zehirli ortamdan uzaklaştırıp temiz havaya çıkarmaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-129",
+    "konu": "ilkyardim",
+    "metin": "Çamaşır suyu gibi yakıcı bir maddeyi içen bilinci açık kişiye aşağıdakilerden hangisi yapılmaz?",
+    "siklar": [
+      "İçilen maddenin ne olduğunun öğrenilmesi",
+      "Ağzının suyla çalkalanması",
+      "Kusturulması",
+      "112'nin aranması"
+    ],
+    "dogru": 2,
+    "aciklama": "Yakıcı maddeler kusma sırasında yemek borusunu ve ağzı ikinci kez yakar; bu nedenle kişi kusturulmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-130",
+    "konu": "ilkyardim",
+    "metin": "Zehirlenmelerde danışmanlık almak için aranabilecek Ulusal Zehir Danışma Merkezi'nin telefon numarası hangisidir?",
+    "siklar": [
+      "177",
+      "114",
+      "110",
+      "155"
+    ],
+    "dogru": 1,
+    "aciklama": "Ulusal Zehir Danışma Merkezi (UZEM) 114 numaralı hattan 24 saat hizmet verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-131",
+    "konu": "ilkyardim",
+    "metin": "Kedi veya köpek tarafından ısırılan kişinin yarasına ilk olarak ne yapılmalıdır?",
+    "siklar": [
+      "Yara hemen dikilmelidir",
+      "Yara sıkıca sarılıp birkaç gün açılmamalıdır",
+      "Yara sabun ve bol suyla en az 5 dakika yıkanmalıdır",
+      "Yaraya kül basılmalıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Isırık yarası sabunlu suyla yıkanıp temiz bezle kapatılır; kuduz ve tetanos aşısı için kişi sağlık kuruluşuna yönlendirilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-132",
+    "konu": "ilkyardim",
+    "metin": "Arı sokan kişide aşağıdaki uygulamalardan hangisi yapılır?",
+    "siklar": [
+      "Sokulan bölge sertçe ovulur",
+      "Sokulan bölgeye sıcak su dökülür",
+      "Sokulan bölge kesilip kanatılır",
+      "Sokulan bölgeye soğuk uygulama yapılır"
+    ],
+    "dogru": 3,
+    "aciklama": "Soğuk uygulama şişliği ve ağrıyı azaltır; görünen iğne varsa çıkarılır, ağız içi sokmalarında ve alerji belirtilerinde 112 aranır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-133",
+    "konu": "ilkyardim",
+    "metin": "Yılan sokmasında aşağıdakilerden hangisinin yapılması yanlıştır?",
+    "siklar": [
+      "Yaranın suyla yıkanması",
+      "Yaralının en kısa sürede sağlık kuruluşuna ulaştırılması",
+      "Yaranın ağızla emilerek zehrin çıkarılmaya çalışılması",
+      "Yaralının sakinleştirilip dinlendirilmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Yara emilmez ve kesilmez; bu uygulamalar zehri azaltmaz, enfeksiyona ve ilk yardımcının zehirlenmesine yol açabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-134",
+    "konu": "ilkyardim",
+    "metin": "Gözüne toz kaçan kişiye aşağıdakilerden hangisi söylenmelidir?",
+    "siklar": [
+      "Gözüne üflemesi için birinden yardım istemesi",
+      "Gözünü kuru pamukla silmesi",
+      "Gözünü sertçe ovuşturması",
+      "Gözünü ovmaması ve bol suyla yıkaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Ovmak göz yüzeyini çizebilir; toz, göz bol suyla yıkanarak veya gözyaşıyla uzaklaştırılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-135",
+    "konu": "ilkyardim",
+    "metin": "Göze metal veya cam parçası gibi bir cisim batmışsa ne yapılmalıdır?",
+    "siklar": [
+      "Göz ovularak cismin düşmesi sağlanmalıdır",
+      "Göze bastırılarak sıkı bir sargı yapılmalıdır",
+      "Cisim cımbızla çekilip çıkarılmalıdır",
+      "Cisme dokunulmadan iki göz de kapatılıp yaralı sağlık kuruluşuna sevk edilmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Batan cisim çıkarılmaz; gözler birlikte hareket ettiğinden iki göz de kapatılarak yaralı gözün hareketi önlenir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-136",
+    "konu": "ilkyardim",
+    "metin": "Kulağına yabancı cisim kaçan kişiye ilk yardımcı nasıl davranmalıdır?",
+    "siklar": [
+      "Cismi çıkarmaya çalışmamalı, kişiyi sağlık kuruluşuna yönlendirmelidir",
+      "Kulağa basınçlı su sıkmalıdır",
+      "Kulağa yağ damlatıp pamukla tıkamalıdır",
+      "Cismi kürdan veya tel tokayla çıkarmalıdır"
+    ],
+    "dogru": 0,
+    "aciklama": "Sivri cisimlerle yapılan müdahale cismi daha derine iter ve kulak zarını zedeleyebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-137",
+    "konu": "ilkyardim",
+    "metin": "Kaza yapmış araçtaki yaralıyı, omurgasına zarar vermeden tek ilk yardımcının araçtan çıkarmasını sağlayan yöntem hangisidir?",
+    "siklar": [
+      "Rentek manevrası",
+      "Heimlich manevrası",
+      "Altın beşik yöntemi",
+      "Kaşık tekniği"
+    ],
+    "dogru": 0,
+    "aciklama": "Rentek manevrası, baş-boyun-gövde ekseni korunarak yaralının araç içinden çıkarılması için kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-138",
+    "konu": "ilkyardim",
+    "metin": "Aşağıdaki durumlardan hangisinde araç içindeki yaralının Rentek manevrasıyla çıkarılması gerekir?",
+    "siklar": [
+      "Ambulansın birkaç dakika içinde geleceği biliniyorsa",
+      "Araçta yangın veya patlama tehlikesi varsa",
+      "Yaralının bilinci açıksa ve bacağında sıyrık varsa",
+      "Yaralı araçtan çıkmak istemiyorsa"
+    ],
+    "dogru": 1,
+    "aciklama": "Rentek manevrası yalnızca yangın, patlama tehlikesi ya da solunumun durması gibi hayati tehlike olduğunda uygulanır; aksi hâlde yaralı yerinden oynatılmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-139",
+    "konu": "ilkyardim",
+    "metin": "Rentek manevrası uygulanırken en çok dikkat edilmesi gereken husus aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Yaralının olabildiğince hızlı çekilmesi",
+      "Yaralının bacaklarından tutulması",
+      "Baş - boyun - gövde ekseninin korunması",
+      "Yaralının başının öne eğilmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Manevranın amacı omurgaya zarar vermemektir; bu nedenle baş, boyun ve gövde tek hat hâlinde tutulur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-140",
+    "konu": "ilkyardim",
+    "metin": "Bilinci açık çocukların ve hafif yetişkinlerin tek ilk yardımcı tarafından taşınmasında hangi yöntem kullanılır?",
+    "siklar": [
+      "Köprü tekniği",
+      "Kucakta taşıma",
+      "Kaşık tekniği",
+      "Karşılıklı durarak kaldırma"
+    ],
+    "dogru": 1,
+    "aciklama": "Kucakta taşımada ilk yardımcı bir elini yaralının dizlerinin altından, diğerini sırtından geçirerek onu kaldırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-141",
+    "konu": "ilkyardim",
+    "metin": "Yürüyemeyen, ancak bilinci açık olan yaralıyı iki ilk yardımcının ellerini birbirine kenetleyerek taşıdığı yöntem hangisidir?",
+    "siklar": [
+      "Sürükleme yöntemi",
+      "Rentek manevrası",
+      "İtfaiyeci yöntemi",
+      "Altın beşik yöntemi"
+    ],
+    "dogru": 3,
+    "aciklama": "Altın beşik yönteminde iki ilk yardımcı ellerini iki, üç veya dört elle kenetleyerek yaralının oturabileceği bir oturak oluşturur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-142",
+    "konu": "ilkyardim",
+    "metin": "Dar ve basık bir yerden çıkarılması gereken ya da kaldırılamayacak kadar ağır olan yaralıyı tek ilk yardımcının kısa mesafeye taşıması için hangi yöntem uygundur?",
+    "siklar": [
+      "Köprü tekniği",
+      "Sürükleme yöntemi",
+      "Altın beşik yöntemi",
+      "Kaşık tekniği"
+    ],
+    "dogru": 1,
+    "aciklama": "Sürükleme yönteminde yaralı ayak bileklerinden veya koltuk altlarından tutularak baş-boyun-gövde ekseni korunup çekilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-143",
+    "konu": "ilkyardim",
+    "metin": "Yaralıyı taşıyacak ilk yardımcının kendi sağlığını korumak için uyması gereken kurallardan biri aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Yaralıdan olabildiğince uzak durarak kaldırması",
+      "Kaldırırken sırtını öne doğru kamburlaştırması",
+      "Ani dönme ve bükülme hareketleri yapması",
+      "Yükü kaldırırken belden eğilmek yerine dizlerini bükerek bacak kaslarını kullanması"
+    ],
+    "dogru": 3,
+    "aciklama": "Belden eğilerek kaldırmak omurgaya zarar verir; dizler bükülür, sırt dik tutulur ve güçlü bacak kasları kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-144",
+    "konu": "ilkyardim",
+    "metin": "Üç ilk yardımcının yaralının tek bir yanında diz çökerek onu kolları üzerine alıp sedyeye yerleştirdiği teknik hangisidir?",
+    "siklar": [
+      "Altın beşik yöntemi",
+      "Köprü tekniği",
+      "İtfaiyeci yöntemi",
+      "Kaşık tekniği"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaşık tekniği, yaralıya yalnızca bir yandan ulaşılabildiğinde ilk yardımcıların aynı tarafta dizilerek uyguladığı sedyeye alma yöntemidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-145",
+    "konu": "ilkyardim",
+    "metin": "Araç içinde bulunan, solunumu durmuş ve bilinci kapalı kazazede için aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Koltuğu yatırılıp ayakları yükseltilir",
+      "Araç içinde koma pozisyonu verilir",
+      "Ambulans gelene kadar araç içinde bekletilir",
+      "Rentek manevrasıyla araçtan çıkarılıp temel yaşam desteğine başlanır"
+    ],
+    "dogru": 3,
+    "aciklama": "Solunumun durması hayati tehlikedir; kazazede omurgası korunarak araçtan çıkarılır ve sert zeminde temel yaşam desteği uygulanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-146",
+    "konu": "ilkyardim",
+    "metin": "Kalp, kan damarları ve kandan oluşan, oksijen ve besinleri dokulara taşıyan sistem hangisidir?",
+    "siklar": [
+      "Hareket sistemi",
+      "Boşaltım sistemi",
+      "Dolaşım sistemi",
+      "Sindirim sistemi"
+    ],
+    "dogru": 2,
+    "aciklama": "Dolaşım sistemi kalbin pompaladığı kanı damarlar yoluyla tüm vücuda ulaştırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-147",
+    "konu": "ilkyardim",
+    "metin": "Beyin, beyincik, omurilik ve omurilik soğanı hangi sistemin organlarıdır?",
+    "siklar": [
+      "Dolaşım sistemi",
+      "Sindirim sistemi",
+      "Solunum sistemi",
+      "Sinir sistemi"
+    ],
+    "dogru": 3,
+    "aciklama": "Sinir sistemi bilinç, hareket, denge ve solunum-dolaşım gibi yaşamsal işlevlerin denetimini sağlar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "ilk-148",
+    "konu": "ilkyardim",
+    "metin": "Vücudun hareket etmesini, desteklenmesini ve iç organların korunmasını sağlayan sistem hangi yapılardan oluşur?",
+    "siklar": [
+      "Mide ve bağırsaklar",
+      "Akciğerler ve soluk borusu",
+      "Kemikler, eklemler ve kaslar",
+      "Kalp ve damarlar"
+    ],
+    "dogru": 2,
+    "aciklama": "Hareket sistemi kemik, eklem ve kaslardan oluşur; vücuda şekil verir ve organları korur.",
+    "kaynak": "ozgun"
+  }
+]

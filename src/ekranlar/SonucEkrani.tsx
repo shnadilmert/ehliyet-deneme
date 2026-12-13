@@ -1,0 +1,105 @@
+import { useState } from 'react';
+import type { DenemeKaydi, Soru } from '../types';
+import { GECME_NOTU, KONU_ADI, KONU_SIRASI, KOTA } from '../sinav/kurallar';
+import { sureyiBicimle } from '../sinav/sure';
+
+interface Props {
+  kayit: DenemeKaydi;
+  harita: Map<string, Soru>;
+  onYeniDeneme: () => void;
+  onAnaEkran: () => void;
+}
+
+const HARFLER = ['A', 'B', 'C', 'D'] as const;
+
+export function SonucEkrani({ kayit, harita, onYeniDeneme, onAnaEkran }: Props) {
+  const [yalnizHatalar, setYalnizHatalar] = useState(false);
+
+  const sorular = kayit.soruIdleri
+    .map((id, i) => ({ no: i + 1, soru: harita.get(id), cevap: kayit.cevaplar[i] ?? null }))
+    .filter(({ soru, cevap }) => !yalnizHatalar || !soru || cevap !== soru.dogru);
+
+  return (
+    <main className="sonuc">
+      <section className={`kart sonuc-ozet ${kayit.gecti ? 'gecti' : 'kaldi'}`}>
+        <p className="puan-etiket">Puan</p>
+        <p className="puan">{kayit.puan}</p>
+        <p className="sonuc-durum">{kayit.gecti ? '✓ Geçti' : '✗ Kaldı'}</p>
+        <p className="soluk">Geçme notu: {GECME_NOTU} / 100</p>
+        <ul className="ozet" aria-label="Özet">
+          <li><span>Doğru</span> <strong>{kayit.dogru}</strong></li>
+          <li><span>Yanlış</span> <strong>{kayit.yanlis}</strong></li>
+          <li><span>Boş</span> <strong>{kayit.bos}</strong></li>
+          <li><span>Süre</span> <strong>{sureyiBicimle(kayit.sureSn)}</strong></li>
+        </ul>
+      </section>
+
+      <section className="kart">
+        <h2>Konulara göre</h2>
+        <table className="konu-tablosu">
+          <thead>
+            <tr><th scope="col">Konu</th><th scope="col">Doğru / Soru</th></tr>
+          </thead>
+          <tbody>
+            {KONU_SIRASI.map(k => (
+              <tr key={k}>
+                <th scope="row">{KONU_ADI[k]}</th>
+                <td>{kayit.konuDogru[k]} / {KOTA[k]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+
+      <div className="gezinme">
+        <button type="button" className="dugme" onClick={onAnaEkran}>Ana Ekran</button>
+        <button type="button" className="dugme birincil" onClick={onYeniDeneme}>Yeni Deneme</button>
+      </div>
+
+      <section>
+        <div className="inceleme-ust">
+          <h2>Soruların incelemesi</h2>
+          <label className="onay-kutusu">
+            <input type="checkbox" checked={yalnizHatalar} onChange={e => setYalnizHatalar(e.target.checked)} />
+            Yalnızca yanlışlar ve boşlar
+          </label>
+        </div>
+        {sorular.length === 0 && <p className="soluk">Yanlış ya da boş soru yok.</p>}
+        <ol className="inceleme" aria-label="Soru incelemesi">
+          {sorular.map(({ no, soru, cevap }) => (
+            <li key={no} className="kart inceleme-soru">
+              <h3>
+                Soru {no}
+                {soru && <span className="etiket">{KONU_ADI[soru.konu]}</span>}
+              </h3>
+              {!soru ? (
+                <p className="soluk">Soru artık mevcut değil.</p>
+              ) : (
+                <>
+                  <p className="soru-metni">{soru.metin}</p>
+                  {soru.gorsel && <img className="soru-gorseli" src={`gorseller/${soru.gorsel}`} alt="Soru görseli" />}
+                  <ul className="inceleme-siklar">
+                    {soru.siklar.map((metin, i) => {
+                      const dogru = i === soru.dogru;
+                      const secilen = i === cevap;
+                      return (
+                        <li key={i} className={dogru ? 'dogru' : secilen ? 'yanlis' : ''}>
+                          <span className="sik-harf">{HARFLER[i]}</span>{' '}
+                          <span className="sik-metin">{metin}</span>
+                          {dogru && <span className="isaret">✓ Doğru cevap{secilen ? ' (senin seçimin)' : ''}</span>}
+                          {secilen && !dogru && <span className="isaret">✗ Senin cevabın</span>}
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  {cevap === null && <p className="bos-notu">— Boş bırakıldı</p>}
+                  <p className="aciklama"><strong>Açıklama:</strong> {soru.aciklama}</p>
+                </>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+    </main>
+  );
+}
