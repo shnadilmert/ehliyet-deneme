@@ -3,7 +3,12 @@
     "id": "adp-001",
     "konu": "adap",
     "metin": "Denetim ve ceza korkusu olmadan, yazılı kuralların yanında yazılı olmayan saygı ve nezaket kurallarına da kendiliğinden uyulmasını ifade eden kavram aşağıdakilerden hangisidir?",
-    "siklar": ["Trafik denetimi", "Trafik adabı", "Trafik mühendisliği", "Trafik sigortası"],
+    "siklar": [
+      "Trafik denetimi",
+      "Trafik adabı",
+      "Trafik mühendisliği",
+      "Trafik sigortası"
+    ],
     "dogru": 1,
     "aciklama": "Trafik adabı, kurallara ceza korkusuyla değil içten gelen bir bilinçle uymayı ve yazılı olmayan saygı, nezaket kurallarını da gözetmeyi ifade eder.",
     "kaynak": "ozgun"
@@ -26,7 +31,12 @@
     "id": "adp-003",
     "konu": "adap",
     "metin": "Yokuşta kalkış yaparken aracını stop ettiren acemi sürücüyü gören Ayşe Hanım, \"Ben de ilk zamanlar aynı sıkıntıyı yaşamıştım, onun yerinde olsam ben de heyecanlanırdım.\" diye düşünür. Ayşe Hanım'ın bu düşüncesi hangi temel değere sahip olduğunu gösterir?",
-    "siklar": ["Empati", "Feragat", "Cesaret", "Tutumluluk"],
+    "siklar": [
+      "Empati",
+      "Feragat",
+      "Cesaret",
+      "Tutumluluk"
+    ],
     "dogru": 0,
     "aciklama": "Kişinin kendisini karşısındakinin yerine koyarak onun duygu ve düşüncelerini anlamaya çalışması empatidir.",
     "kaynak": "ozgun"
@@ -35,7 +45,12 @@
     "id": "adp-004",
     "konu": "adap",
     "metin": "Kavşakta geçiş hakkı kendisinde olan sürücü, dar alanda manevra yapmakta zorlanan tırın sürücüsüne işaret ederek önce onun geçmesine izin vermiştir. Sürücünün, sahip olduğu haktan kendi isteğiyle vazgeçmesi aşağıdakilerden hangisiyle ifade edilir?",
-    "siklar": ["İnatlaşma", "Öfke", "Bencillik", "Feragat"],
+    "siklar": [
+      "İnatlaşma",
+      "Öfke",
+      "Bencillik",
+      "Feragat"
+    ],
     "dogru": 3,
     "aciklama": "Feragat, kişinin sahip olduğu bir haktan başkası yararına gönüllü olarak vazgeçmesidir; sürücü geçiş hakkını tır sürücüsüne bırakmıştır.",
     "kaynak": "ozgun"
@@ -58,7 +73,12 @@
     "id": "adp-006",
     "konu": "adap",
     "metin": "I. \"İki dakikalık işim var\" diyerek engellilere ayrılmış park yerine park etmek\nII. Çift sıra park edip başka bir aracın çıkışını engellemek\nIII. Aracı park çizgilerinin içine, tek araçlık yer kaplayacak şekilde bırakmak\nYukarıdakilerden hangileri hak ihlalidir?",
-    "siklar": ["Yalnız I", "I ve II", "II ve III", "I, II ve III"],
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
     "dogru": 1,
     "aciklama": "Engelli park yerini işgal etmek ve başka bir aracın çıkışını kapatmak başkalarının hakkını çiğner; aracı çizgilerin içine düzgün park etmek ise adaba uygun davranıştır.",
     "kaynak": "ozgun"
@@ -85,10 +105,10 @@
       "Misilleme olarak kendi uzun farlarını yakıp öyle seyreder",
       "Kornaya basarak aracını karşıdaki araca doğru yaklaştırır",
       "Karşıdaki araç geçene kadar bütün ışıklarını söndürür",
-      "Kısa bir selektörle uyarır, kendi farlarını kısada tutup hızını azaltır"
+      "Kendi farlarını kısada tutar, hızını azaltır ve yolun sağına bakarak seyreder"
     ],
     "dogru": 3,
-    "aciklama": "Karşıdaki sürücü farlarını unutmuş olabilir; kısa bir uyarı yapıp kendi farını kısada tutmak hem naziktir hem de iki tarafın gözünün kamaşmasını önler.",
+    "aciklama": "Karşıdaki sürücü farlarını unutmuş olabilir; misilleme yapmadan kendi farını kısada tutup yavaşlamak hem naziktir hem de güvenlidir.",
     "kaynak": "ozgun"
   },
   {
@@ -249,7 +269,12 @@
     "id": "adp-020",
     "konu": "adap",
     "metin": "\"Yol benimdir, önce ben geçerim; diğerleri beklesin.\" anlayışıyla araç kullanan bir sürücünün tutumu aşağıdakilerden hangisiyle açıklanır?",
-    "siklar": ["Diğerkâmlık", "Hoşgörü", "Empati", "Bencillik"],
+    "siklar": [
+      "Diğerkâmlık",
+      "Hoşgörü",
+      "Empati",
+      "Bencillik"
+    ],
     "dogru": 3,
     "aciklama": "Yalnızca kendi çıkarını düşünüp başkalarının hakkını yok saymak bencilliktir ve trafik adabıyla bağdaşmaz.",
     "kaynak": "ozgun"
@@ -258,7 +283,12 @@
     "id": "adp-021",
     "konu": "adap",
     "metin": "Kişinin, başkalarının yararını kendi çıkarından önde tutması anlamına gelen ve \"özgecilik\" olarak da adlandırılan değer aşağıdakilerden hangisidir?",
-    "siklar": ["İnatçılık", "Diğerkâmlık", "Kibir", "Acelecilik"],
+    "siklar": [
+      "İnatçılık",
+      "Diğerkâmlık",
+      "Kibir",
+      "Acelecilik"
+    ],
     "dogru": 1,
     "aciklama": "Diğerkâmlık (özgecilik), kişinin karşılık beklemeden başkalarının iyiliğini kendi çıkarından önce düşünmesidir.",
     "kaynak": "ozgun"
@@ -267,7 +297,12 @@
     "id": "adp-022",
     "konu": "adap",
     "metin": "Park manevrası sırasında, sahibi başında olmayan bir aracın tamponuna hasar veren Mehmet Bey, adını ve telefon numarasını yazdığı bir notu aracın ön camına bırakmıştır. Mehmet Bey'in bu davranışı hangi değerle açıklanır?",
-    "siklar": ["Sorumluluk", "Sabır", "Feragat", "Hoşgörü"],
+    "siklar": [
+      "Sorumluluk",
+      "Sabır",
+      "Feragat",
+      "Hoşgörü"
+    ],
     "dogru": 0,
     "aciklama": "Kişinin kendi davranışının sonucunu üstlenmesi ve verdiği zararı karşılamaya hazır olması sorumluluk bilincinin göstergesidir.",
     "kaynak": "ozgun"
@@ -290,7 +325,12 @@
     "id": "adp-024",
     "konu": "adap",
     "metin": "Yanlışlıkla önüne kıran ve hemen ardından elini kaldırıp özür dileyen sürücüyü anlayışla karşılayarak yoluna sakince devam eden sürücü, aşağıdakilerden hangisini göstermiştir?",
-    "siklar": ["İnatlaşma", "Kin gütme", "Öfke", "Hoşgörü"],
+    "siklar": [
+      "İnatlaşma",
+      "Kin gütme",
+      "Öfke",
+      "Hoşgörü"
+    ],
     "dogru": 3,
     "aciklama": "Başkalarının istemeden yaptığı hataları anlayışla karşılamak hoşgörüdür.",
     "kaynak": "ozgun"
@@ -299,7 +339,12 @@
     "id": "adp-025",
     "konu": "adap",
     "metin": "Şehirler arası yolda lastiği patlayan ve krikosu olmadığı için bekleyen sürücüyü gören Kemal Bey, güvenli biçimde durup kendi krikosunu vermiş ve lastiğin değiştirilmesine destek olmuştur. Kemal Bey'in davranışı aşağıdakilerden hangisine örnektir?",
-    "siklar": ["Rekabet", "Yardımlaşma", "Kayıtsızlık", "Sabırsızlık"],
+    "siklar": [
+      "Rekabet",
+      "Yardımlaşma",
+      "Kayıtsızlık",
+      "Sabırsızlık"
+    ],
     "dogru": 1,
     "aciklama": "Zor durumda kalan yol kullanıcısına destek olmak yardımlaşmadır ve trafikte yol arkadaşlığının gereğidir.",
     "kaynak": "ozgun"
@@ -322,7 +367,12 @@
     "id": "adp-027",
     "konu": "adap",
     "metin": "I. Kaza yerinden geçerken merakla yavaşlayıp olayı izlemek trafiği aksatır.\nII. Görevliler olay yerindeyse talimatlarına uyup oyalanmadan geçmek gerekir.\nIII. Kazazedelerin görüntülerini çekip sosyal medyada paylaşmak yardımseverliktir.\nKaza yerinden geçen sürücülerle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
-    "siklar": ["Yalnız I", "Yalnız III", "I ve II", "I, II ve III"],
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
     "dogru": 2,
     "aciklama": "Merakla yavaşlamak trafiği aksatır ve yeni kazalara yol açabilir, görevlilerin talimatına uyulmalıdır; kazazedelerin görüntüsünü paylaşmak ise yardım değil, mahremiyet ihlalidir.",
     "kaynak": "ozgun"
@@ -443,7 +493,12 @@
     "id": "adp-036",
     "konu": "adap",
     "metin": "Kalabalık bir belediye otobüsünde, oturduğu koltuğu ayakta kalan hamile yolcuya veren kişinin davranışı aşağıdakilerden hangisiyle açıklanır?",
-    "siklar": ["Rekabet", "Kayıtsızlık", "Bencillik", "Nezaket ve yardımseverlik"],
+    "siklar": [
+      "Rekabet",
+      "Kayıtsızlık",
+      "Bencillik",
+      "Nezaket ve yardımseverlik"
+    ],
     "dogru": 3,
     "aciklama": "İhtiyacı olan birine yerini vermek, karşılık beklemeden yapılan nazik ve yardımsever bir davranıştır.",
     "kaynak": "ozgun"
@@ -634,7 +689,12 @@
     "id": "adp-050",
     "konu": "adap",
     "metin": "I. Yol veren sürücüye teşekkür etmek\nII. Hata yaptığında özür dilemek\nIII. Hatalı sürücüye \"ders vermek\" için önünde ani fren yapmak\nYukarıdaki davranışlardan hangileri trafik adabına uygundur?",
-    "siklar": ["I ve II", "I ve III", "II ve III", "I, II ve III"],
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
     "dogru": 0,
     "aciklama": "Teşekkür etmek ve özür dilemek olumlu iletişim kurar; başka bir sürücüyü cezalandırmaya kalkmak ise tehlikeli ve saldırgan bir davranıştır.",
     "kaynak": "ozgun"
@@ -643,7 +703,12 @@
     "id": "adp-051",
     "konu": "adap",
     "metin": "I. Uykusuzluk\nII. Yoğun stres\nIII. Öfke\nYukarıdakilerden hangileri sürücünün dikkatini ve tepki süresini olumsuz etkileyerek kaza riskini artırır?",
-    "siklar": ["Yalnız I", "I ve II", "II ve III", "I, II ve III"],
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
     "dogru": 3,
     "aciklama": "Uykusuzluk, stres ve öfkenin her biri algılamayı, dikkati ve doğru karar vermeyi zayıflatır; bu nedenle üçü de kaza riskini artırır.",
     "kaynak": "ozgun"
@@ -792,7 +857,12 @@
     "id": "adp-062",
     "konu": "adap",
     "metin": "I. Çevreyi kirletir.\nII. Kuru otları tutuşturarak yangına neden olabilir.\nIII. Arkadan gelen motosiklet sürücüsü gibi yol kullanıcılarını tehlikeye sokabilir.\nSeyir hâlindeki araçtan yanan sigara izmaritinin dışarı atılmasıyla ilgili yukarıdakilerden hangileri doğrudur?",
-    "siklar": ["Yalnız I", "I ve II", "II ve III", "I, II ve III"],
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
     "dogru": 3,
     "aciklama": "Camdan atılan izmarit hem kirliliğe hem yangına yol açabilir, ayrıca arkadaki yol kullanıcılarına isabet ederek tehlike oluşturabilir; ifadelerin üçü de doğrudur.",
     "kaynak": "ozgun"
@@ -829,7 +899,12 @@
     "id": "adp-065",
     "konu": "adap",
     "metin": "Arkasından yaklaşan ambulansa yol açarken \"İçindeki hasta benim annem de olabilirdi.\" diye düşünen sürücü, hangi temel değere sahip olduğunu göstermektedir?",
-    "siklar": ["İnatçılık", "Empati", "Tutumluluk", "Cesaret"],
+    "siklar": [
+      "İnatçılık",
+      "Empati",
+      "Tutumluluk",
+      "Cesaret"
+    ],
     "dogru": 1,
     "aciklama": "Sürücü kendisini hasta ve yakınlarının yerine koyarak düşünmüştür; bu, empati kurabildiğini gösterir.",
     "kaynak": "ozgun"

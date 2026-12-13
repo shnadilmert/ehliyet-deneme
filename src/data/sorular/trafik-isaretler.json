@@ -1067,7 +1067,7 @@
   {
     "id": "trf-272",
     "konu": "trafik",
-    "metin": "Kare biçimli şekildeki levha sürücüye neyi bildirir?",
+    "metin": "Şekildeki levha sürücüye neyi bildirir?",
     "gorsel": "isaret-ileri-tek-yonlu-yol.svg",
     "siklar": [
       "Düz gitmenin mecburi olduğunu",
@@ -1316,20 +1316,6 @@
     ],
     "dogru": 1,
     "aciklama": "Işıklı işaret cihazlarında en üstte kırmızı, ortada sarı, en altta yeşil ışık bulunur.",
-    "kaynak": "ozgun"
-  },
-  {
-    "id": "trf-289",
-    "konu": "trafik",
-    "metin": "Yeşil ışık yanmasına rağmen kavşağın içinde trafik tıkanmış ve araçlar durmaktadır. Kavşağa gelen sürücü ne yapmalıdır?",
-    "siklar": [
-      "Yeşil yandığı için kavşağa girip içeride beklemelidir",
-      "Korna çalarak öndekileri uyarmalıdır",
-      "Karşı şeride geçerek ilerlemelidir",
-      "Kavşağa girmeyip trafiğin açılmasını beklemelidir"
-    ],
-    "dogru": 3,
-    "aciklama": "Işık yeşil olsa bile kavşak içinde kalıp diğer yönlerin trafiğini engelleyecekse kavşağa girilmez.",
     "kaynak": "ozgun"
   },
   {

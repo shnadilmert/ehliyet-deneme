@@ -618,7 +618,7 @@
   {
     "id": "trf-045",
     "konu": "trafik",
-    "metin": "Sürücünün tehlikeyi fark edip frene basması ile aracın tamamen durması arasında kat edilen mesafe için aşağıdakilerden hangisi söylenebilir?",
+    "metin": "Frene basılması ile aracın tamamen durması arasında kat edilen mesafe (fren mesafesi) için aşağıdakilerden hangisi söylenebilir?",
     "siklar": [
       "Araç hızından etkilenmez.",
       "Lastiklerin durumu bu mesafeyi değiştirmez.",
@@ -1164,7 +1164,7 @@
   {
     "id": "trf-084",
     "konu": "trafik",
-    "metin": "Yerleşim yeri dışındaki bir kavşağa en az kaç metre mesafe içinde duraklamak yasaktır?",
+    "metin": "Yerleşim yeri dışındaki bir kavşağa kaç metre mesafe içinde duraklamak yasaktır?",
     "siklar": [
       "15",
       "30",

@@ -212,7 +212,7 @@
   {
     "id": "ilk-016",
     "konu": "ilkyardim",
-    "metin": "I. Aracın kontağını kapatmak\nII. El frenini çekmek\nIII. Araç LPG'li ise bagajı açarak havalandırmak\n\nKaza yapmış bir araçta yangın ve patlama riskini azaltmak için verilenlerden hangileri yapılmalıdır?",
+    "metin": "I. Aracın kontağını kapatmak\nII. El frenini çekmek\nIII. Araç LPG'li ise bagajı açarak havalandırmak\n\nKaza yapmış bir araçta olay yerinin güvenliğini sağlamak için verilenlerden hangileri yapılmalıdır?",
     "siklar": [
       "Yalnız I",
       "I ve II",
@@ -822,7 +822,7 @@
       "Kılcal damar kanaması"
     ],
     "dogru": 2,
-    "aciklama": "Toplardamarlar oksijeni azalmış kanı düşük basınçla taşır; kan koyu renklidir ve sızarak akar.",
+    "aciklama": "Toplardamarlar oksijeni azalmış kanı düşük basınçla taşır; kan koyu renklidir ve taşar tarzda, sürekli akar.",
     "kaynak": "ozgun"
   },
   {
