@@ -148,3 +148,11 @@ test('5 dakikadan fazla varken süre uyarısı yoktur', () => {
   kur();
   expect(screen.getByRole('timer').textContent).not.toContain('Son 5 dk');
 });
+
+test('ilerleme çubuğu cevaplanan soru sayısını bildirir', () => {
+  const d = denemeOlustur(banka, 0);
+  kur({ ...d, cevaplar: d.cevaplar.map((c, i) => (i < 7 ? 1 : c)) });
+  const cubuk = screen.getByRole('progressbar', { name: 'Cevaplanan soru' });
+  expect(cubuk.getAttribute('aria-valuenow')).toBe('7');
+  expect(cubuk.getAttribute('aria-valuemax')).toBe('50');
+});

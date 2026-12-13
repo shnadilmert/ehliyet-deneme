@@ -19,17 +19,20 @@ export function AnaEkran({ gecmis, yarimVar, onBasla, onDevam, onKayitAc, onTemi
 
   return (
     <main className="ana">
-      <header className="ana-ust">
-        <h1>Ehliyet Deneme Sınavı</h1>
-        <p className="soluk">{SORU_SAYISI} soru · 45 dakika · geçme notu {GECME_NOTU}</p>
+      <header className="levha ana-levha">
+        <h1>Ehliyet deneme sınavı</h1>
+        <p className="ana-tanitim">Gerçek sınav düzeninde çöz, bitince yanlışlarını açıklamalarıyla gör.</p>
+        <dl className="kunye">
+          <div><dt>Soru</dt><dd>{SORU_SAYISI}</dd></div>
+          <div><dt>Süre</dt><dd>45 dk</dd></div>
+          <div><dt>Geçme notu</dt><dd>{GECME_NOTU}</dd></div>
+        </dl>
+        {yarimVar && <p className="yarim-notu">Yarım kalan bir denemen var.</p>}
+        <div className="ana-dugmeler">
+          {yarimVar && <button type="button" className="dugme vurgulu" onClick={onDevam}>Devam Et</button>}
+          <button type="button" className={`dugme ${yarimVar ? 'levha-ici' : 'vurgulu'}`} onClick={onBasla}>Denemeye Başla</button>
+        </div>
       </header>
-
-      <div className="ana-dugmeler">
-        {yarimVar && (
-          <button type="button" className="dugme birincil genis" onClick={onDevam}>Devam Et — yarım kalan deneme</button>
-        )}
-        <button type="button" className={`dugme genis ${yarimVar ? '' : 'birincil'}`} onClick={onBasla}>Denemeye Başla</button>
-      </div>
 
       <section>
         <div className="inceleme-ust">
@@ -39,7 +42,7 @@ export function AnaEkran({ gecmis, yarimVar, onBasla, onDevam, onKayitAc, onTemi
           )}
         </div>
         {gecmis.length === 0 ? (
-          <p className="kart soluk">Henüz deneme çözmedin.</p>
+          <p className="bos-durum">Henüz deneme çözmedin.</p>
         ) : (
           <ul className="gecmis">
             {gecmis.map(k => (
@@ -48,9 +51,10 @@ export function AnaEkran({ gecmis, yarimVar, onBasla, onDevam, onKayitAc, onTemi
                   <span className="gecmis-puan"><strong>{k.puan}</strong> puan</span>
                   <span className="gecmis-orta">
                     <span className="gecmis-durum">{k.gecti ? '✓ Geçti' : '✗ Kaldı'}</span>
-                    <span className="soluk">{tarihBicimi.format(k.tarih)}</span>
+                    <span className="gecmis-dyb">{k.dogru} doğru, {k.yanlis} yanlış, {k.bos} boş</span>
+                    <span className="soluk gecmis-tarih">{tarihBicimi.format(k.tarih)}</span>
                   </span>
-                  <span className="gecmis-dyb">D {k.dogru} · Y {k.yanlis} · B {k.bos}</span>
+                  <span className="gecmis-ok" aria-hidden="true">›</span>
                 </button>
               </li>
             ))}

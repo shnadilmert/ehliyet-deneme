@@ -42,7 +42,7 @@ test('geçmiş satırı puan, sonuç ve D/Y/B gösterir; tıklanınca kaydı aç
   expect(satirlar).toHaveLength(2);
   expect(satirlar[0].textContent).toContain('76');
   expect(satirlar[0].textContent).toContain('Geçti');
-  expect(satirlar[0].textContent).toContain('D 38 · Y 9 · B 3');
+  expect(satirlar[0].textContent).toContain('38 doğru, 9 yanlış, 3 boş');
   expect(satirlar[1].textContent).toContain('Kaldı');
   fireEvent.click(satirlar[1]);
   expect(p.onKayitAc).toHaveBeenCalledWith('b');
@@ -55,4 +55,9 @@ test('Geçmişi temizle onay ister; vazgeçilirse temizlemez', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Geçmişi temizle' }));
   fireEvent.click(screen.getByRole('button', { name: 'Temizle' }));
   expect(p.onTemizle).toHaveBeenCalledTimes(1);
+});
+
+test('yarım deneme varken bunu söyleyen bir not görünür', () => {
+  kur({ yarimVar: true });
+  expect(screen.getByText('Yarım kalan bir denemen var.')).toBeTruthy();
 });

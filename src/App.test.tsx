@@ -150,3 +150,31 @@ test('yarım deneme varken onaylanırsa yeni deneme başlar', () => {
   expect(screen.getByText('Soru 1/50')).toBeTruthy();
   expect(aktifOku()!.id).not.toBe(eskiId);
 });
+
+test('varsayılan tema açıktır', () => {
+  ac();
+  expect(document.documentElement.dataset.tema).toBe('acik');
+  expect(screen.getByRole('button', { name: 'Koyu tema' })).toBeTruthy();
+});
+test('koyu tema düğmeyle seçilir ve geri alınır', () => {
+  ac();
+  tikla('Koyu tema');
+  expect(document.documentElement.dataset.tema).toBe('koyu');
+  tikla('Açık tema');
+  expect(document.documentElement.dataset.tema).toBe('acik');
+});
+test('seçilen tema yeniden açılışta hatırlanır', () => {
+  const ilk = ac();
+  tikla('Koyu tema');
+  ilk.unmount();
+  ac();
+  expect(document.documentElement.dataset.tema).toBe('koyu');
+  expect(screen.getByRole('button', { name: 'Açık tema' })).toBeTruthy();
+});
+test('tema deneme sırasında da değiştirilebilir', () => {
+  ac();
+  tikla('Denemeye Başla');
+  tikla('Koyu tema');
+  expect(document.documentElement.dataset.tema).toBe('koyu');
+  expect(screen.getByText('Soru 1/50')).toBeTruthy();
+});

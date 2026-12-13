@@ -21,11 +21,12 @@ export function SonucEkrani({ kayit, harita, onYeniDeneme, onAnaEkran }: Props) 
 
   return (
     <main className="sonuc">
-      <section className={`kart sonuc-ozet ${kayit.gecti ? 'gecti' : 'kaldi'}`}>
-        <p className="puan-etiket">Puan</p>
-        <p className="puan">{kayit.puan}</p>
-        <p className="sonuc-durum">{kayit.gecti ? '✓ Geçti' : '✗ Kaldı'}</p>
-        <p className="soluk">Geçme notu: {GECME_NOTU} / 100</p>
+      <section className={`levha sonuc-ozet ${kayit.gecti ? 'gecti' : 'kaldi'}`}>
+        <h1 className="sonuc-durum">{kayit.gecti ? '✓ Geçti' : '✗ Kaldı'}</h1>
+        <p className="puan-satiri">
+          <span className="puan">{kayit.puan}</span>
+          <span className="puan-etiket">puan<br />geçme notu {GECME_NOTU}</span>
+        </p>
         <ul className="ozet" aria-label="Özet">
           <li><span>Doğru</span> <strong>{kayit.dogru}</strong></li>
           <li><span>Yanlış</span> <strong>{kayit.yanlis}</strong></li>

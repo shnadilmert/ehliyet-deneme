@@ -11,6 +11,7 @@ import { AnaEkran } from './ekranlar/AnaEkran';
 import { DenemeEkrani } from './ekranlar/DenemeEkrani';
 import { SonucEkrani } from './ekranlar/SonucEkrani';
 import { Onay } from './ekranlar/Onay';
+import { temaOku, temaUygula, type Tema } from './tema';
 
 type Rota = { ad: 'ana' } | { ad: 'deneme' } | { ad: 'sonuc'; id: string };
 
@@ -51,6 +52,9 @@ export function App({ banka = BANKA }: { banka?: Soru[] }) {
   const [durum, setDurum] = useState<Durum>(() => acilis(harita));
   const [rota, setRota] = useState<Rota>(() => rotaCoz(window.location.hash));
   const [yeniOnayi, setYeniOnayi] = useState(false);
+  const [tema, setTema] = useState<Tema>(temaOku);
+
+  useEffect(() => temaUygula(tema), [tema]);
   const { aktif, gecmis, kayitHatasi } = durum;
 
   useEffect(() => {
@@ -129,6 +133,17 @@ export function App({ banka = BANKA }: { banka?: Soru[] }) {
 
   return (
     <div className="uygulama">
+      <header className="ust-serit">
+        <a className="marka" href="#/">
+          <svg className="marka-isaret" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4.2" y="4.2" width="15.6" height="15.6" rx="2.2" transform="rotate(45 12 12)" />
+          </svg>
+          Ehliyet Deneme
+        </a>
+        <button type="button" className="tema-dugmesi" onClick={() => setTema(tema === 'koyu' ? 'acik' : 'koyu')}>
+          {tema === 'koyu' ? 'Açık tema' : 'Koyu tema'}
+        </button>
+      </header>
       {kayitHatasi && (
         <p className="uyari" role="alert">Tarayıcı kayıt yapamıyor; geçmiş bu sekme kapanınca kaybolur.</p>
       )}

@@ -66,6 +66,16 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
           <span aria-hidden="true">⏱ </span>{sureyiBicimle(kalan)}
         </span>
       </header>
+      <div
+        className="yol"
+        role="progressbar"
+        aria-label="Cevaplanan soru"
+        aria-valuemin={0}
+        aria-valuemax={SORU_SAYISI}
+        aria-valuenow={SORU_SAYISI - bosSayisi}
+      >
+        <span className="yol-dolu" style={{ width: `${((SORU_SAYISI - bosSayisi) / SORU_SAYISI) * 100}%` }} />
+      </div>
       <p className="gorunmez" aria-live="polite">{sureAz && kalan > 0 ? 'Son 5 dakika' : ''}</p>
 
       <section ref={kart} tabIndex={-1} className="kart soru-karti" aria-label={`Soru ${sira + 1}`}>
@@ -125,6 +135,7 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
       </nav>
       <p className="gezgin-aciklama" aria-hidden="true">
         <span className="ornek dolu">✓</span> cevaplandı <span className="ornek" /> boş
+        <span className="gezgin-sayim">{SORU_SAYISI - bosSayisi} / {SORU_SAYISI} cevaplandı</span>
       </p>
 
       <button type="button" className="dugme tehlike genis" onClick={() => setOnayAcik(true)}>Sınavı Bitir</button>

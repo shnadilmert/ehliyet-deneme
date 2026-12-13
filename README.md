@@ -69,3 +69,6 @@ gibi hataları yakalar.
 Her soru 2 puan, yanlış doğruyu götürmez. Deneme sırasında doğru cevap
 gösterilmez; sonuç ve açıklamalar deneme bitince görünür. Yarım kalan deneme
 sayfa kapatılsa da kaldığı yerden sürer (süre işlemeye devam eder).
+
+Arayüz varsayılan olarak açık (beyaz) temadadır; sağ üstteki düğmeyle koyu tema
+seçilebilir ve seçim o tarayıcıda hatırlanır.
