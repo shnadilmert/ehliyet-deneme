@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "mot-201",
+    "konu": "motor",
+    "metin": "Dört zamanlı bir motorda emme zamanında aşağıdakilerden hangisi gerçekleşir?",
+    "siklar": [
+      "Piston yukarı çıkarken her iki supap da açıktır",
+      "Piston aşağı inerken egzoz supabı açıktır, emme supabı kapalıdır",
+      "Piston yukarı çıkarken her iki supap da kapalıdır",
+      "Piston aşağı inerken emme supabı açıktır, egzoz supabı kapalıdır"
+    ],
+    "dogru": 3,
+    "aciklama": "Emme zamanında piston aşağı doğru hareket eder; açık olan emme supabından silindire hava ya da yakıt-hava karışımı dolar, egzoz supabı kapalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-202",
+    "konu": "motor",
+    "metin": "Dört zamanlı bir motorda pistonun yukarı çıktığı ve her iki supabın da kapalı olduğu zaman hangisidir?",
+    "siklar": [
+      "Sıkıştırma zamanı",
+      "Emme zamanı",
+      "Egzoz zamanı",
+      "Rölanti zamanı"
+    ],
+    "dogru": 0,
+    "aciklama": "Sıkıştırma zamanında supaplar kapalıdır; piston yukarı çıkarak silindirdeki havayı ya da karışımı sıkıştırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-203",
+    "konu": "motor",
+    "metin": "Dört zamanlı bir motorda yanan yakıtın pistonu aşağı ittiği ve gücün elde edildiği zaman hangisidir?",
+    "siklar": [
+      "Emme zamanı",
+      "Sıkıştırma zamanı",
+      "İş zamanı",
+      "Egzoz zamanı"
+    ],
+    "dogru": 2,
+    "aciklama": "İş (genişleme) zamanında yanma sonucu oluşan basınç pistonu aşağı iter; motorun güç ürettiği tek zaman budur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-204",
+    "konu": "motor",
+    "metin": "Dört zamanlı bir motorda bir çevrimin (dört zamanın) tamamlanması için krank mili kaç tur döner?",
+    "siklar": [
+      "Yarım tur",
+      "2 tur",
+      "1 tur",
+      "4 tur"
+    ],
+    "dogru": 1,
+    "aciklama": "Her zaman pistonun bir kursuna, yani krank milinin yarım turuna karşılık gelir; dört zaman krank milinin iki turunda tamamlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-205",
+    "konu": "motor",
+    "metin": "Piston ile krank milini birbirine bağlayan motor parçası hangisidir?",
+    "siklar": [
+      "Biyel (piston) kolu",
+      "Külbütör mili",
+      "Supap yayı",
+      "Volan dişlisi"
+    ],
+    "dogru": 0,
+    "aciklama": "Biyel kolu pistonun hareketini krank miline iletir; bir ucu pistona, diğer ucu krank miline bağlıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-206",
+    "konu": "motor",
+    "metin": "Motor bloğu ile silindir kapağı arasında sızdırmazlığı sağlayan parça hangisidir?",
+    "siklar": [
+      "Silindir kapak contası",
+      "Karter tapası",
+      "Yağ keçesi",
+      "Supap lastiği"
+    ],
+    "dogru": 0,
+    "aciklama": "Silindir kapak contası blok ile kapak arasına yerleştirilir; kompresyonun, soğutma suyunun ve yağın kaçmasını önler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-207",
+    "konu": "motor",
+    "metin": "Dört zamanlı bir motorda egzoz zamanında aşağıdakilerden hangisi gerçekleşir?",
+    "siklar": [
+      "Piston aşağı inerken açık olan emme supabından silindire temiz hava veya karışım alınır",
+      "Her iki supap kapalıyken karışım sıkıştırılır",
+      "Piston yukarı çıkarken yanmış gazlar açık olan egzoz supabından dışarı atılır",
+      "Buji kıvılcım çakarak karışımı ateşler"
+    ],
+    "dogru": 2,
+    "aciklama": "Egzoz zamanında egzoz supabı açılır ve yukarı çıkan piston yanmış gazları silindirden dışarı süpürür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-208",
+    "konu": "motor",
+    "metin": "Aşağıdakilerden hangisi motorun yağ yakmasına (yağ eksiltmesine) neden olur?",
+    "siklar": [
+      "Hava filtresinin yeni olması",
+      "Segmanların ve silindirlerin aşınması",
+      "Akü kutup başlarının gevşemesi",
+      "Lastik hava basıncının yüksek olması"
+    ],
+    "dogru": 1,
+    "aciklama": "Aşınmış segmanlar yağı silindir yüzeyinden sıyıramaz; yanma odasına geçen yağ yakıtla birlikte yanarak eksilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-209",
+    "konu": "motor",
+    "metin": "Dizel motorlarda emme zamanında silindire ne alınır?",
+    "siklar": [
+      "Benzin-hava karışımı",
+      "Yalnızca hava",
+      "Yalnızca motorin",
+      "Motorin-yağ karışımı"
+    ],
+    "dogru": 1,
+    "aciklama": "Dizel motorda emme zamanında silindire yalnızca hava alınır; yakıt, sıkıştırma sonunda enjektörle bu sıcak havanın içine püskürtülür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-210",
+    "konu": "motor",
+    "metin": "Aşağıdakilerden hangisi dizel motorlarda bulunmaz?",
+    "siklar": [
+      "Enjektör",
+      "Yakıt filtresi",
+      "Yağ pompası",
+      "Ateşleme bujisi"
+    ],
+    "dogru": 3,
+    "aciklama": "Dizel motorda yakıt sıkıştırılan havanın sıcaklığıyla tutuştuğu için kıvılcım çakan ateşleme bujisine gerek yoktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-211",
+    "konu": "motor",
+    "metin": "Benzinli motorlara göre dizel motorların sıkıştırma oranı için aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Daha düşüktür",
+      "Tamamen aynıdır",
+      "Dizel motorlarda sıkıştırma yapılmaz",
+      "Daha yüksektir"
+    ],
+    "dogru": 3,
+    "aciklama": "Dizel motorda yakıtın kendiliğinden tutuşabilmesi için hava çok daha yüksek oranda sıkıştırılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-212",
+    "konu": "motor",
+    "metin": "Dizel motorlu aracının deposuna yanlışlıkla benzin doldurulduğunu fark eden sürücü ne yapmalıdır?",
+    "siklar": [
+      "Motoru yüksek devirde çalıştırıp benzini yakmalıdır",
+      "Motoru çalıştırmadan depoyu boşalttırmalıdır",
+      "Üzerine biraz motorin ekleyip yola devam etmelidir",
+      "Depoya motor yağı ekleyip yola devam etmelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Yanlış yakıt, yakıt pompasına ve enjektörlere ciddi zarar verebilir; motor çalıştırılmadan depo boşaltılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-213",
+    "konu": "motor",
+    "metin": "Dizel motorlu bir araçta kontak açıldığında gösterge panelinde kızdırma bujisi ikaz ışığı yanmaktadır. Sürücü motoru çalıştırmak için ne yapmalıdır?",
+    "siklar": [
+      "Işık yanar yanmaz gaza sonuna kadar basmalıdır",
+      "Kontağı kapatıp aküyü sökmelidir",
+      "Işık yanarken vitese takıp aracı iterek çalıştırmaya çalışmalıdır",
+      "Işığın sönmesini bekleyip ardından marşa basmalıdır"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu ışık kızdırma bujilerinin yanma odasını ısıttığını gösterir; ışık söndüğünde ön ısıtma tamamlanmış olur ve marşa basılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-214",
+    "konu": "motor",
+    "metin": "Distribütörlü ateşleme sisteminde distribütörün görevi nedir?",
+    "siklar": [
+      "Akünün gerilimini yükseltmek",
+      "Yakıtı yüksek basınçla, ateşleme sırasına göre doğrudan silindirlere püskürtmek",
+      "Bobinden gelen yüksek gerilimi ateşleme sırasına göre bujilere dağıtmak",
+      "Marş motoruna akım göndermek"
+    ],
+    "dogru": 2,
+    "aciklama": "Distribütör, bobinin ürettiği yüksek gerilimi doğru zamanda ve ateşleme sırasına göre ilgili silindirin bujisine iletir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-215",
+    "konu": "motor",
+    "metin": "Bujileri kirlenmiş ya da tırnak aralığı bozulmuş benzinli bir motorda aşağıdakilerden hangisi görülür?",
+    "siklar": [
+      "Motor tekleyerek çalışır ve çekişi düşer",
+      "Motor yağı seviyesi yükselir",
+      "Soğutma suyu donar",
+      "Fren pedalı sertleşir"
+    ],
+    "dogru": 0,
+    "aciklama": "Kirli ya da ayarsız buji güçlü kıvılcım oluşturamaz; karışım düzgün yanmaz, motor tekler, gücü düşer ve yakıt tüketimi artar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-216",
+    "konu": "motor",
+    "metin": "Aşağıdakilerden hangisi ateşleme sisteminin parçası değildir?",
+    "siklar": [
+      "Buji",
+      "Ateşleme bobini",
+      "Distribütör",
+      "Termostat"
+    ],
+    "dogru": 3,
+    "aciklama": "Buji, bobin ve distribütör ateşleme sisteminin; termostat ise soğutma sisteminin parçasıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-217",
+    "konu": "motor",
+    "metin": "Benzinli motorlarda buji, kıvılcımı hangi anda çakar?",
+    "siklar": [
+      "Emme zamanının başında",
+      "Egzoz zamanının sonunda",
+      "Sıkıştırma zamanının sonunda",
+      "Egzoz zamanının başında"
+    ],
+    "dogru": 2,
+    "aciklama": "Karışım sıkıştırma zamanının sonunda en yüksek basınca ulaşır; buji bu anda kıvılcım çakarak iş zamanını başlatır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-218",
+    "konu": "motor",
+    "metin": "Karbüratörlü benzinli motorlarda karbüratörün görevi nedir?",
+    "siklar": [
+      "Benzini yüksek basınçla depolamak",
+      "Egzoz gazlarını süzmek",
+      "Benzin ile havayı uygun oranda karıştırmak",
+      "Bujilere ateşleme sırasına göre yüksek gerilim göndermek"
+    ],
+    "dogru": 2,
+    "aciklama": "Karbüratör, motorun çalışma durumuna göre benzini havayla belirli oranda karıştırarak silindirlere gönderir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-219",
+    "konu": "motor",
+    "metin": "Gösterge panelinde yakıt pompası simgeli sarı ikaz ışığının yanması neyi bildirir?",
+    "siklar": [
+      "Yakıt filtresinin yeni değiştirildiğini",
+      "Depodaki yakıtın azaldığını",
+      "Motor yağının azaldığını",
+      "Deponun tamamen dolu olduğunu"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu ışık depodaki yakıtın yedek (rezerv) seviyeye indiğini gösterir; en kısa sürede yakıt alınmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-220",
+    "konu": "motor",
+    "metin": "Depodaki yakıtı yakıt sistemi üzerinden motora gönderen parça hangisidir?",
+    "siklar": [
+      "Su pompası",
+      "Yakıt pompası",
+      "Yağ pompası",
+      "Hidrolik direksiyon pompası"
+    ],
+    "dogru": 1,
+    "aciklama": "Yakıt pompası depodan çektiği yakıtı filtre üzerinden karbüratöre ya da enjeksiyon sistemine gönderir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-221",
+    "konu": "motor",
+    "metin": "Akaryakıt istasyonunda yakıt alırken aşağıdakilerden hangisinin yapılması yanlıştır?",
+    "siklar": [
+      "Motoru çalışır durumda bırakmak",
+      "Kontağı kapatmak",
+      "Sigara içmemek",
+      "Depo kapağını yakıt aldıktan sonra sıkıca kapatmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Yakıt buharı kolay tutuşur; yakıt ikmali sırasında motor durdurulmalı ve ateşle yaklaşılmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-222",
+    "konu": "motor",
+    "metin": "I. Motor gücünün düşmesi\nII. Egzozdan siyah duman çıkması\nIII. Yakıt tüketiminin azalması\nYukarıdakilerden hangileri tıkanmış bir hava filtresinin sonuçlarındandır?",
+    "siklar": [
+      "Yalnız III",
+      "I ve III",
+      "I ve II",
+      "II ve III"
+    ],
+    "dogru": 2,
+    "aciklama": "Tıkalı filtre motora az hava girmesine neden olur; karışım zenginleşir, güç düşer, egzozdan siyah duman çıkar ve yakıt tüketimi azalmaz, artar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-223",
+    "konu": "motor",
+    "metin": "Yakıt deposunun sürekli olarak bitmeye yakın seviyede kullanılması hangi soruna yol açabilir?",
+    "siklar": [
+      "Motor yağının çoğalmasına",
+      "Depo dibindeki tortu ve suyun yakıt sistemine çekilmesine",
+      "Lastiklerin ortadan aşınmasına",
+      "Akünün aşırı şarj olmasına ve alternatör kayışının gevşemesine"
+    ],
+    "dogru": 1,
+    "aciklama": "Depo dibinde biriken tortu ve su, yakıt çok azaldığında sisteme çekilerek filtreyi tıkayabilir, pompa ve enjektörlere zarar verebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-224",
+    "konu": "motor",
+    "metin": "Yakıt filtresi tıkanmış bir araçta aşağıdakilerden hangisi görülür?",
+    "siklar": [
+      "Motor yağı köpürür",
+      "Motor yeterli yakıt alamaz, çekişten düşer ve tekler",
+      "Soğutma suyu eksilir",
+      "Direksiyon ağırlaşır ve araç frenlemede bir yana çeker"
+    ],
+    "dogru": 1,
+    "aciklama": "Tıkalı filtre yakıt akışını kısıtlar; özellikle yük altında motor yeterli yakıt alamaz, tekler ve gücü düşer.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-225",
+    "konu": "motor",
+    "metin": "Motordaki yağ çubuğu ile aşağıdakilerden hangisi kontrol edilir?",
+    "siklar": [
+      "Karterdeki yağın seviyesi",
+      "Yağın basıncı",
+      "Yağın sıcaklığı",
+      "Yağ filtresinin ömrü"
+    ],
+    "dogru": 0,
+    "aciklama": "Yağ çubuğu karterdeki yağ miktarını gösterir; yağ basıncı ise gösterge panelindeki ikaz ışığı ile izlenir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-226",
+    "konu": "motor",
+    "metin": "Motora, yağ çubuğundaki üst çizgiyi belirgin şekilde aşacak kadar fazla yağ konulması hangi soruna yol açabilir?",
+    "siklar": [
+      "Motorun daha iyi yağlanıp ömrünün uzamasına ve daha sessiz çalışmasına",
+      "Yakıt tüketiminin azalmasına",
+      "Soğutma suyunun donmasına",
+      "Yağ keçelerinin zorlanmasına ve motorun yağ yakmasına"
+    ],
+    "dogru": 3,
+    "aciklama": "Fazla yağ krank mili tarafından çalkalanır, basınç artar; keçe ve contalar zorlanır, yağ yanma odasına geçerek yanabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-227",
+    "konu": "motor",
+    "metin": "Yağ basıncı ikaz ışığı yandığı hâlde sürüşe devam edilirse aşağıdakilerden hangisi olabilir?",
+    "siklar": [
+      "Akü aşırı şarj olabilir",
+      "Lastikler aşırı ısınıp patlayabilir ve fren mesafesi belirgin biçimde uzayabilir",
+      "Yağlanamayan yataklar ve pistonlar sararak motor kilitlenebilir",
+      "Fren hidroliği kaynayabilir"
+    ],
+    "dogru": 2,
+    "aciklama": "Yağ basıncı düştüğünde hareketli parçalar yağsız kalır; sürtünme ve ısı artar, yataklar ve pistonlar sararak motor ağır hasar görür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-228",
+    "konu": "motor",
+    "metin": "Motor yağı değiştirilirken eski yağın tamamına yakınının boşalabilmesi için motor hangi durumda olmalıdır?",
+    "siklar": [
+      "Çok soğuk ve hiç çalıştırılmamış",
+      "Çalışma sıcaklığına ulaşmış ve durdurulmuş",
+      "Yüksek devirde çalışır durumda",
+      "Rölantide çalışır durumda"
+    ],
+    "dogru": 1,
+    "aciklama": "Isınan yağ incelir ve içindeki pisliklerle birlikte kolayca akar; bu nedenle yağ, motor sıcakken ve durdurulmuşken boşaltılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-229",
+    "konu": "motor",
+    "metin": "Motora konulacak yağın türü ve kalınlığı (viskozitesi) neye göre seçilmelidir?",
+    "siklar": [
+      "Yağın rengine göre",
+      "Yağın ambalajının büyüklüğüne göre",
+      "Araç üreticisinin kullanım kılavuzunda önerdiği özelliklere göre",
+      "Mevsime ve motora bakılmaksızın her motorda yalnızca en kalın yağ seçilerek"
+    ],
+    "dogru": 2,
+    "aciklama": "Her motor belirli özellikteki yağa göre tasarlanır; uygun olmayan yağ yağlamayı bozar ve motorun ömrünü kısaltır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-230",
+    "konu": "motor",
+    "metin": "I. Karter contasından yağ kaçırması\nII. Segmanların aşınması\nIII. Hava filtresinin yeni değiştirilmiş olması\nYukarıdakilerden hangileri motor yağının eksilmesine neden olur?",
+    "siklar": [
+      "I ve II",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+    ],
+    "dogru": 0,
+    "aciklama": "Conta ve keçelerden sızan ya da aşınmış segmanlar yüzünden yanan yağ eksilir; yeni hava filtresinin yağ eksilmesiyle ilgisi yoktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-231",
+    "konu": "motor",
+    "metin": "Yağ değişimi çok geciktirilen bir motorda aşağıdakilerden hangisi meydana gelir?",
+    "siklar": [
+      "Yağ, filtre sayesinde kendiliğinden temizlenir ve özelliğini korur",
+      "Yağ kirlenip yağlama özelliğini yitirir, parçalar hızla aşınır",
+      "Motor gücü artar",
+      "Yakıt tüketimi azalır"
+    ],
+    "dogru": 1,
+    "aciklama": "Yağ zamanla kirlenir ve özelliğini kaybeder; sürtünmeyi yeterince azaltamadığı için motor parçalarının aşınması hızlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-232",
+    "konu": "motor",
+    "metin": "Termostatı sürekli açık kalacak şekilde arızalanan bir motorda aşağıdakilerden hangisi görülür?",
+    "siklar": [
+      "Motor geç ısınır ve yakıt tüketimi artar",
+      "Motor hemen hararet yapar",
+      "Motor yağı donar",
+      "Akü şarj olmaz"
+    ],
+    "dogru": 0,
+    "aciklama": "Termostat açık kalırsa su sürekli radyatörde soğutulur; motor çalışma sıcaklığına geç ulaşır, soğuk çalışan motor fazla yakıt tüketir ve daha çok aşınır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-233",
+    "konu": "motor",
+    "metin": "Aşağıdakilerden hangisi antifrizin sağladığı yararlardan biri değildir?",
+    "siklar": [
+      "Soğutma suyunun donma noktasını düşürmek",
+      "Soğutma suyunun kaynama noktasını yükseltmek",
+      "Soğutma sisteminde pas ve kireç oluşumunu azaltmak",
+      "Yakıtın daha kolay tutuşmasını sağlamak"
+    ],
+    "dogru": 3,
+    "aciklama": "Antifriz suyun donmasını geciktirir, kaynama noktasını yükseltir ve sistemi korozyona karşı korur; yakıtın tutuşmasıyla ilgisi yoktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-234",
+    "konu": "motor",
+    "metin": "Hararet yapmış ve henüz soğumamış bir motorun radyatörüne aniden soğuk su konulması hangi soruna yol açabilir?",
+    "siklar": [
+      "Silindir kapağının veya motor bloğunun çatlamasına",
+      "Akünün boşalmasına",
+      "Bujilerin kirlenmesine",
+      "Debriyaj balatasının ve volan dişlisinin hızla aşınmasına"
+    ],
+    "dogru": 0,
+    "aciklama": "Çok sıcak metal ani soğumayla hızla büzülür; bu ısıl gerilme silindir kapağının ya da bloğun çatlamasına neden olabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-235",
+    "konu": "motor",
+    "metin": "Kapalı devre soğutma sistemine sahip bir araçta soğutma suyu seviyesi nasıl kontrol edilir?",
+    "siklar": [
+      "Motor soğukken genleşme kabındaki en az-en çok çizgilerine bakılarak",
+      "Motor çalışırken ve sıcakken radyatör kapağı açılıp suyun içine bakılarak",
+      "Yağ çubuğu çekilerek",
+      "Egzozdan çıkan dumanın rengine bakılarak"
+    ],
+    "dogru": 0,
+    "aciklama": "Seviye, motor soğukken genleşme kabı üzerindeki işaretlerden kontrol edilir; sıcak motorda kapak açmak tehlikelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-236",
+    "konu": "motor",
+    "metin": "Su pompası ve alternatörü aynı kayıştan hareket alan bir araçta bu kayış koparsa;\nI. Şarj ikaz ışığı yanar\nII. Motor hararet yapar\nIII. Lastik hava basıncı düşer\ndurumlarından hangileri görülür?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "dogru": 2,
+    "aciklama": "Kayış kopunca alternatör dönmediği için şarj ışığı yanar, su pompası dönmediği için motor hararet yapar; lastik basıncının kayışla ilgisi yoktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-237",
+    "konu": "motor",
+    "metin": "Kış mevsiminde soğutma suyunda antifriz bulunmayan bir aracın suyu donarsa aşağıdakilerden hangisi olabilir?",
+    "siklar": [
+      "Motor yağı çoğalabilir",
+      "Motor bloğu ve radyatör çatlayabilir",
+      "Lastikler sertleşip patlayabilir",
+      "Akü aşırı şarj olabilir"
+    ],
+    "dogru": 1,
+    "aciklama": "Su donarken genleşir; soğutma kanallarında ve radyatörde oluşan bu genleşme metal parçaların çatlamasına yol açar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-238",
+    "konu": "motor",
+    "metin": "Araç kaloriferi kabini ısıtmak için gerekli ısıyı nereden alır?",
+    "siklar": [
+      "Motorun ısınan soğutma suyundan",
+      "Egzoz susturucusundan",
+      "Fren disklerinden",
+      "Motor yağı karterinden"
+    ],
+    "dogru": 0,
+    "aciklama": "Sıcak soğutma suyu kalorifer peteğinden geçirilir; petekten üflenen hava ısınarak kabine verilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-239",
+    "konu": "motor",
+    "metin": "Motor ısındıktan sonra da egzozdan sürekli ve yoğun beyaz duman çıkması neyin belirtisi olabilir?",
+    "siklar": [
+      "Lastik basıncının düşük olduğunun",
+      "Akünün zayıfladığının",
+      "Yanma odasına soğutma suyu girdiğinin",
+      "Fren balatalarının aşındığının"
+    ],
+    "dogru": 2,
+    "aciklama": "Silindir kapak contası yandığında ya da kapak çatladığında yanma odasına giren soğutma suyu buharlaşarak egzozdan beyaz duman olarak çıkar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-240",
+    "konu": "motor",
+    "metin": "Katalitik konvertörlü benzinli araçlarda hangi yakıt kullanılmalıdır?",
+    "siklar": [
+      "Kurşunlu benzin",
+      "Motorin",
+      "Gaz yağı",
+      "Kurşunsuz benzin"
+    ],
+    "dogru": 3,
+    "aciklama": "Kurşun, katalitik konvertörün içindeki etkin yüzeyi kaplayarak işlevini yitirmesine neden olur; bu nedenle kurşunsuz benzin kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-241",
+    "konu": "motor",
+    "metin": "Egzoz borusu ya da susturucusu delinmiş bir araçta aşağıdakilerden hangisi görülür?",
+    "siklar": [
+      "Motor yağı seviyesi yükselir",
+      "Soğutma suyu sıcaklığı düşer ve kalorifer daha geç ısınmaya başlar",
+      "Egzoz gürültüsü artar ve egzoz gazı araç içine sızabilir",
+      "Direksiyon boşluğu artar"
+    ],
+    "dogru": 2,
+    "aciklama": "Delik egzoz sistemi sesi sönümleyemez; ayrıca zehirli egzoz gazı araç altından kabine sızabileceği için hemen onarılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-242",
+    "konu": "motor",
+    "metin": "Akü kutup başlarının oksitlenmesi (üzerinde beyaz-yeşil tortu oluşması) hangi soruna yol açar?",
+    "siklar": [
+      "Akü daha hızlı şarj olur",
+      "Akım geçişi zorlaşır ve marş motoru motoru güçlükle döndürür",
+      "Farlar normalden daha parlak yanar, akü de daha hızlı şarj olur",
+      "Yakıt tüketimi azalır"
+    ],
+    "dogru": 1,
+    "aciklama": "Oksit tabakası elektrik iletimini engeller; marşta yeterli akım geçemez. Kutup başları temizlenip sıkılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-243",
+    "konu": "motor",
+    "metin": "Marşa basıldığında yalnızca \"tık\" sesi geliyor ve gösterge ışıkları belirgin biçimde sönükleşiyorsa en olası neden hangisidir?",
+    "siklar": [
+      "Akünün zayıflamış veya boşalmış olması",
+      "Depoda yakıtın bitmiş olması",
+      "Hava filtresinin kirlenmiş olması",
+      "Lastik basıncının düşük olması"
+    ],
+    "dogru": 0,
+    "aciklama": "Zayıf akü marş motorunun çektiği yüksek akımı karşılayamaz; gerilim düşer, ışıklar söner ve motor dönmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-244",
+    "konu": "motor",
+    "metin": "Motor çalışmıyorken farların ve müzik sisteminin uzun süre açık bırakılması hangi sonucu doğurur?",
+    "siklar": [
+      "Alternatör aşırı ısınır",
+      "Motor yağı incelir",
+      "Akü boşalır",
+      "Bujiler kirlenir"
+    ],
+    "dogru": 2,
+    "aciklama": "Motor çalışmadığında alternatör elektrik üretmez; alıcılar yalnızca aküden beslendiği için akü kısa sürede boşalır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-245",
+    "konu": "motor",
+    "metin": "Alternatör kayışı gevşemiş bir araçta aşağıdakilerden hangisi görülür?",
+    "siklar": [
+      "Motor yağ basıncı yükselir ve motor yağı daha çabuk kirlenir",
+      "Akü yeterince şarj olmaz, kayıştan ötme sesi gelebilir",
+      "Fren mesafesi kısalır",
+      "Lastikler ortadan aşınır"
+    ],
+    "dogru": 1,
+    "aciklama": "Gevşek kayış kasnakta kayar; alternatör yeterli hızda dönemediği için şarj zayıflar ve kayış ötme sesi çıkarır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-246",
+    "konu": "motor",
+    "metin": "Farların yükseklik ayarının olması gerekenden yukarıda olması hangi soruna yol açar?",
+    "siklar": [
+      "Akünün şarj olmamasına",
+      "Yakıt tüketiminin artmasına",
+      "Karşıdan gelen sürücülerin gözünün kamaşmasına",
+      "Sinyal lambalarının çalışmamasına"
+    ],
+    "dogru": 2,
+    "aciklama": "Yukarı bakan farlar yolu doğru aydınlatmaz ve karşıdan gelen sürücülerin gözünü alarak kaza riskini artırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-247",
+    "konu": "motor",
+    "metin": "Şarj edilmekte olan bir aküye çıplak alevle veya kıvılcımla yaklaşılmamalıdır. Bunun nedeni hangisidir?",
+    "siklar": [
+      "Akünün çevresinde güçlü bir manyetik alan oluşturması",
+      "Aküden çıkan hidrojen gazının patlayıcı olması",
+      "Akü suyunun donması",
+      "Akünün şarjının hemen boşalması"
+    ],
+    "dogru": 1,
+    "aciklama": "Şarj sırasında aküden hidrojen gazı çıkar; bu gaz kıvılcım ya da alevle temas ettiğinde patlayabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-248",
+    "konu": "motor",
+    "metin": "Bir alıcının yanan sigortası aynı değerde yenisiyle değiştirilmiş, ancak yeni sigorta da hemen yanmıştır. Bu durumda ne yapılmalıdır?",
+    "siklar": [
+      "Devre daha fazla akım çektiği için daha yüksek amperli sigorta takılmalıdır",
+      "Devredeki kısa devre arızası buldurulup giderilmelidir",
+      "Sigorta yuvası tel ile köprülenmelidir",
+      "Akünün kutup başları ters bağlanmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Sigortanın tekrar tekrar yanması devrede kısa devre ya da aşırı akım olduğunu gösterir; neden giderilmeden büyük sigorta takmak yangına yol açabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-249",
+    "konu": "motor",
+    "metin": "Seyir hâlinde gaza basıldığında motor devri yükseldiği hâlde aracın hızı aynı oranda artmıyorsa olası arıza hangisidir?",
+    "siklar": [
+      "Debriyaj balatasının aşınarak kaçırması",
+      "Fren hidroliğinin azalması",
+      "Hava filtresinin yeni olması",
+      "Amortisörlerin sertleşmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Aşınmış debriyaj balatası motorun hareketini tam olarak iletemez; devir yükselir ama araç hızlanmaz, buna debriyaj kaçırması denir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-250",
+    "konu": "motor",
+    "metin": "Düz vitesli bir araçta debriyaj pedalına tam basıldığı hâlde vitese geçirirken dişli sesi geliyorsa olası neden hangisidir?",
+    "siklar": [
+      "Debriyajın motor ile vites kutusunu tam olarak ayıramaması",
+      "Lastiklerin balanssız olması",
+      "Akünün zayıf olması",
+      "Radyatör suyunun fazla olması nedeniyle motorun geç ısınması"
+    ],
+    "dogru": 0,
+    "aciklama": "Debriyaj tam ayırmazsa vites kutusu giriş mili dönmeye devam eder; dişliler dönerken birbirine geçmeye zorlandığı için ses çıkar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-251",
+    "konu": "motor",
+    "metin": "Motoru önde olan önden çekişli otomobillerde aşağıdaki aktarma organlarından hangisi bulunmaz?",
+    "siklar": [
+      "Debriyaj",
+      "Vites kutusu",
+      "Şaft",
+      "Aks"
+    ],
+    "dogru": 2,
+    "aciklama": "Önden çekişli araçlarda vites kutusu ve diferansiyel ön tarafta birleşiktir; hareketi arkaya taşıyan şafta gerek yoktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-252",
+    "konu": "motor",
+    "metin": "I. Vites değiştirirken\nII. Araç durmak üzereyken\nIII. Düz yolda sabit hızla seyrederken\nDüz vitesli bir araçta debriyaj pedalına yukarıdaki durumların hangilerinde basılır?",
+    "siklar": [
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I ve II"
+    ],
+    "dogru": 3,
+    "aciklama": "Debriyaja kalkışta, vites değiştirirken ve motorun stop etmemesi için durmak üzereyken basılır; sabit hızla seyirde ayak pedaldan çekilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-253",
+    "konu": "motor",
+    "metin": "Otomatik vitesli araçlarda motorun çalıştırılabilmesi için vites kolu hangi konumda olmalıdır?",
+    "siklar": [
+      "D",
+      "P veya N",
+      "R",
+      "D veya R"
+    ],
+    "dogru": 1,
+    "aciklama": "Güvenlik nedeniyle otomatik vitesli araçlarda marş yalnızca park (P) veya boş (N) konumunda çalışır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-254",
+    "konu": "motor",
+    "metin": "Düz vitesli araç ileri doğru hareket hâlindeyken geri vitese takılmaya çalışılması hangi soruna yol açar?",
+    "siklar": [
+      "Vites kutusu dişlilerinin zarar görmesine",
+      "Akünün boşalmasına",
+      "Fren balatalarının sertleşmesine",
+      "Soğutma suyunun kaynamasına"
+    ],
+    "dogru": 0,
+    "aciklama": "Araç tamamen durmadan geri vitese geçirmeye çalışmak, ters yönde dönen dişlilerin çarpışarak kırılmasına veya aşınmasına neden olur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-255",
+    "konu": "motor",
+    "metin": "Önden çekişli bir araçta aks körüğünün yırtılması hangi soruna yol açar?",
+    "siklar": [
+      "Motor yağı seviyesi yükselir ve yağ basıncı ikaz ışığı sürekli yanar",
+      "İçindeki gres dışarı atılır ve aks mafsalı kısa sürede bozulur",
+      "Egzozdan beyaz duman çıkar",
+      "Farlar sönük yanar"
+    ],
+    "dogru": 1,
+    "aciklama": "Körük, aks mafsalındaki gresi içeride tutar ve toz girmesini önler; yırtılınca mafsal yağsız kalır, aşınır ve dönüşlerde ses yapar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-256",
+    "konu": "motor",
+    "metin": "Hidrolik fren sisteminde fren pedalına uygulanan kuvvet tekerleklerdeki fren elemanlarına ne ile iletilir?",
+    "siklar": [
+      "Fren hidroliğinin basıncı ile",
+      "Motor yağının basıncı ile",
+      "Egzoz gazının basıncı ile",
+      "Akünün elektrik akımı ile"
+    ],
+    "dogru": 0,
+    "aciklama": "Pedala basıldığında ana merkezde oluşan hidrolik basınç borularla tekerlek silindirlerine ya da kaliperlere iletilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-257",
+    "konu": "motor",
+    "metin": "Fren hidroliğinin belirli aralıklarla değiştirilmesi gerekir. Bunun temel nedeni hangisidir?",
+    "siklar": [
+      "Zamanla kendiliğinden çoğalması",
+      "Zamanla motor yağına dönüşmesi",
+      "Zamanla lastik basıncını etkilemesi",
+      "Zamanla nem çekerek kaynama noktasının düşmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Fren hidroliği havadaki nemi emer; içindeki su arttıkça kaynama noktası düşer ve yoğun frenlemede buhar oluşarak fren tutmayabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-258",
+    "konu": "motor",
+    "metin": "Fren hidroliği deposundaki sıvının kısa sürede belirgin şekilde azaldığını fark eden sürücü ne yapmalıdır?",
+    "siklar": [
+      "Depoya su ekleyip yola devam etmelidir",
+      "Depoya motor yağı ekleyip yola devam etmelidir",
+      "Pedal boşa gitmesin diye el frenini çekik tutarak yola devam etmelidir",
+      "Sistemde kaçak olabileceğinden aracı kullanmadan kontrol ettirmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Hızlı seviye kaybı fren devresinde kaçak olduğunu gösterir; bu durumda frenler aniden tutmayabileceği için araç kullanılmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-259",
+    "konu": "motor",
+    "metin": "Frene basıldığında aracın bir tarafa çekmesinin nedeni aşağıdakilerden hangisi olabilir?",
+    "siklar": [
+      "Akünün tam şarjlı olması",
+      "Sağ ve sol tekerleklerdeki frenlerin eşit tutmaması",
+      "Silecek lastiklerinin eskimesi",
+      "Hava filtresinin kirlenmesi ve motorun gücünün düşmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir taraftaki balatanın yağlanması, aşınması ya da pistonun sıkışması frenlerin dengesiz tutmasına ve aracın bir yana çekmesine neden olur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-260",
+    "konu": "motor",
+    "metin": "Seyir hâlinde ABS ikaz ışığının sürekli yanması neyi bildirir?",
+    "siklar": [
+      "ABS'nin devre dışı kaldığını, frenlerin ABS desteği olmadan çalıştığını",
+      "Frenlerin tamamen tutmaz hâle geldiğini ve aracın hiçbir şekilde duramayacağını",
+      "Lastik basıncının düştüğünü",
+      "El freninin çekili olduğunu"
+    ],
+    "dogru": 0,
+    "aciklama": "ABS ışığı sistemde arıza olduğunu gösterir; normal frenler çalışır ancak ani frenlemede tekerlekler kilitlenebilir, araç servise gösterilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-261",
+    "konu": "motor",
+    "metin": "ABS'li bir araçta acil frenleme sırasında fren pedalında titreme hisseden sürücü ne yapmalıdır?",
+    "siklar": [
+      "Pedala kuvvetle basmayı sürdürmelidir",
+      "Ayağını frenden hemen çekmelidir",
+      "Kontağı kapatmalıdır",
+      "El frenini sonuna kadar çekmelidir"
+    ],
+    "dogru": 0,
+    "aciklama": "Pedaldaki titreme ABS'nin fren basıncını ayarladığını gösterir ve normaldir; sürücü pedalı bırakmamalı, gerekirse direksiyonla engelden kaçınmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-262",
+    "konu": "motor",
+    "metin": "Derin bir su birikintisinden geçtikten sonra frenlerin ıslandığını ve zayıf tuttuğunu fark eden sürücü ne yapmalıdır?",
+    "siklar": [
+      "Hızını artırarak yola devam etmeli, balatalar rüzgârla kendiliğinden kurur",
+      "Düşük hızda frene hafifçe birkaç kez basarak balataları kurutmalıdır",
+      "Vitesi boşa alıp motoru durdurmalıdır",
+      "El frenini çekili tutarak sürmelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Islanan balataların sürtünmesi azalır; düşük hızda hafif frenlemelerle oluşan ısı balataları kurutur ve fren eski etkisine kavuşur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-263",
+    "konu": "motor",
+    "metin": "Düz vitesli bir araç yokuş yukarı park edilirken el freni çekildikten sonra vites kolu hangi konumda bırakılmalıdır?",
+    "siklar": [
+      "Boşta",
+      "Birinci viteste",
+      "En yüksek ileri viteste",
+      "Üçüncü viteste"
+    ],
+    "dogru": 1,
+    "aciklama": "Yokuş yukarı parkta araç geriye kaçma eğilimindedir; el frenine ek olarak birinci vites motorun sıkıştırma direnciyle aracı tutar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-264",
+    "konu": "motor",
+    "metin": "Fren pedalına her basışta pedalın giderek tabana doğru indiği fark ediliyorsa öncelikle hangisinden şüphelenilmelidir?",
+    "siklar": [
+      "Lastiklerin fazla şişirilmiş olmasından",
+      "Motor yağının yeni değiştirilmiş olmasından",
+      "Fren devresinde hidrolik kaçağı olmasından",
+      "Akünün aşırı şarj olmasından"
+    ],
+    "dogru": 2,
+    "aciklama": "Hidrolik kaçağında basınç tutulamaz ve pedal dibe iner; fren tamamen boşalabileceği için araç kullanılmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-265",
+    "konu": "motor",
+    "metin": "Direksiyon simidinde normalden fazla boşluk olması aşağıdaki parçalardan hangisinin aşındığına işaret edebilir?",
+    "siklar": [
+      "Buji tırnaklarının",
+      "Debriyaj balatasının",
+      "Rot başlarının",
+      "Supap yaylarının"
+    ],
+    "dogru": 2,
+    "aciklama": "Rot başları ve direksiyon bağlantıları aşındığında simit çevrildiği hâlde tekerlekler geç tepki verir; bu boşluk sürüş güvenliğini azaltır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-266",
+    "konu": "motor",
+    "metin": "Bir tümsekten geçtikten sonra aracın gövdesi uzun süre yaylanmaya (sallanmaya) devam ediyorsa hangi parçanın arızasından şüphelenilir?",
+    "siklar": [
+      "Rot başlarının",
+      "Balataların",
+      "Amortisörlerin",
+      "Aksların"
+    ],
+    "dogru": 2,
+    "aciklama": "Amortisörler yay salınımını sönümler; görevini yapamayan amortisör aracın uzun süre sallanmasına, yol tutuşun ve frenlemenin zayıflamasına yol açar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-267",
+    "konu": "motor",
+    "metin": "Ön düzen ayarı yeni yapılmış bir araç düz yolda bir tarafa çekiyorsa öncelikle aşağıdakilerden hangisi kontrol edilmelidir?",
+    "siklar": [
+      "Cam suyu seviyesi",
+      "Ön lastiklerin hava basınçları",
+      "Akü suyu seviyesi",
+      "Yakıt deposu kapağı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir taraftaki lastiğin basıncı düşükse yuvarlanma direnci artar ve araç o tarafa çeker; en basit ve ilk kontrol lastik basınçlarıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-268",
+    "konu": "motor",
+    "metin": "Hidrolik veya elektrik destekli direksiyonu olan bir araçta seyir hâlindeyken motor durursa direksiyonla ilgili olarak hangisi gerçekleşir?",
+    "siklar": [
+      "Direksiyon tamamen kilitlenir",
+      "Direksiyon ağırlaşır ancak araç yönlendirilebilir",
+      "Direksiyon daha hafif döner",
+      "Direksiyon kendiliğinden sağa döner ve tamamen kilitlenir"
+    ],
+    "dogru": 1,
+    "aciklama": "Destek sistemi çalışmadığında direksiyonu çevirmek daha fazla kuvvet ister; mekanik bağlantı sürdüğü için araç yine de yönlendirilebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-269",
+    "konu": "motor",
+    "metin": "Aşağıdaki durumların hangisinden sonra aracın ön düzen ayarının kontrol ettirilmesi gerekir?",
+    "siklar": [
+      "Yakıt deposu ağzına kadar doldurulup araç ağırlaştıktan sonra",
+      "Cam suyu eklendikten sonra",
+      "Araç yıkandıktan sonra",
+      "Ön tekerleğin çukura veya kaldırıma sert çarpmasından sonra"
+    ],
+    "dogru": 3,
+    "aciklama": "Sert darbeler rot ve ön takım açılarını bozabilir; ayar bozulursa lastikler düzensiz aşınır ve araç yön tutmakta zorlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-270",
+    "konu": "motor",
+    "metin": "Lastiklerin belirli aralıklarla yerlerinin değiştirilmesinin (rotasyon) amacı nedir?",
+    "siklar": [
+      "Lastik hava basıncını kalıcı olarak artırıp yol tutuşunu iyileştirmek",
+      "Fren hidroliğinin ömrünü uzatmak",
+      "Direksiyon boşluğunu gidermek",
+      "Lastiklerin eşit aşınmasını sağlayarak ömürlerini uzatmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Ön ve arka lastikler farklı yük ve kuvvetlere maruz kaldığı için farklı aşınır; rotasyon aşınmayı dengeler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-271",
+    "konu": "motor",
+    "metin": "Lastiğin yanağında balon şeklinde bir şişkinlik fark eden sürücü ne yapmalıdır?",
+    "siklar": [
+      "Lastiğin havasını artırarak kullanmaya devam etmelidir",
+      "Şişkinliği bantla kapatmalıdır",
+      "Lastiği en kısa sürede değiştirmelidir",
+      "Yalnızca yüksek hızlarda kullanmalıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Yanaktaki şişkinlik lastiğin iç yapısının (karkasının) hasar gördüğünü gösterir; lastik her an patlayabileceği için kullanılmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-272",
+    "konu": "motor",
+    "metin": "Aynı aks üzerindeki iki tekerleğe takılan lastikler için aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Biri kış, diğeri yaz lastiği olmalıdır",
+      "Aynı ebat, yapı ve desende olmalıdır",
+      "Biri radyal, diğeri çapraz katlı olmalıdır",
+      "Farklı ebatlarda olmaları yol tutuşu artırır"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı aksta farklı özellikte lastik kullanmak tutunma ve frenleme dengesini bozar; araç frende ve virajda bir tarafa çekebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-273",
+    "konu": "motor",
+    "metin": "Karlı yolda kullanılan zincirler aracın hangi tekerleklerine takılmalıdır?",
+    "siklar": [
+      "Yalnızca çekiş yapmayan (motordan hareket almayan) tekerleklere",
+      "Yalnızca sağ taraftaki tekerleklere",
+      "Yalnızca yedek tekerleğe",
+      "Çekiş yapan (motordan hareket alan) tekerleklere"
+    ],
+    "dogru": 3,
+    "aciklama": "Zincir, hareketi yola aktaran tekerleklerin patinaj yapmasını önlemek için çekiş yapan tekerleklere takılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-274",
+    "konu": "motor",
+    "metin": "Tekerleklere balans ayarı aşağıdaki durumların hangisinde mutlaka yaptırılmalıdır?",
+    "siklar": [
+      "Her yakıt alımında",
+      "Her motor yağı ve yağ filtresi değişiminde, lastik sökülmese bile",
+      "Akü değiştirildiğinde",
+      "Lastik janttan sökülüp takıldığında veya onarıldığında"
+    ],
+    "dogru": 3,
+    "aciklama": "Lastiğin janta yeniden takılması ya da onarımı ağırlık dağılımını değiştirir; balans yapılmazsa tekerlek titreşim yapar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-275",
+    "konu": "motor",
+    "metin": "Araç tam yüklü olarak uzun yola çıkacaksa lastik hava basınçları nasıl ayarlanmalıdır?",
+    "siklar": [
+      "Lastiklerin havası, yükü yumuşak taşıması için yarı yarıya indirilmelidir",
+      "Yalnızca ön lastiklerin havası tamamen boşaltılmalıdır",
+      "Basınç hiç dikkate alınmamalıdır",
+      "Üreticinin yüklü araç için önerdiği değere getirilmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Üreticiler yüklü kullanım için ayrı basınç değeri önerir; yük altında düşük basınçlı lastik aşırı ısınır ve hasar görebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-276",
+    "konu": "motor",
+    "metin": "Lastik sırtındaki kanalların içinde bulunan küçük çıkıntıların (aşınma göstergelerinin) görevi nedir?",
+    "siklar": [
+      "Lastiğin hava basıncını ölçmek",
+      "Lastiğin balansını sağlamak",
+      "Diş derinliğinin yasal sınıra indiğini göstermek",
+      "Lastiğin üretim tarihini göstermek"
+    ],
+    "dogru": 2,
+    "aciklama": "Lastik aşındıkça diş yüzeyi bu çıkıntılarla aynı hizaya gelir; bu durum lastiğin değiştirilmesi gerektiğini gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-277",
+    "konu": "motor",
+    "metin": "Dişleri henüz bitmemiş olsa da yıllanmış, yanaklarında ve sırtında çatlaklar oluşmuş bir lastik için aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Dişi olduğu sürece sorunsuzca kullanılabilir",
+      "Güvenli değildir, değiştirilmelidir",
+      "Yalnızca havası artırılarak kullanılmalıdır",
+      "Yalnızca ön aksa takılarak kullanılmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Kauçuk zamanla sertleşir ve çatlar; eskimiş lastiğin yol tutuşu azalır ve seyir hâlinde parçalanma riski artar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-278",
+    "konu": "motor",
+    "metin": "Gösterge panelindeki devir göstergesi (takometre) neyi gösterir?",
+    "siklar": [
+      "Motorun dakikadaki devir sayısını",
+      "Aracın saatteki hızını",
+      "Aracın kat ettiği toplam mesafeyi",
+      "Depodaki yakıt miktarını"
+    ],
+    "dogru": 0,
+    "aciklama": "Takometre krank milinin dakikada kaç devir yaptığını gösterir; sürücünün uygun viteste seyretmesine yardımcı olur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-279",
+    "konu": "motor",
+    "metin": "Gösterge panelindeki ikaz ışıklarının renkleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "siklar": [
+      "Kırmızı ışıklar yalnızca bilgi verir, önemsenmeyebilir",
+      "Yeşil ışıklar ciddi bir arızayı ve aracın derhal durdurulması gerektiğini bildirir",
+      "Mavi ışıklar motor arızasını bildirir",
+      "Kırmızı ışıklar genellikle hemen önlem alınması gereken ciddi durumları bildirir"
+    ],
+    "dogru": 3,
+    "aciklama": "Kırmızı ikazlar (yağ basıncı, hararet, fren gibi) acil durumu, sarı ikazlar dikkat ve kontrol gerektiren durumu, yeşil ve mavi ışıklar ise bir sistemin açık olduğunu gösterir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-280",
+    "konu": "motor",
+    "metin": "Hava yastığı (SRS) ikaz ışığı motor çalıştıktan sonra da sürekli yanıyorsa bu durum neyi gösterir?",
+    "siklar": [
+      "Hava yastıklarının kontrol edildiğini ve kazada açılmaya hazır olduğunu",
+      "Emniyet kemerinin takılı olduğunu",
+      "Lastik basıncının düşük olduğunu",
+      "Hava yastığı sisteminde arıza olduğunu ve kazada açılmayabileceğini"
+    ],
+    "dogru": 3,
+    "aciklama": "Işık kontak açılınca kısa süre yanıp sönmelidir; sürekli yanması sistemde hata olduğunu gösterir ve araç servise götürülmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-281",
+    "konu": "motor",
+    "metin": "Gösterge panelinde yeşil renkli ok biçimindeki ışığın yanıp sönmesi neyi bildirir?",
+    "siklar": [
+      "Uzun hüzmeli farların açık olduğunu",
+      "Motor yağının azaldığını",
+      "O yöndeki sinyal lambalarının çalıştığını",
+      "El freninin çekili olduğunu"
+    ],
+    "dogru": 2,
+    "aciklama": "Yeşil ok ışıkları, sağa ya da sola dönüş sinyalinin verildiğini sürücüye bildirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-282",
+    "konu": "motor",
+    "metin": "Seyir hâlindeyken şarj ikaz ışığının yandığını gören sürücü ne yapmalıdır?",
+    "siklar": [
+      "Farları, klimayı ve cam rezistansını açık tutarak uzun yoluna devam etmelidir",
+      "Işığı önemsemeden uzun yoluna devam etmelidir",
+      "Gereksiz elektrikli alıcıları kapatıp aracı kontrol ettirmelidir",
+      "Motor devrini sürekli en yüksekte tutmalıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Şarj olmayan akü bir süre sonra boşalır ve motor durabilir; alıcılar azaltılmalı, hararet göstergesi izlenmeli ve araç kontrol ettirilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-283",
+    "konu": "motor",
+    "metin": "Yağ basıncı ikaz ışığının yanması üzerine aracını güvenli bir yerde durdurup motoru kapatan sürücü öncelikle neyi kontrol etmelidir?",
+    "siklar": [
+      "Motor yağı seviyesini",
+      "Lastik diş derinliğini",
+      "Cam suyu seviyesini",
+      "Far ayarını"
+    ],
+    "dogru": 0,
+    "aciklama": "Yağ basıncının düşmesinin en sık nedeni yağın eksilmesidir; yağ çubuğuyla seviye kontrol edilir, seviye normalse araç çalıştırılmadan servise çektirilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-284",
+    "konu": "motor",
+    "metin": "Kış aylarında cam yıkama suyu deposuna ne konulmalıdır?",
+    "siklar": [
+      "Yalnızca musluk suyu",
+      "Donmayı önleyici (antifrizli) cam suyu",
+      "Motor yağı",
+      "Fren hidroliği"
+    ],
+    "dogru": 1,
+    "aciklama": "Sade su soğukta donarak depoyu, pompayı ve fıskiyeleri tıkar; antifrizli cam suyu donmayı önler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-285",
+    "konu": "motor",
+    "metin": "Polen (kabin) filtresi tıkanmış bir araçta aşağıdakilerden hangisi görülür?",
+    "siklar": [
+      "Havalandırma zayıflar ve camlar daha kolay buğulanır",
+      "Motor hararet yapar",
+      "Egzozdan mavi duman çıkar ve motor güç kaybederek tekler",
+      "Fren pedalı sertleşir"
+    ],
+    "dogru": 0,
+    "aciklama": "Polen filtresi kabine giren havayı süzer; tıkandığında hava akışı azalır, camların buğusu zor açılır ve kötü koku oluşabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-286",
+    "konu": "motor",
+    "metin": "I. Lastik hava basınçları ve yedek lastik\nII. Motor yağı ve soğutma suyu seviyesi\nIII. Farlar, fren lambaları ve sinyaller\nUzun yola çıkmadan önce yukarıdakilerden hangileri kontrol edilmelidir?",
+    "siklar": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "II ve III"
+    ],
+    "dogru": 0,
+    "aciklama": "Uzun yol öncesinde lastikler, sıvı seviyeleri ve aydınlatma donanımının tamamı kontrol edilmelidir; bunların her biri güvenliği doğrudan etkiler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-287",
+    "konu": "motor",
+    "metin": "Silecekler çalıştırıldığında camda izler bırakıyor ve suyu tam silemiyorsa ne yapılmalıdır?",
+    "siklar": [
+      "Silecek lastikleri değiştirilmelidir",
+      "Cama motor yağı sürülmelidir",
+      "Silecek sigortası çıkarılmalıdır",
+      "Silecekler kuru camda uzun süre çalıştırılmalıdır"
+    ],
+    "dogru": 0,
+    "aciklama": "Sertleşmiş veya yıpranmış silecek lastiği camı temizleyemez; yağışlı havada görüşü azaltacağı için yenilenmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-288",
+    "konu": "motor",
+    "metin": "Aşağıdakilerden hangisi yakıt tüketimini artırır?",
+    "siklar": [
+      "Bakımların zamanında yaptırılması",
+      "Trafiğin akışına göre önceden ve yumuşak biçimde yavaşlanması",
+      "Bagajdaki gereksiz yüklerin boşaltılması",
+      "Klimanın gereksiz yere sürekli çalıştırılması"
+    ],
+    "dogru": 3,
+    "aciklama": "Klima kompresörü gücünü motordan alır; gereksiz kullanımı motorun yükünü ve dolayısıyla yakıt tüketimini artırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-289",
+    "konu": "motor",
+    "metin": "Ekonomik sürüş için vites kullanımı nasıl olmalıdır?",
+    "siklar": [
+      "Sürekli birinci viteste seyredilmelidir",
+      "Vites büyütmeden önce motor her zaman en yüksek devre çıkarılmalıdır",
+      "İnişlerde vites boşa alınmalıdır",
+      "Motoru zorlamadan, mümkün olan en yüksek viteste seyredilmelidir"
+    ],
+    "dogru": 3,
+    "aciklama": "Yüksek viteste motor daha düşük devirde döner ve daha az yakıt harcar; ancak motorun zorlanıp titrememesine dikkat edilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-290",
+    "konu": "motor",
+    "metin": "Kırmızı ışığa veya duran trafiğe yaklaşan sürücünün yakıt tasarrufu için yapması gereken hangisidir?",
+    "siklar": [
+      "Son ana kadar hızlanıp sert fren yapmak",
+      "Ayağını gazdan erken çekip aracın vitesteyken yavaşlamasını sağlamak",
+      "Vitesi küçültüp gaza sonuna kadar basmak",
+      "Motor devrini yükseltip debriyajı yarım bırakarak aracı ışığa kadar kaydırmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Trafiği önceden okuyup gazı erken kesmek gereksiz hızlanma ve frenlemeyi önler; viteste gaz kesildiğinde yakıt tüketimi en aza iner.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-291",
+    "konu": "motor",
+    "metin": "Yüksek hızlarda yakıt tüketiminin belirgin biçimde artmasının temel nedeni hangisidir?",
+    "siklar": [
+      "Lastik basıncının hızla birlikte düşmesi ve yuvarlanmanın zorlaşması",
+      "Hava direncinin hızla birlikte büyük ölçüde artması",
+      "Akünün yüksek hızda şarj olmaması",
+      "Soğutma suyunun yüksek hızda donması"
+    ],
+    "dogru": 1,
+    "aciklama": "Hız arttıkça araca etki eden hava direnci çok daha hızlı artar; motor bu direnci yenmek için daha fazla yakıt harcar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-292",
+    "konu": "motor",
+    "metin": "Çok soğuk havada uzun süre park edilecek araçta el freninin çekilmemesi, bunun yerine aracın viteste bırakılması önerilir. Bunun nedeni hangisidir?",
+    "siklar": [
+      "El freninin aküyü boşaltması",
+      "El freninin soğukta lastik basıncını düşürüp tekerleği kilitlemesi",
+      "El freni halatının veya balataların donarak sıkışabilmesi",
+      "El freninin motor yağını dondurması"
+    ],
+    "dogru": 2,
+    "aciklama": "Islak halat ve balatalar donarak tekerleği kilitli bırakabilir; bu yüzden dondurucu soğukta düz zeminde araç viteste bırakılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-293",
+    "konu": "motor",
+    "metin": "Soğuk kış sabahlarında aracın zor çalışmasının elektrik sistemiyle ilgili en yaygın nedeni hangisidir?",
+    "siklar": [
+      "Soğukta akünün verebildiği gücün azalması",
+      "Soğukta alternatörün fazla elektrik üretmesi",
+      "Soğukta sigortaların kendiliğinden yanması",
+      "Soğukta farların daha fazla ısınması"
+    ],
+    "dogru": 0,
+    "aciklama": "Düşük sıcaklıkta akünün kapasitesi düşer, koyulaşan motor yağı da marşı zorlaştırır; zayıf aküler kışın çoğu kez marş basamaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-294",
+    "konu": "motor",
+    "metin": "Karlı ve kaygan zeminde düz vitesli araçla kalkış yaparken tekerleklerin patinaj yapmaması için ne yapılmalıdır?",
+    "siklar": [
+      "Tekerleklerin zemine tutunması için birinci viteste gaza sonuna kadar basılmalıdır",
+      "El freni çekiliyken kalkış yapılmalıdır",
+      "Debriyaj aniden bırakılmalıdır",
+      "İkinci vitesle ve az gaz vererek yumuşak kalkış yapılmalıdır"
+    ],
+    "dogru": 3,
+    "aciklama": "Yüksek viteste tekerleklere iletilen çekiş kuvveti daha azdır; az gazla yumuşak kalkış patinajı önler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-295",
+    "konu": "motor",
+    "metin": "Çok soğuk havalarda dizel motorlu aracın çalışmamasına yakıtla ilgili aşağıdaki durumlardan hangisi neden olabilir?",
+    "siklar": [
+      "Motorinin buharlaşarak depodan uçması",
+      "Motorinin donarak (parafinleşerek) yakıt filtresini tıkaması",
+      "Motorinin kendiliğinden benzine dönüşmesi",
+      "Motorinin soğukta su gibi incelip enjektörlerden fazla miktarda kaçması"
+    ],
+    "dogru": 1,
+    "aciklama": "Motorin içindeki parafin düşük sıcaklıkta kristalleşir ve filtreyi tıkar; bu nedenle kışın kışlık motorin kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-296",
+    "konu": "motor",
+    "metin": "Üç noktalı emniyet kemeri doğru olarak nasıl takılır?",
+    "siklar": [
+      "Omuz kayışı kolun altından geçirilerek",
+      "Kucak kayışı karnın üst kısmından, omuz kayışı ise boyna yakın ve bol bırakılarak geçirilecek şekilde",
+      "Kemer koltuğun arkasından dolandırılarak",
+      "Omuz kayışı omuz ve göğüs üzerinden, kucak kayışı kalça kemikleri üzerinden gergin geçecek şekilde"
+    ],
+    "dogru": 3,
+    "aciklama": "Kemer vücudun güçlü kemik yapıları olan omuz, göğüs ve kalça üzerinden gergin geçmelidir; yanlış takılan kemer kazada iç organlara zarar verebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-297",
+    "konu": "motor",
+    "metin": "Sırtı gidiş yönüne dönük bebek koltuğu ön yolcu koltuğuna yerleştirilecekse aşağıdakilerden hangisi mutlaka yapılmalıdır?",
+    "siklar": [
+      "Ön yolcu koltuğu torpidoya dayanacak kadar en öne çekilmelidir",
+      "Bebek koltuğu kemersiz bırakılmalıdır",
+      "Ön cam sonuna kadar açılmalıdır",
+      "Ön yolcu hava yastığı devre dışı bırakılmalıdır"
+    ],
+    "dogru": 3,
+    "aciklama": "Açılan hava yastığı arkaya dönük bebek koltuğuna büyük bir kuvvetle çarparak bebeğin ağır yaralanmasına neden olabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-298",
+    "konu": "motor",
+    "metin": "Koltuk başlığının yüksekliği nasıl ayarlanmalıdır?",
+    "siklar": [
+      "Başlığın üst kenarı başın üst hizasına gelecek şekilde",
+      "Başlık tamamen boyun hizasında, ensenin altında kalacak şekilde",
+      "Başlık omuz hizasında kalacak şekilde",
+      "Başlık sökülerek"
+    ],
+    "dogru": 0,
+    "aciklama": "Başlık başın arkasını desteklemelidir; boyun hizasında kalan alçak bir başlık çarpışmada boynun geriye bükülmesini artırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-299",
+    "konu": "motor",
+    "metin": "Sürücünün direksiyon simidine gereğinden fazla yakın oturması hava yastığı açısından neden sakıncalıdır?",
+    "siklar": [
+      "Hava yastığı hiç açılmaz",
+      "Hava yastığı sürücüye çarpmadan kendiliğinden söner ve işe yaramaz",
+      "Büyük bir hızla açılan hava yastığı sürücüyü yaralayabilir",
+      "Hava yastığı ikaz ışığı yanmaz"
+    ],
+    "dogru": 2,
+    "aciklama": "Hava yastığı çok kısa sürede ve büyük kuvvetle açılır; sürücü direksiyona çok yakınsa yastık tam açılmadan yüzüne ve göğsüne çarpar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-300",
+    "konu": "motor",
+    "metin": "Çekiş kontrol sisteminin (ASR/TCS) görevi nedir?",
+    "siklar": [
+      "Kalkış ve hızlanmada çekiş yapan tekerleklerin patinajını önlemek",
+      "Ani frenleme sırasında tekerlekleri kilitleyip hava yastıklarını açmak",
+      "Yakıt deposundaki basıncı ayarlamak",
+      "Farları otomatik olarak yakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Sistem patinaj yapan tekerleği algılar; motor gücünü azaltarak veya o tekerleğe fren uygulayarak tutunmayı yeniden sağlar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-301",
+    "konu": "motor",
+    "metin": "Kaygan yolda seyrederken ESP ikaz ışığının kısa süreli yanıp sönmesi neyi gösterir?",
+    "siklar": [
+      "Sistemin tamamen arızalandığını ve devre dışı kaldığını",
+      "Motor yağının bittiğini",
+      "Sistemin o anda devreye girerek aracı dengelediğini",
+      "Akünün şarj olmadığını"
+    ],
+    "dogru": 2,
+    "aciklama": "Yanıp sönen ESP ışığı tekerleklerin tutunma sınırına yaklaşıldığını ve sistemin müdahale ettiğini gösterir; sürücü hızını azaltmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-302",
+    "konu": "motor",
+    "metin": "Akü takviyesi yapılırken en son bağlanacak olan eksi (-) kablonun ucu nereye bağlanmalıdır?",
+    "siklar": [
+      "Aküsü boşalan aracın artı (+) kutup başına",
+      "Takviye yapan aracın artı (+) kutup başına, kırmızı kablonun yanına",
+      "Aküsü boşalan aracın motor bloğundaki boyasız metal bir noktaya",
+      "Aküsü boşalan aracın yakıt deposu kapağına"
+    ],
+    "dogru": 2,
+    "aciklama": "Son bağlantıda kıvılcım oluşabilir; bu kıvılcımın aküden çıkan patlayıcı gazdan uzakta olması için kablo aküden uzak bir şasi noktasına bağlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-303",
+    "konu": "motor",
+    "metin": "Akü takviyesiyle çalıştırılan araçta takviye kabloları nasıl sökülmelidir?",
+    "siklar": [
+      "Takılış sırasının aynısına göre",
+      "İki ucu birbirine değdirilerek",
+      "Takılış sırasının tersine göre",
+      "Önce her iki araçtaki artı uçlar aynı anda çekilerek"
+    ],
+    "dogru": 2,
+    "aciklama": "Kablolar bağlandıkları sıranın tersiyle, önce şasiye bağlı eksi uç olmak üzere sökülür; böylece kısa devre ve kıvılcım riski azalır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-304",
+    "konu": "motor",
+    "metin": "Akü takviyesi yapılacak iki araçla ilgili aşağıdakilerden hangisine dikkat edilmelidir?",
+    "siklar": [
+      "Araçların aynı renkte olmasına",
+      "Araçların gövdelerinin, akım iyi geçsin diye birbirine temas etmesine",
+      "Her iki aracın da aynı marka olmasına",
+      "Akülerin gerilim (volt) değerlerinin aynı olmasına"
+    ],
+    "dogru": 3,
+    "aciklama": "Farklı gerilimdeki aküler birbirine bağlanırsa elektrik sistemi ve elektronik donanım zarar görür; takviye sırasında araç gövdeleri de birbirine değmemelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-305",
+    "konu": "motor",
+    "metin": "Marşa basıldığında farlar parlak yandığı hâlde marş motoru motoru hiç döndürmüyorsa arıza öncelikle nerede aranmalıdır?",
+    "siklar": [
+      "Marş motorunda veya marş devresinde",
+      "Yakıt deposunda",
+      "Hava filtresinde",
+      "Egzoz susturucusunda"
+    ],
+    "dogru": 0,
+    "aciklama": "Farların parlak yanması akünün dolu olduğunu gösterir; motorun hiç dönmemesi marş motoru, marş otomatiği ya da bağlantılarındaki arızaya işaret eder.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-306",
+    "konu": "motor",
+    "metin": "Marş motoru motoru normal hızda döndürdüğü hâlde motor çalışmıyorsa aşağıdakilerden hangisi bunun nedeni olabilir?",
+    "siklar": [
+      "Akünün tamamen boşalmış olması",
+      "Marş motorunun arızalı olması",
+      "Akü kutup başının çıkmış olması",
+      "Depoda yakıtın bitmiş olması"
+    ],
+    "dogru": 3,
+    "aciklama": "Marş motorunun normal dönmesi akü ve marş sisteminin sağlam olduğunu gösterir; arıza yakıt ya da ateşleme sisteminde aranır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-307",
+    "konu": "motor",
+    "metin": "Seyir hâlindeyken motor bölmesinden buhar çıktığını ve hararet göstergesinin yükseldiğini gören sürücü için en olası arıza hangisidir?",
+    "siklar": [
+      "Debriyaj balatasının aşınması",
+      "Fren hidroliğinin eskimesi",
+      "Lastik balansının bozulup ön tekerleklerin aşırı titremesi",
+      "Soğutma sisteminde hortum patlaması gibi bir su kaçağı"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaçan sıcak su motor üzerinde buharlaşır ve su azaldığı için motor hararet yapar; araç durdurulmalı, motor soğumadan kapak açılmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-308",
+    "konu": "motor",
+    "metin": "Elektrikli ve hibrit araçlardaki rejeneratif (geri kazanımlı) frenlemenin işlevi nedir?",
+    "siklar": [
+      "Yavaşlarken hareket enerjisini elektriğe çevirip bataryayı şarj etmek",
+      "Frenleme sırasında motor yağını soğutmak",
+      "Frenleme sırasında aşınan fren balatalarını otomatik olarak değiştirmek",
+      "Egzoz gazlarını filtrelemek"
+    ],
+    "dogru": 0,
+    "aciklama": "Yavaşlarken elektrik motoru jeneratör gibi çalışır; normalde ısı olarak kaybolacak enerji bataryaya geri kazandırılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-309",
+    "konu": "motor",
+    "metin": "Elektrikli bir araçla düşük hızda, yayaların bulunduğu alanlarda seyrederken sürücü neden daha dikkatli olmalıdır?",
+    "siklar": [
+      "Elektrik motoru düşük hızda fren yapamadığı ve araç kendiliğinden hızlandığı için",
+      "Batarya düşük hızda şarj olmadığı için",
+      "Düşük hızda farlar yanmadığı için",
+      "Araç çok sessiz çalıştığı için yayalar yaklaştığını fark etmeyebilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Elektrik motorunda içten yanmalı motor gibi ses oluşmaz; özellikle düşük hızlarda yayalar ve bisikletliler aracı duymayabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "mot-310",
+    "konu": "motor",
+    "metin": "Elektrikli ve hibrit araçların motor bölmesindeki turuncu renkli kablolar için aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Yalnızca cam suyu taşırlar",
+      "Düşük voltajlıdır; sigortaları sağlam olduğu sürece çıplak elle sökülebilir",
+      "Yüksek voltaj taşırlar; yetkili olmayan kişilerce dokunulmamalıdır",
+      "Yalnızca süs amaçlıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Turuncu renk yüksek voltajlı hatları belirtir; bu kablolara müdahale ölümcül elektrik çarpmasına yol açabileceği için yalnızca yetkili servis yapmalıdır.",
+    "kaynak": "ozgun"
+  }
+]

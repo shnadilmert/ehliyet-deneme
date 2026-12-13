@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "trf-501",
+    "konu": "trafik",
+    "metin": "Karayolunda kullanılabilen motorlu, motorsuz ve özel amaçlı taşıtlar ile iş makineleri ve lastik tekerlekli traktörlerin genel adı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Römork",
+      "Otomobil",
+      "Araç",
+      "Taşıt"
+    ],
+    "dogru": 2,
+    "aciklama": "Araç; taşıtları, iş makinelerini ve lastik tekerlekli traktörleri kapsayan en genel kavramdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-502",
+    "konu": "trafik",
+    "metin": "Karayolunda insan, hayvan ve yük taşımaya yarayan araçlara ne ad verilir?",
+    "siklar": [
+      "Çekici",
+      "Taşıt",
+      "Mülk",
+      "İş makinesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Taşıt, karayolunda insan, hayvan ve yük taşımaya yarayan araçtır; iş makineleri taşıt sayılmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-503",
+    "konu": "trafik",
+    "metin": "Karayolunda motorlu veya motorsuz bir aracı ya da taşıtı sevk ve idare eden kişi aşağıdakilerden hangisidir?",
+    "siklar": [
+      "İşleten",
+      "Yolcu",
+      "Sürücü",
+      "Hizmetli"
+    ],
+    "dogru": 2,
+    "aciklama": "Aracı sevk ve idare eden kişi sürücüdür; şoför ise ticari tescilli motorlu taşıtı süren kişidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-504",
+    "konu": "trafik",
+    "metin": "Araç sahibi olan veya uzun süreli kiralama, ariyet ya da rehin gibi durumlarda aracı elinde bulunduran kiracı, ariyet veya rehin alan kişiye trafik mevzuatında ne denir?",
+    "siklar": [
+      "Şoför",
+      "Sürücü",
+      "İşleten",
+      "Yolcu"
+    ],
+    "dogru": 2,
+    "aciklama": "İşleten, aracın sahibi veya aracı uzun süreli olarak elinde bulundurup işleten kişidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-505",
+    "konu": "trafik",
+    "metin": "Yapısı itibarıyla sürücüsü dâhil on ila on yedi oturma yeri olan ve insan taşımak için imal edilmiş motorlu taşıt hangisidir?",
+    "siklar": [
+      "Minibüs",
+      "Kamyonet",
+      "Otomobil",
+      "Otobüs"
+    ],
+    "dogru": 0,
+    "aciklama": "Sürücüsü dâhil 10-17 oturma yeri bulunan yolcu taşıtı minibüstür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-506",
+    "konu": "trafik",
+    "metin": "İzin verilebilen azami yüklü ağırlığı 3.500 kilogramdan fazla olan ve yük taşımak için imal edilmiş motorlu taşıta ne ad verilir?",
+    "siklar": [
+      "Römork",
+      "Kamyonet",
+      "Çekici",
+      "Kamyon"
+    ],
+    "dogru": 3,
+    "aciklama": "Azami yüklü ağırlığı 3.500 kg'ı aşan yük taşıtı kamyondur; bu sınırı aşmayan ise kamyonettir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-507",
+    "konu": "trafik",
+    "metin": "Motorlu araçla çekilen, insan veya yük taşımak için imal edilmiş motorsuz taşıt aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Kamyonet",
+      "Römork",
+      "Çekici",
+      "İş makinesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Römork, kendi motoru olmayan ve motorlu bir araç tarafından çekilen taşıttır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-508",
+    "konu": "trafik",
+    "metin": "Bir kısmı motorlu taşıt veya araç üzerine oturan, taşıdığı yükün ve kendi ağırlığının bir kısmı motorlu araç tarafından taşınan römorka ne denir?",
+    "siklar": [
+      "Çekici",
+      "Katar",
+      "Yarı römork",
+      "Hafif römork"
+    ],
+    "dogru": 2,
+    "aciklama": "Yarı römork, ön kısmı çekicinin üzerine oturan ve ağırlığının bir bölümünü çekiciye aktaran römorktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-509",
+    "konu": "trafik",
+    "metin": "Römork ve yarı römorkları çekmek için imal edilmiş olan ve kendisi yük taşımayan motorlu taşıt hangisidir?",
+    "siklar": [
+      "Lastik tekerlekli traktör",
+      "Kamyon",
+      "Çekici",
+      "Arazi taşıtı"
+    ],
+    "dogru": 2,
+    "aciklama": "Çekici, yük taşımak için değil römork ve yarı römorkları çekmek için imal edilmiştir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-510",
+    "konu": "trafik",
+    "metin": "Araçlarda bulunmayan, karayolunda hareketsiz veya hareket hâlinde bulunan insana ne ad verilir?",
+    "siklar": [
+      "Yaya",
+      "Hizmetli",
+      "Sürücü",
+      "Yolcu"
+    ],
+    "dogru": 0,
+    "aciklama": "Karayolunda bulunan ancak araç içinde olmayan kişi yayadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-511",
+    "konu": "trafik",
+    "metin": "Aracı kullanan sürücü ile hizmetliler dışında araçta bulunan kişiler aşağıdakilerden hangisiyle ifade edilir?",
+    "siklar": [
+      "İşleten",
+      "Yaya",
+      "Şoför",
+      "Yolcu"
+    ],
+    "dogru": 3,
+    "aciklama": "Sürücü ve hizmetliler dışında araçta bulunan kişiler yolcudur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-512",
+    "konu": "trafik",
+    "metin": "Genellikle okul öncesi, ilköğretim ve orta dereceli okulların çevresinde, özellikle öğrencilerin geçmesi için taşıt yolundan ayrılmış ve bir trafik işareti ile belirlenmiş alan hangisidir?",
+    "siklar": [
+      "Geçiş yolu",
+      "Yaya yolu",
+      "Hemzemin geçit",
+      "Okul geçidi"
+    ],
+    "dogru": 3,
+    "aciklama": "Okul çevresinde öğrencilerin karşıya geçmesi için işaretlenmiş alan okul geçididir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-513",
+    "konu": "trafik",
+    "metin": "Taşıt yolunda, yayaların güvenli geçebilmelerini sağlamak üzere trafik işaretleri ile belirlenmiş alana ne denir?",
+    "siklar": [
+      "Ayırıcı",
+      "Yaya yolu",
+      "Yaya geçidi",
+      "Banket"
+    ],
+    "dogru": 2,
+    "aciklama": "Yaya geçidi taşıt yolu üzerindedir; yaya yolu (kaldırım) ise taşıt yolunun dışındadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-514",
+    "konu": "trafik",
+    "metin": "Karayolunun diğer bir karayolunu veya demiryolunu alttan geçmesini sağlayan yapıya ne ad verilir?",
+    "siklar": [
+      "Hemzemin geçit",
+      "Bağlantı yolu",
+      "Üst geçit",
+      "Alt geçit"
+    ],
+    "dogru": 3,
+    "aciklama": "Alt geçit yolu alttan, üst geçit ise üstten geçirir; hemzemin geçitte kesişme aynı seviyededir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-515",
+    "konu": "trafik",
+    "metin": "Ana trafiğe açık olan ve bunu kesen karayolundaki trafiğin, bu yolu geçerken veya bu yola girerken ilk geçiş hakkını vermesi gerektiği işaretlerle belirlenmiş karayolu hangisidir?",
+    "siklar": [
+      "Servis yolu",
+      "Anayol",
+      "Geçiş yolu",
+      "Tali yol"
+    ],
+    "dogru": 1,
+    "aciklama": "Anayol, kendisini kesen yollardaki trafiğin ilk geçiş hakkını vermek zorunda olduğu yoldur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-516",
+    "konu": "trafik",
+    "metin": "Araçlarda aynı dingile bağlı tekerleklerden karayolu yapısına aktarılan yüke ne denir?",
+    "siklar": [
+      "Yüksüz ağırlık",
+      "Gabari",
+      "Azami yüklü ağırlık",
+      "Dingil ağırlığı"
+    ],
+    "dogru": 3,
+    "aciklama": "Dingil ağırlığı, bir dingile bağlı tekerleklerin yola aktardığı yüktür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-517",
+    "konu": "trafik",
+    "metin": "Bir aracın, güvenle taşıyabileceği yük ile birlikte olan ağırlığı aşağıdakilerden hangisiyle ifade edilir?",
+    "siklar": [
+      "Yüksüz ağırlık",
+      "Taşıma sınırı",
+      "Azami yüklü ağırlık",
+      "Dingil ağırlığı"
+    ],
+    "dogru": 2,
+    "aciklama": "Azami yüklü ağırlık, aracın kendi ağırlığı ile güvenle taşıyabileceği yükün toplamıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-518",
+    "konu": "trafik",
+    "metin": "Taşıt yolunun her iki yöndeki taşıt trafiği için kullanıldığı karayoluna ne ad verilir?",
+    "siklar": [
+      "Tek yönlü karayolu",
+      "Bölünmüş karayolu",
+      "Erişme kontrollü karayolu",
+      "İki yönlü karayolu"
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı taşıt yolunun hem gidiş hem geliş trafiğince kullanıldığı yol iki yönlü karayoludur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-519",
+    "konu": "trafik",
+    "metin": "Karayolunun, taşıt yolu kenarı ile gerçek veya tüzel kişilere ait mülkler arasında kalan ve yalnız yayaların kullanımına ayrılmış kısmı hangisidir?",
+    "siklar": [
+      "Yaya geçidi",
+      "Banket",
+      "Yaya yolu (kaldırım)",
+      "Geçiş yolu"
+    ],
+    "dogru": 2,
+    "aciklama": "Yalnızca yayaların kullanımına ayrılan bu kısım yaya yolu, diğer adıyla kaldırımdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-520",
+    "konu": "trafik",
+    "metin": "Üzerinde bulunan insanın adale gücü ile pedal veya el ile tekerleği döndürülmek suretiyle hareket eden motorsuz taşıt aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Bisiklet",
+      "Motorlu bisiklet",
+      "Motosiklet",
+      "Römork"
+    ],
+    "dogru": 0,
+    "aciklama": "Tanım, insan gücüyle hareket eden motorsuz taşıt olan bisiklete aittir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-521",
+    "konu": "trafik",
+    "metin": "Karayolu üzerinde hareket hâlinde olan bir veya birden fazla aracın karıştığı; ölüm, yaralanma veya zararla sonuçlanan olaya ne denir?",
+    "siklar": [
+      "Trafik kazası",
+      "Trafik ihlali",
+      "Asli kusur",
+      "Trafik suçu"
+    ],
+    "dogru": 0,
+    "aciklama": "Trafik kazası, hareket hâlindeki en az bir aracın karıştığı ve ölüm, yaralanma veya zararla sonuçlanan olaydır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-522",
+    "konu": "trafik",
+    "metin": "Trafik zabıtasının görev alanı dışında kalan veya trafik zabıtasının bulunmadığı karayollarında trafik düzenini sağlamak ve denetlemek aşağıdakilerden hangisinin görevidir?",
+    "siklar": [
+      "Sağlık Bakanlığı",
+      "Karayolları Genel Müdürlüğü",
+      "Millî Eğitim Bakanlığı",
+      "Jandarma Genel Komutanlığı"
+    ],
+    "dogru": 3,
+    "aciklama": "Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde trafik hizmetlerini jandarma yürütür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-523",
+    "konu": "trafik",
+    "metin": "Okul öncesi, okul içi ve okul dışı trafik eğitimini düzenleyen trafik genel eğitim planını hazırlamak ve uygulamak hangi kuruluşun görevidir?",
+    "siklar": [
+      "Millî Eğitim Bakanlığı",
+      "Belediyeler",
+      "Emniyet Genel Müdürlüğü",
+      "Karayolları Genel Müdürlüğü"
+    ],
+    "dogru": 0,
+    "aciklama": "Trafik eğitimi ile ilgili plan ve programların hazırlanması Millî Eğitim Bakanlığının görevidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-524",
+    "konu": "trafik",
+    "metin": "Şehir içinde, yapım ve bakımından sorumlu olduğu yolları trafik düzeni ve güvenliğini sağlayacak durumda bulundurmak, bu yollarda gerekli işaretlemeleri yapmak ve durak yerlerini belirlemek aşağıdakilerden hangisinin görevidir?",
+    "siklar": [
+      "Millî Eğitim Bakanlığı",
+      "Belediyeler",
+      "Jandarma Genel Komutanlığı",
+      "Sağlık Bakanlığı"
+    ],
+    "dogru": 1,
+    "aciklama": "Belediyeler, sorumlu oldukları yolların trafik güvenliğine uygun tutulmasından ve işaretlenmesinden sorumludur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-525",
+    "konu": "trafik",
+    "metin": "Karayollarında kullanılacak trafik işaretlerinin standartlarını tespit etmek ve yayımlamak hangi kuruluşun görevidir?",
+    "siklar": [
+      "Karayolları Genel Müdürlüğü",
+      "Orman Genel Müdürlüğü",
+      "Sağlık Bakanlığı",
+      "Millî Eğitim Bakanlığı"
+    ],
+    "dogru": 0,
+    "aciklama": "Trafik işaretlerinin standartlarını belirlemek ve yayımlamak Karayolları Genel Müdürlüğünün görevidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-526",
+    "konu": "trafik",
+    "metin": "Trafik kazalarına el koymak ve trafik kazası tespit tutanağı düzenlemek aşağıdaki kuruluşlardan hangisinin trafikle ilgili görevlerindendir?",
+    "siklar": [
+      "Karayolları Genel Müdürlüğü",
+      "Millî Eğitim Bakanlığı",
+      "Sağlık Bakanlığı",
+      "Emniyet Genel Müdürlüğü"
+    ],
+    "dogru": 3,
+    "aciklama": "Kazalara el koymak ve tutanak düzenlemek, Emniyet Genel Müdürlüğüne bağlı trafik zabıtasının görevidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-527",
+    "konu": "trafik",
+    "metin": "Orman yollarında trafik düzeni ve güvenliği açısından gerekli önlemleri almak ve aldırmak aşağıdakilerden hangisinin görevidir?",
+    "siklar": [
+      "Millî Eğitim Bakanlığı",
+      "Orman Genel Müdürlüğü",
+      "Karayolları Genel Müdürlüğü",
+      "Belediyeler"
+    ],
+    "dogru": 1,
+    "aciklama": "Orman yollarının yapım, bakım ve trafik güvenliği önlemleri Orman Genel Müdürlüğünün sorumluluğundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-528",
+    "konu": "trafik",
+    "metin": "Güç sınırlaması olmaksızın bütün motosikletleri kullanmak isteyen bir kişinin alması gereken sürücü belgesi sınıfı hangisidir?",
+    "siklar": [
+      "M",
+      "B1",
+      "F",
+      "A"
+    ],
+    "dogru": 3,
+    "aciklama": "A sınıfı sürücü belgesi, güç sınırı olmaksızın motosikletleri kullanma yetkisi verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-529",
+    "konu": "trafik",
+    "metin": "M sınıfı sürücü belgesi aşağıdaki araçlardan hangisini kullanma yetkisi verir?",
+    "siklar": [
+      "Minibüs",
+      "İş makinesi",
+      "Motorlu bisiklet (moped)",
+      "Lastik tekerlekli traktör"
+    ],
+    "dogru": 2,
+    "aciklama": "M sınıfı sürücü belgesi motorlu bisiklet (moped) kullanacaklara verilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-530",
+    "konu": "trafik",
+    "metin": "Lastik tekerlekli traktör kullanacaklara verilen sürücü belgesi sınıfı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "F",
+      "D",
+      "M",
+      "G"
+    ],
+    "dogru": 0,
+    "aciklama": "Lastik tekerlekli traktörler F sınıfı sürücü belgesiyle kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-531",
+    "konu": "trafik",
+    "metin": "İş makinesi türündeki motorlu araçları kullanacaklara verilen sürücü belgesi sınıfı hangisidir?",
+    "siklar": [
+      "C",
+      "F",
+      "BE",
+      "G"
+    ],
+    "dogru": 3,
+    "aciklama": "İş makinesi türündeki motorlu araçlar G sınıfı sürücü belgesiyle kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-532",
+    "konu": "trafik",
+    "metin": "B sınıfı sürücü belgesiyle sürülebilen bir otomobile, B sınıfının izin verdiği sınırı aşan ağırlıkta römork takarak kullanmak isteyen sürücünün alması gereken belge sınıfı hangisidir?",
+    "siklar": [
+      "B1",
+      "C",
+      "BE",
+      "D"
+    ],
+    "dogru": 2,
+    "aciklama": "BE sınıfı, B sınıfı araçlara B sınıfının kapsamını aşan römork takılarak oluşturulan birleşik araçları kapsar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-533",
+    "konu": "trafik",
+    "metin": "Silindir hacmi 125 santimetreküpü geçmeyen hafif motosikletleri kullanacaklara verilen sürücü belgesi sınıfı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "A1",
+      "B1",
+      "BE",
+      "F"
+    ],
+    "dogru": 0,
+    "aciklama": "A1 sınıfı, silindir hacmi 125 santimetreküpü geçmeyen motosikletler içindir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-534",
+    "konu": "trafik",
+    "metin": "Yalnızca minibüs kullanmak isteyen bir kişinin alması gereken sürücü belgesi sınıfı hangisidir?",
+    "siklar": [
+      "B1",
+      "D1",
+      "A1",
+      "F"
+    ],
+    "dogru": 1,
+    "aciklama": "Minibüsler D1 sınıfı sürücü belgesiyle kullanılır; otobüsler için D sınıfı gerekir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-535",
+    "konu": "trafik",
+    "metin": "B sınıfı sürücü belgesi sahibi bir kişi, başka bir belge almadan aşağıdaki araçlardan hangisini de kullanabilir?",
+    "siklar": [
+      "Kamyon",
+      "Minibüs",
+      "Çekici",
+      "Lastik tekerlekli traktör"
+    ],
+    "dogru": 3,
+    "aciklama": "B sınıfı sürücü belgesi sahipleri F sınıfı kapsamındaki lastik tekerlekli traktörleri de kullanabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-536",
+    "konu": "trafik",
+    "metin": "Aşağıdakilerden hangisi, trafiğe çıkan bir otomobil için ibraz edilmesi istenen zorunlu belgelerden biri değildir?",
+    "siklar": [
+      "Araç tescil belgesi",
+      "Sürücü belgesi",
+      "Aracın satış faturası",
+      "Zorunlu mali sorumluluk sigortası poliçesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Sürücü belgesi, tescil belgesi ve zorunlu mali sorumluluk sigortası aranır; satış faturası bunlardan değildir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-537",
+    "konu": "trafik",
+    "metin": "Arıza veya kaza nedeniyle yolda kalan aracı diğer sürücülere bildirmek için kullanılan reflektörün özelliği aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Yeşil ışığı yansıtan, dikdörtgen biçiminde olması",
+      "Kırmızı ışığı yansıtan, üçgen biçiminde olması",
+      "Sarı ışık veren, daire biçiminde olması",
+      "Mavi ışık veren, kare biçiminde olması"
+    ],
+    "dogru": 1,
+    "aciklama": "Araçlarda bulundurulan reflektör, kırmızı yansıtıcılı ve üçgen biçimindedir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-538",
+    "konu": "trafik",
+    "metin": "Karlı ve buzlu yollarda seyredecek araçlarda, özellikle bu yol şartları için bulundurulması gereken gereç aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Güneşlik",
+      "Lastik basınç ölçer",
+      "Yedek far ampulü",
+      "Patinaj zinciri"
+    ],
+    "dogru": 3,
+    "aciklama": "Karlı ve buzlu yollarda lastiklerin yola tutunmasını artırmak için patinaj zinciri bulundurulur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-539",
+    "konu": "trafik",
+    "metin": "Aşağıdaki araçların hangisinde ilk yardım çantası bulundurma zorunluluğu yoktur?",
+    "siklar": [
+      "Otomobil",
+      "Motosiklet",
+      "Minibüs",
+      "Kamyonet"
+    ],
+    "dogru": 1,
+    "aciklama": "İlk yardım çantası otomobil, minibüs, kamyonet gibi araçlarda zorunludur; motosikletlerde zorunlu değildir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-540",
+    "konu": "trafik",
+    "metin": "Bir aracın, yetkili kuruluşça sahibi adına kayıt altına alınarak belgesinin ve plakasının verilmesi işlemine ne ad verilir?",
+    "siklar": [
+      "Trafikten men",
+      "Tescil",
+      "Periyodik muayene",
+      "Emisyon ölçümü"
+    ],
+    "dogru": 1,
+    "aciklama": "Aracın sahibi adına kaydedilmesi işlemi tescildir; tescil edilmeyen araç trafiğe çıkarılamaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-541",
+    "konu": "trafik",
+    "metin": "Araçların periyodik muayenesinin temel amacı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Aracın karayolunda güvenle sürülebilecek teknik şartları taşıyıp taşımadığını denetlemek",
+      "Aracın piyasa değerini ve satış fiyatını belirlemek",
+      "Sürücünün araç kullanma becerisini ölçmek",
+      "Aracın yıllık yakıt giderini hesaplamak"
+    ],
+    "dogru": 0,
+    "aciklama": "Muayenede aracın fren, lastik, aydınlatma gibi unsurlarının teknik ve güvenlik şartlarına uygunluğu denetlenir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-542",
+    "konu": "trafik",
+    "metin": "Aşağıdaki durumların hangisinde, periyodik muayene süresi dolmamış olsa bile aracın muayene ettirilmesi zorunludur?",
+    "siklar": [
+      "Motor yağının değiştirilmesi",
+      "Aynı ebatta yeni lastik takılması",
+      "Silecek lastiklerinin yenilenmesi",
+      "Araç üzerinde teknik değişiklik (tadilat) yapılması"
+    ],
+    "dogru": 3,
+    "aciklama": "Teknik değişiklik yapılan araçlar, periyodik muayene süresi beklenmeden muayeneye götürülmek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-543",
+    "konu": "trafik",
+    "metin": "2021 yılında sıfır kilometre olarak ilk kez trafiğe çıkan hususi bir otomobilin ilk periyodik muayenesi hangi yıl yaptırılmalıdır?",
+    "siklar": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "dogru": 2,
+    "aciklama": "Hususi otomobillerin ilk muayenesi üçüncü yaşın sonunda yapılır: 2021 + 3 = 2024.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-544",
+    "konu": "trafik",
+    "metin": "Motorlu bir araç için zorunlu mali sorumluluk (trafik) sigortasını yaptırmak kimin yükümlülüğüdür?",
+    "siklar": [
+      "Araçta bulunan yolcuların",
+      "Aracı muayene eden istasyonun",
+      "Aracın işleteninin",
+      "Aracı o an kullanan her sürücünün"
+    ],
+    "dogru": 2,
+    "aciklama": "Zorunlu mali sorumluluk sigortasını yaptırma yükümlülüğü aracın işletenine aittir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-545",
+    "konu": "trafik",
+    "metin": "Aracın çalınması, yanması veya sürücünün kendi aracında oluşan hasarlar için yaptırılan ve zorunlu olmayan sigorta türü hangisidir?",
+    "siklar": [
+      "Zorunlu koltuk ferdi kaza sigortası",
+      "Kasko sigortası",
+      "Zorunlu deprem sigortası",
+      "Zorunlu mali sorumluluk sigortası"
+    ],
+    "dogru": 1,
+    "aciklama": "Kasko isteğe bağlıdır ve aracın kendi hasarını karşılar; trafik sigortası ise üçüncü kişilere verilen zararlar içindir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-546",
+    "konu": "trafik",
+    "metin": "Uyuşturucu veya uyarıcı madde alarak karayolunda araç kullanmakla ilgili aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Miktarı ne olursa olsun kesinlikle yasaktır.",
+      "Yalnızca yerleşim yeri dışında yasaktır.",
+      "Yalnızca ticari araç sürücüleri için yasaktır.",
+      "Belirli bir miktarın altındaysa serbesttir."
+    ],
+    "dogru": 0,
+    "aciklama": "Uyuşturucu veya uyarıcı madde almış olarak araç kullanmak, miktar sınırı aranmaksızın bütün sürücüler için yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-547",
+    "konu": "trafik",
+    "metin": "Alkol kontrolünde ölçülen değerlere göre aşağıdaki sürücülerden hangisi yasal alkol sınırını aşmıştır?",
+    "siklar": [
+      "0,30 promil alkollü hususi otomobil sürücüsü",
+      "0,45 promil alkollü hususi otomobil sürücüsü",
+      "0,15 promil alkollü kamyon şoförü",
+      "0,30 promil alkollü taksi şoförü"
+    ],
+    "dogru": 3,
+    "aciklama": "Ticari araç sürücüleri için sınır 0,20 promil olduğundan 0,30 promil alkollü taksi şoförü sınırı aşmıştır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-548",
+    "konu": "trafik",
+    "metin": "Alkolün sürücüye etkileriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "siklar": [
+      "Kahve içmek veya duş almak alkolün etkisini hemen ortadan kaldırır.",
+      "Görüş alanını daraltır, mesafe tahminini zorlaştırır.",
+      "Sürücüde aşırı güven duygusu yaratarak risk almayı artırır.",
+      "Hareketlerin uyumunu (koordinasyonu) bozar."
+    ],
+    "dogru": 0,
+    "aciklama": "Alkolün vücuttan atılması zaman alır; kahve, duş gibi yöntemler sürüş yeteneğini geri kazandırmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-549",
+    "konu": "trafik",
+    "metin": "Seyir hâlindeyken sık sık esneyen, göz kapakları ağırlaşan ve farkında olmadan şeridinden kayan bir sürücünün yapması gereken en doğru davranış hangisidir?",
+    "siklar": [
+      "Hızını artırıp yolculuğu bir an önce bitirmek",
+      "Öndeki aracı daha yakından takip etmek",
+      "Müziğin sesini açıp yola devam etmek",
+      "Güvenli bir yerde durup dinlenmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Bu belirtiler yorgunluk ve uykusuzluğun işaretidir; tek etkili çözüm durup dinlenmektir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-550",
+    "konu": "trafik",
+    "metin": "Hekimin verdiği ve uyku yapıcı yan etkisi olabilen bir ilacı kullanmaya başlayan sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "İlacın yanında enerji içeceği içerek araç kullanmalıdır.",
+      "Hekime danışmalı, ilacın etkisi altındayken araç kullanmamalıdır.",
+      "Yalnızca gece sürüşlerinde dikkatli olması yeterlidir.",
+      "İlacı sürüşten hemen önce alıp yola çıkmalıdır."
+    ],
+    "dogru": 1,
+    "aciklama": "Bazı ilaçlar uyku hâli ve dikkat dağınıklığı yapar; bu ilaçların etkisi altında araç kullanılmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-551",
+    "konu": "trafik",
+    "metin": "Uzun yolculuğa çıkacak bir sürücünün, yorgunluktan kaynaklanan kaza riskini azaltmak için yapması gereken hangisidir?",
+    "siklar": [
+      "Yola çıkmadan hemen önce ağır bir yemek yemek",
+      "Yola dinlenmiş olarak çıkmak ve belirli aralıklarla mola vermek",
+      "Yolculuğu hiç durmadan tek seferde tamamlamak",
+      "Aracın içini sıcak tutup camları sürekli kapalı tutmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Dinlenmiş olarak yola çıkmak ve düzenli molalar vermek dikkatin korunmasını sağlar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-552",
+    "konu": "trafik",
+    "metin": "Aşağıdakilerden hangisi trafik kazalarında sürücüler için asli kusur sayılan hâllerden biri değildir?",
+    "siklar": [
+      "Doğrultu değiştirme manevralarını yanlış yapmak",
+      "Taşıt giremez işareti bulunan yola girmek",
+      "Emniyet kemeri takmadan araç kullanmak",
+      "Şeride tecavüz etmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Emniyet kemeri takmamak bir kural ihlalidir ancak kanunda sayılan asli kusur hâlleri arasında yer almaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-553",
+    "konu": "trafik",
+    "metin": "Park için ayrılmış bir yerde kurallara uygun olarak park edilmiş araca çarpan sürücünün kusur durumu için aşağıdakilerden hangisi söylenir?",
+    "siklar": [
+      "Kimseye kusur verilmez.",
+      "İki sürücü eşit kusurlu sayılır.",
+      "Çarpan sürücü asli kusurlu sayılır.",
+      "Park eden sürücü asli kusurlu sayılır."
+    ],
+    "dogru": 2,
+    "aciklama": "Kurallara uygun park edilmiş araçlara çarpmak, kanunda sayılan asli kusur hâllerindendir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-554",
+    "konu": "trafik",
+    "metin": "Aşağıdaki durumların hangisinde, kazaya karışan sürücülerin kendi aralarında tutanak düzenlemesi yeterli olmaz ve kolluk kuvvetine haber verilmesi gerekir?",
+    "siklar": [
+      "Kazaya ikiden fazla aracın karışmış olması",
+      "Kazada yaralanan bir kişinin bulunması",
+      "Kazanın bir otopark içinde meydana gelmesi",
+      "Araçların yalnızca tamponlarının hasar görmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Anlaşmalı tutanak yalnızca maddi hasarlı kazalarda düzenlenebilir; yaralanma varsa yetkililere haber verilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-555",
+    "konu": "trafik",
+    "metin": "Trafik kazasına karışan sürücü, kazaya karışan diğer kişilerin istemesi hâlinde aşağıdakilerden hangisini yapmak zorundadır?",
+    "siklar": [
+      "Aracının anahtarını karşı tarafa teslim etmek",
+      "Kimlik ve adresi ile sürücü belgesi, tescil ve sigorta bilgilerini bildirmek",
+      "Hasarın tamamını kaza yerinde nakit olarak ödemek",
+      "Karşı tarafın aracını kendi imkânlarıyla tamir ettirmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Kazaya karışanlar kimlik, adres, sürücü belgesi, tescil ve sigorta bilgilerini birbirlerine göstermek ve bildirmek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-556",
+    "konu": "trafik",
+    "metin": "Sahibi başında olmayan, park hâlindeki bir araca çarparak hasar veren sürücü ne yapmalıdır?",
+    "siklar": [
+      "Yalnızca kendi aracındaki hasarı onartıp olayı kimseye bildirmemelidir.",
+      "Hasar verdiği aracı uygun gördüğü başka bir yere çekmelidir.",
+      "Araç sahibini bulmaya çalışmalı, bulamazsa bilgilerini içeren yazılı bir not bırakmalı veya zabıtaya haber vermelidir.",
+      "Görgü tanığı yoksa hiçbir şey yapmadan yoluna devam etmelidir."
+    ],
+    "dogru": 2,
+    "aciklama": "Sürücü, zarar verdiği aracın sahibini bulmak; bulamazsa yazılı bilgi bırakmak veya zabıtaya bildirmek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-557",
+    "konu": "trafik",
+    "metin": "Seyir hâlindeki bir aracın fren sisteminin arızalanması sonucu meydana gelen kaza, trafik kazalarına yol açan etkenlerden hangisiyle açıklanır?",
+    "siklar": [
+      "Çevre (iklim) faktörü",
+      "Araç faktörü",
+      "Yaya faktörü",
+      "Yol faktörü"
+    ],
+    "dogru": 1,
+    "aciklama": "Fren, lastik, direksiyon gibi teknik arızalardan kaynaklanan kazalar araç faktörüne bağlıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-558",
+    "konu": "trafik",
+    "metin": "Yol yüzeyinin bozuk olması, yol çizgilerinin silinmiş ve işaret levhalarının eksik olması trafik kazalarında hangi etkenin kapsamındadır?",
+    "siklar": [
+      "Çevre (iklim) faktörü",
+      "İnsan faktörü",
+      "Yol faktörü",
+      "Araç faktörü"
+    ],
+    "dogru": 2,
+    "aciklama": "Yolun fiziki durumu ve işaretleme eksiklikleri yol faktörü içinde değerlendirilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-559",
+    "konu": "trafik",
+    "metin": "I. Yorgun ve uykusuz araç kullanmak\nII. Virajda yol eğiminin hatalı yapılmış olması\nIII. Takip mesafesine uymamak\nYukarıdakilerden hangileri trafik kazalarında insan faktörü kapsamındadır?",
+    "siklar": [
+      "I ve III",
+      "I ve II",
+      "Yalnız II",
+      "II ve III"
+    ],
+    "dogru": 0,
+    "aciklama": "Yorgun araç kullanmak ve takip mesafesine uymamak sürücü hatasıdır; yolun hatalı yapılması yol faktörüdür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-561",
+    "konu": "trafik",
+    "metin": "Bir aracın duruş mesafesi aşağıdakilerden hangisine eşittir?",
+    "siklar": [
+      "Fren mesafesi ile reaksiyon mesafesinin farkına",
+      "Takip mesafesinin yarısına",
+      "Yalnızca fren mesafesine",
+      "Reaksiyon mesafesi ile fren mesafesinin toplamına"
+    ],
+    "dogru": 3,
+    "aciklama": "Duruş mesafesi, sürücünün tepki gösterene kadar aldığı yol ile frenleme sırasında alınan yolun toplamıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-562",
+    "konu": "trafik",
+    "metin": "Aracın hızı arttıkça sürücünün görüş açısı (çevresel görüş alanı) nasıl değişir?",
+    "siklar": [
+      "Daralır",
+      "Önce genişler, sonra sabit kalır",
+      "Genişler",
+      "Değişmez"
+    ],
+    "dogru": 0,
+    "aciklama": "Hız arttıkça sürücü daha uzağa odaklanır ve yanları algılama alanı daralır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-563",
+    "konu": "trafik",
+    "metin": "Sürücüler, trafikte ihtiyaç duydukları bilgilerin büyük bölümünü aşağıdaki duyulardan hangisiyle edinir?",
+    "siklar": [
+      "Dokunma",
+      "Görme",
+      "İşitme",
+      "Koklama"
+    ],
+    "dogru": 1,
+    "aciklama": "Trafikte bilgilerin çok büyük bölümü görme duyusuyla alınır; bu nedenle görüşü engelleyen her şey riski artırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-564",
+    "konu": "trafik",
+    "metin": "Sürücünün, aynalarına baktığı hâlde aracının çevresinde göremediği alana ne ad verilir?",
+    "siklar": [
+      "Kör nokta",
+      "Emniyet şeridi",
+      "Görüş mesafesi",
+      "Reaksiyon alanı"
+    ],
+    "dogru": 0,
+    "aciklama": "Aynalarda görülemeyen bölge kör noktadır; şerit değiştirmeden önce baş çevrilerek kontrol edilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-565",
+    "konu": "trafik",
+    "metin": "Diğer sürücülerin ve yayaların hata yapabileceğini önceden hesaba katarak, olası tehlikelere karşı tedbirli araç kullanma anlayışı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Ekonomik sürüş",
+      "Savunmacı sürüş",
+      "Sportif sürüş",
+      "Saldırgan sürüş"
+    ],
+    "dogru": 1,
+    "aciklama": "Savunmacı sürüş, başkalarının hatalarını öngörüp kazadan kaçınmayı sağlayacak şekilde tedbirli sürmektir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-566",
+    "konu": "trafik",
+    "metin": "Yağışlı havada yolda biriken su tabakası nedeniyle lastiklerin yol yüzeyiyle temasını kaybetmesi ve aracın kontrolden çıkması olayına ne denir?",
+    "siklar": [
+      "Suda kızaklama",
+      "Savrulma direnci",
+      "Fren zayıflaması",
+      "Yol tutuş dengesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Lastik ile yol arasına su tabakası girmesi suda kızaklamadır; yağışlı havada hız azaltılarak önlenir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-567",
+    "konu": "trafik",
+    "metin": "Buzlu bir yolda araç kullanan sürücü için aşağıdaki davranışlardan hangisi yanlıştır?",
+    "siklar": [
+      "Yavaşlamak için sert ve ani fren yapmak",
+      "Ani direksiyon hareketlerinden kaçınmak",
+      "Gaz pedalını yumuşak kullanmak",
+      "Hızını yol durumuna göre düşürmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Buzlu zeminde sert ve ani fren tekerleklerin kilitlenmesine ve aracın kaymasına yol açar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-568",
+    "konu": "trafik",
+    "metin": "Araç koltuklarındaki baş desteğinin (koltuk başlığının) doğru ayarlanması, özellikle hangi tür kazada sürücü ve yolcuyu korur?",
+    "siklar": [
+      "Lastik patlamalarında savrulmaya karşı",
+      "Araç yangınlarında dumandan zehirlenmeye karşı",
+      "Arkadan çarpmalarda boyun yaralanmalarına karşı",
+      "Aracın suya düşmesi durumunda boğulmaya karşı"
+    ],
+    "dogru": 2,
+    "aciklama": "Baş desteği, arkadan çarpmada başın geriye savrulmasını sınırlayarak boyun yaralanmalarını azaltır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-569",
+    "konu": "trafik",
+    "metin": "Açık arazide, viyadük üzerinde veya tünel çıkışında şiddetli yan rüzgârla karşılaşan sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Hızını azaltmalı ve direksiyonu iki eliyle sıkıca tutmalıdır.",
+      "Rüzgârın estiği yöndeki şeride geçip orada kalmalıdır.",
+      "Vitesi boşa alarak aracı kendi hâline bırakmalıdır.",
+      "Hızını artırarak rüzgârlı bölgeden çabucak çıkmalıdır."
+    ],
+    "dogru": 0,
+    "aciklama": "Yan rüzgâr aracı savurabilir; hız azaltılıp direksiyon hâkimiyeti artırılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-570",
+    "konu": "trafik",
+    "metin": "Gece karşı yönden gelen aracın farları gözünü kamaştıran sürücünün yapması gereken en doğru davranış hangisidir?",
+    "siklar": [
+      "Doğrudan gelen farlara bakarak şeridini korumak",
+      "Gözlerini kısa bir süre kapatıp yola devam etmek",
+      "Uzun farlarını yakarak karşılık vermek",
+      "Hızını azaltıp yolun sağ kenar çizgisine doğru bakarak seyrini sürdürmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Gelen ışığa doğrudan bakmak görüşü geçici olarak yok eder; hız azaltılıp sağ kenar çizgisi referans alınmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-571",
+    "konu": "trafik",
+    "metin": "Seyir hâlindeyken ön lastiği patlayan sürücü aşağıdakilerden hangisini yapmalıdır?",
+    "siklar": [
+      "Direksiyonu sıkıca tutmalı, ani fren yapmadan ayağını gazdan çekerek yavaşlamalıdır.",
+      "Hemen sert fren yaparak aracı olduğu yerde durdurmalıdır.",
+      "Gaza basarak aracın dengesini sağlamaya çalışmalıdır.",
+      "Direksiyonu hızla patlak lastiğin tersi yönüne kırmalıdır."
+    ],
+    "dogru": 0,
+    "aciklama": "Lastik patladığında ani fren ve ani direksiyon hareketi aracın savrulmasına neden olur; yumuşak biçimde yavaşlanmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-572",
+    "konu": "trafik",
+    "metin": "Aracının ömrünü tamamlamış aküsünü değiştiren bir sürücü, eski aküyü ne yapmalıdır?",
+    "siklar": [
+      "Yeni aküyü aldığı satıcıya veya yetkili toplama noktasına teslim etmelidir.",
+      "Evsel atıklarla birlikte çöp konteynerine atmalıdır.",
+      "Boş bir araziye bırakmalıdır.",
+      "İçindeki sıvıyı toprağa döküp kutusunu saklamalıdır."
+    ],
+    "dogru": 0,
+    "aciklama": "Aküler kurşun ve asit içeren tehlikeli atıklardır; yalnızca yetkili yerlere teslim edilerek geri kazandırılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-573",
+    "konu": "trafik",
+    "metin": "Ömrünü tamamlamış araç lastikleriyle ilgili aşağıdaki davranışlardan hangisi çevreye en çok zarar verir?",
+    "siklar": [
+      "Lastik satıcısına geri vermek",
+      "Yetkili toplama merkezine teslim etmek",
+      "Geri dönüşüm tesisine gönderilmesini sağlamak",
+      "Açık alanda yakarak yok etmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Lastiklerin yakılması havaya zehirli gazlar ve yoğun is yayar; lastikler yetkili yerlere teslim edilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-574",
+    "konu": "trafik",
+    "metin": "Aracını yıkamak isteyen sürücünün aşağıdaki davranışlarından hangisi çevre açısından yanlıştır?",
+    "siklar": [
+      "Yıkama sırasında suyu gereksiz yere akıtmamak",
+      "Aracını atık suyu arıtılan bir oto yıkama tesisinde yıkatmak",
+      "Çevreye daha az zarar veren temizlik ürünleri kullanmak",
+      "Aracını dere veya göl kenarında, suya deterjan karışacak şekilde yıkamak"
+    ],
+    "dogru": 3,
+    "aciklama": "Deterjanlı ve yağlı suyun dere veya göle karışması su kaynaklarını ve canlıları kirletir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-575",
+    "konu": "trafik",
+    "metin": "Yerleşim yeri içinde korna kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Trafik sıkıştığında yolun açılması için sürekli kullanılmalıdır.",
+      "Yalnızca kaza tehlikesi gibi uyarı yapılması zorunlu durumlarda ve kısa süreli kullanılmalıdır.",
+      "Tanıdık birini selamlamak için serbestçe kullanılabilir.",
+      "Yeşil ışık yandığında öndeki aracı hareket ettirmek için kullanılmalıdır."
+    ],
+    "dogru": 1,
+    "aciklama": "Korna bir uyarı aracıdır; zorunlu olmayan durumlarda çalınması gürültü kirliliğine yol açar ve yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-576",
+    "konu": "trafik",
+    "metin": "Şehir içindeki kısa mesafeli yolculuklarda hava kirliliğinin azaltılmasına en çok katkıyı aşağıdakilerden hangisi sağlar?",
+    "siklar": [
+      "Motor soğukken yüksek devirde araç sürmek",
+      "Aracı trafiğin en yoğun olduğu saatlerde kullanmak",
+      "Yürümeyi, bisikleti veya toplu taşıma araçlarını tercih etmek",
+      "Her yolculuk için ayrı bir otomobil kullanmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplu taşıma, yürüyüş ve bisiklet kişi başına düşen egzoz emisyonunu belirgin biçimde azaltır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-577",
+    "konu": "trafik",
+    "metin": "Kırmızı ışığa yaklaşırken son ana kadar gaza basıp sert fren yapmak yerine, ayağını gazdan erken çekerek aracın kendiliğinden yavaşlamasını sağlayan sürücü aşağıdakilerden hangisini elde eder?",
+    "siklar": [
+      "Lastiklerin daha çabuk aşınmasına yol açar.",
+      "Yakıt tasarrufu sağlar ve fren balatalarının ömrünü uzatır.",
+      "Egzoz emisyonunu ve yakıt tüketimini artırır.",
+      "Motorun hararet yapmasına neden olur."
+    ],
+    "dogru": 1,
+    "aciklama": "Öngörülü ve yumuşak sürüş hem yakıt tüketimini hem de fren aşınmasını azaltır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-578",
+    "konu": "trafik",
+    "metin": "Seyir hâlindeki araçtan yol kenarına söndürülmemiş sigara izmariti atılması öncelikle aşağıdakilerden hangisine yol açabilir?",
+    "siklar": [
+      "Trafik işaretlerinin silinmesine",
+      "Araç lastiklerinin aşınmasına",
+      "Orman ve ot yangınlarına",
+      "Yol yüzeyinin buzlanmasına"
+    ],
+    "dogru": 2,
+    "aciklama": "Araçtan atılan izmaritler kuru ot ve ormanlık alanlarda yangına neden olabilir; araçtan hiçbir atık atılmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-579",
+    "konu": "trafik",
+    "metin": "Aracının altından yere motor yağı veya yakıt sızdığını fark eden sürücünün çevre açısından yapması gereken hangisidir?",
+    "siklar": [
+      "Aracı toprak zemine park ederek sızıntıyı gizlemek",
+      "Eksilen yağı tamamlayıp sızıntıyı önemsememek",
+      "Sızıntı kendiliğinden kesilene kadar beklemek",
+      "Sızıntıyı en kısa sürede onartmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Yağ ve yakıt sızıntıları toprağı ve yeraltı sularını kirletir; arıza gecikmeden giderilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-580",
+    "konu": "trafik",
+    "metin": "I. Aracın bakımlarını zamanında yaptırmak\nII. Egzoz sistemindeki arızaları gecikmeden onartmak\nIII. Kısa süreli her duruşta motoru yüksek devirde çalıştırmak\nYukarıdakilerden hangileri araçların havayı kirletmesini azaltır?",
+    "siklar": [
+      "I ve III",
+      "I ve II",
+      "Yalnız III",
+      "II ve III"
+    ],
+    "dogru": 1,
+    "aciklama": "Düzenli bakım ve sağlam egzoz sistemi emisyonu azaltır; motoru gereksiz yere yüksek devirde çalıştırmak ise artırır.",
+    "kaynak": "ozgun"
+  }
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "adp-201",
+    "konu": "adap",
+    "metin": "İki yanında park etmiş araçlar bulunan dar bir sokakta iki otomobil karşı karşıya gelmiştir. Geri çekilebileceği boşluk hemen arkasında olan sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Uzun farlarını yakıp karşıdaki sürücünün geri gitmesini beklemesi",
+      "Geri çekilip boşluğa girerek karşıdaki araca yol açması",
+      "Motoru durdurup karşıdaki sürücü pes edene kadar beklemesi",
+      "Korna çalarak aracını karşıdaki aracın üzerine doğru sürmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Geri çekilmesi daha kolay olan sürücünün yol açması, inatlaşmayı önler ve trafiğin kilitlenmesine engel olur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-202",
+    "konu": "adap",
+    "metin": "Öğrenci indirmek için duran okul servis aracının arkasındaki \"DUR\" ışığı yanmaktadır. Servisin arkasından gelen sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Karşı şerit boşsa servisin solundan hızla geçmelidir",
+      "Servisi geçmeye çalışmadan durup öğrencilerin inmesini beklemelidir",
+      "Servis sürücüsünü acele ettirmek için selektör yapmalıdır",
+      "Servisin sağından, kaldırıma yakın taraftan geçmelidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Servisten inen çocuklar aniden yola çıkabilir; \"DUR\" ışığı yanarken beklemek hem kuralın hem de çocuklara gösterilen özenin gereğidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-203",
+    "konu": "adap",
+    "metin": "Alışveriş merkezi otoparkında bir sürücü, sinyalini yakmış hâlde boşalmak üzere olan park yerini beklemektedir. Tam yer boşalırken ters yönden gelen başka bir sürücü hızla o yere girmiştir. Sonradan gelen sürücünün davranışı trafik adabı açısından nasıl değerlendirilir?",
+    "siklar": [
+      "Fırsatı iyi değerlendiren becerikli bir davranıştır",
+      "Park yerinin boş kalmasını önleyen yararlı bir davranıştır",
+      "Otoparktaki akışı hızlandıran örnek bir davranıştır",
+      "Bekleyen sürücünün hakkını çiğneyen bir davranıştır"
+    ],
+    "dogru": 3,
+    "aciklama": "Park yerini bekleyen sürücünün sırası vardır; onun önüne geçmek açık bir hak ihlalidir ve tartışmalara yol açar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-204",
+    "konu": "adap",
+    "metin": "I. Şemsiye ve kapüşon, yayaların çevreyi görmesini ve duymasını zorlaştırır.\nII. Islanmak istemeyen yayalar acele ederek aniden yola çıkabilir.\nIII. Yağmurlu havada yayaların geçiş hakkı ortadan kalkar.\nSürücülerin yağmurlu havada yayalara karşı daha özenli olmasını gerektiren durumlarla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 1,
+    "aciklama": "Yağmurda yayaların görüşü daralır ve acele ederler; bu nedenle sürücü daha dikkatli olmalıdır. Yayaların geçiş hakkı ise hava koşuluna göre değişmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-205",
+    "konu": "adap",
+    "metin": "Sabahın erken saatinde arkadaşını evinden almaya giden sürücü, apartmanın önüne geldiğinde arkadaşının henüz aşağı inmediğini görmüştür. Sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Aracı uygun bir yerde durdurup arkadaşına telefonla geldiğini bildirmesi",
+      "Arkadaşı duyana kadar kornaya uzun uzun basması",
+      "Motoru yüksek devirde çalıştırarak geldiğini belli etmesi",
+      "Camları açıp müziğin sesini yükselterek dikkat çekmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Korna bir çağırma aracı değildir; erken saatte gürültü yapmak çevrede oturanların dinlenme hakkını çiğner.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-206",
+    "konu": "adap",
+    "metin": "Şehirler arası yolda bir sürücü, önündeki aracın şeritten çekilmesi için çok yakından takip ederek sürekli selektör yapmaktadır. Bu davranış için aşağıdakilerden hangisi söylenebilir?",
+    "siklar": [
+      "Niyetini açıkça bildiren ve trafiği hızlandıran etkili bir iletişim örneğidir",
+      "Sürücünün sabırlı bir kişiliğe sahip olduğunu gösterir",
+      "Öndeki sürücünün güvenliğini artıran bir uyarıdır",
+      "Öndeki sürücüyü tedirgin eden saygısız bir davranıştır"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıkıştırmak ve ısrarla selektör yapmak öndeki sürücüde panik yaratır; bu bir iletişim değil, baskı kurma davranışıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-207",
+    "konu": "adap",
+    "metin": "Otoyolun en sağ şeridinde seyreden sürücü, katılma şeridinden otoyola girmeye çalışan bir aracın sinyal verdiğini görmüştür. Sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Hızlanarak aradaki boşluğu kapatması",
+      "Korna çalarak aracın katılma şeridinde durmasını ve kendisinin geçmesini beklemesini istemesi",
+      "Hızını ayarlayarak veya uygunsa sol şeride geçerek aracın katılmasını kolaylaştırması",
+      "Aracını sağa yaklaştırarak katılan aracı sıkıştırması"
+    ],
+    "dogru": 2,
+    "aciklama": "Katılan araca küçük bir kolaylık göstermek akışı bozmaz, kaza riskini azaltır ve karşılıklı anlayışın göstergesidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-208",
+    "konu": "adap",
+    "metin": "Kaldırımdaki engelli rampasının önüne aracını park eden sürücü, öncelikle kimlerin hakkını ihlal etmiş olur?",
+    "siklar": [
+      "Yalnızca kendi aracındaki yolcuların",
+      "Yalnızca yoldan geçen otomobil sürücülerinin",
+      "Yalnızca rampanın karşısındaki işyerlerinin sahiplerinin ve çalışanlarının",
+      "Tekerlekli sandalye kullananların ve bebek arabalı yayaların"
+    ],
+    "dogru": 3,
+    "aciklama": "Rampa kapatıldığında tekerlekli sandalye kullananlar ve bebek arabalı yayalar kaldırıma inip çıkamaz, taşıt yolunu kullanmak zorunda kalır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-209",
+    "konu": "adap",
+    "metin": "Hafif bir temasla sonuçlanan kazanın ardından karşı aracın sürücüsü bağırarak araçtan inmiştir. Olayı büyütmek istemeyen sürücünün hangi davranışı doğrudur?",
+    "siklar": [
+      "Aynı ses tonuyla karşılık vererek haklı olduğunu kanıtlamaya ve karşı tarafı susturmaya çalışması",
+      "Karşı sürücünün yakasına yapışarak onu susturmaya çalışması",
+      "Sesini yükseltmeden konuşması, gerginlik sürerse araya mesafe koyup kolluk kuvvetini araması",
+      "Kimseye bilgi vermeden aracına binip olay yerinden uzaklaşması"
+    ],
+    "dogru": 2,
+    "aciklama": "Öfkeye öfkeyle karşılık vermek kavgayı büyütür; sakin kalmak ve gerektiğinde yetkililerden yardım istemek en doğru yoldur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-210",
+    "konu": "adap",
+    "metin": "Cadde kenarına park eden araçta ön yolcu koltuğunda oturan kişi araçtan inecektir. Bu kişinin hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Kapıyı bir anda sonuna kadar açıp hızla inmesi",
+      "Kapıyı açık bırakıp telefonla konuşmaya devam etmesi",
+      "Kapıyı açmadan önce arkadan gelen bisikletli veya motosikletli olup olmadığını kontrol etmesi",
+      "Arkadan gelenlerin kendisini görüp duracağını varsayarak kapıyı açması ve hiç bakmadan hızla inmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Aniden açılan kapı, bisikletli ve motosikletliler için ciddi bir tehlikedir; yolcu da başkalarının güvenliğinden sorumludur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-211",
+    "konu": "adap",
+    "metin": "\"Beş dakikalık işim var\" diyerek aracını bisiklet şeridinin üzerine park eden sürücü için aşağıdakilerden hangisi söylenebilir?",
+    "siklar": [
+      "Süre kısa olduğu ve bisikletliler etrafından dolaşabileceği için kimsenin hakkına girmemiştir",
+      "Bisikletlileri taşıt yoluna çıkmaya zorlayarak güvenliklerini tehlikeye atmıştır",
+      "Taşıt yolunu boş bırakarak trafiğe katkı sağlamıştır",
+      "Bisikletlilerin daha dikkatli olmasını sağlamıştır"
+    ],
+    "dogru": 1,
+    "aciklama": "Bisiklet şeridi bisikletlilerin güvenli alanıdır; kısa süreliğine de olsa işgal edilmesi onları araçların arasına iter.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-212",
+    "konu": "adap",
+    "metin": "Tek yönlü sokakta ilerleyen sürücü, levhayı fark etmediği anlaşılan bir aracın karşıdan ters yönde geldiğini görmüştür. Sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Yavaşlayıp durması ve sürücüyü sakin bir işaretle uyarması",
+      "Aracıyla yolu tamamen kapatıp sürücüye hakaret etmesi",
+      "Hızını artırarak karşıdaki aracın üzerine sürmesi",
+      "Korna çalarak aracı geri geri ana caddeye çıkmaya zorlaması ve yolu açmaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Hata yapan sürücüyü cezalandırmak değil, hatanın kazaya dönüşmesini önlemek gerekir; nazik bir uyarı çoğu zaman yeterlidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-213",
+    "konu": "adap",
+    "metin": "İş yerinde sert bir tartışma yaşayan ve çok öfkeli olan kişi, aracıyla evine dönecektir. Bu kişinin yapması gereken en doğru davranış hangisidir?",
+    "siklar": [
+      "Öfkesini atmak için boş yollarda hızlı araç kullanması",
+      "Tartıştığı kişiyi arayıp yolda telefonda tartışmayı sürdürmesi",
+      "Sinirini trafikte önüne çıkan ilk sürücüden çıkarması",
+      "Sakinleşene kadar bir süre bekleyip yola ondan sonra çıkması"
+    ],
+    "dogru": 3,
+    "aciklama": "Öfkeli sürücü riskleri doğru değerlendiremez; yola çıkmadan önce sakinleşmek hem kendisini hem başkalarını korur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-214",
+    "konu": "adap",
+    "metin": "Seyir hâlindeki sürücünün cep telefonu çalmaya başlamıştır. Yanındaki koltukta bir yolcu oturmaktadır. Sürücünün hangi davranışı sorumluluk bilincine uygundur?",
+    "siklar": [
+      "Telefonu omzuyla kulağı arasına sıkıştırarak konuşması",
+      "Yolcudan telefona kendisi yerine bakmasını rica etmesi",
+      "Görüntülü aramayı açıp telefonu direksiyona yaslaması",
+      "Tek eliyle direksiyonu tutup diğer eliyle mesaj yazması"
+    ],
+    "dogru": 1,
+    "aciklama": "Sürücünün gözü yolda, elleri direksiyonda olmalıdır; telefonla ilgilenme işini yolcuya bırakmak dikkatin dağılmasını önler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-215",
+    "konu": "adap",
+    "metin": "Araç içinde çok yüksek sesle müzik dinleyerek seyretmenin trafik güvenliği açısından en önemli sakıncası aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Siren ve korna gibi uyarı seslerinin duyulmasını zorlaştırması",
+      "Aracın fren mesafesini uzatması",
+      "Motorun daha fazla ısınmasına yol açması",
+      "Lastiklerin daha çabuk aşınmasına neden olması"
+    ],
+    "dogru": 0,
+    "aciklama": "Yüksek ses, ambulans sireni veya korna gibi uyarıların fark edilmesini geciktirir; sürücü çevresindeki sesleri duyabilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-216",
+    "konu": "adap",
+    "metin": "Aracının motor yağını kendisi değiştiren bir sürücünün, çıkan atık yağla ilgili hangi davranışı çevreye karşı sorumluluğunu gösterir?",
+    "siklar": [
+      "Yağı yol kenarındaki yağmur suyu ızgarasına dökmesi",
+      "Yağı, toprak emeceği için zararsız olacağını düşünerek boş bir araziye boşaltması",
+      "Yağı kapalı bir kapta biriktirip atık yağ toplama noktasına teslim etmesi",
+      "Yağı evsel atıklarla birlikte çöp konteynerine dökmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Atık motor yağı toprağı ve suyu ağır biçimde kirletir; mutlaka yetkili toplama noktalarına teslim edilmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-217",
+    "konu": "adap",
+    "metin": "Işıklı yaya geçidinde araçlara yeşil ışık yanmıştır; ancak yürüteç kullanan yaşlı bir yaya henüz yolun ortasındadır. En öndeki sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Işık yeşil olduğu için yayanın önünden hızla geçmelidir",
+      "Işık yeşil olsa da yaya karşıya ulaşana kadar hareket etmemelidir",
+      "Yayanın hızlanması için motoru bağırtarak yavaş yavaş üzerine doğru ilerlemelidir",
+      "Yan şeride geçerek yayanın hemen arkasından dolanmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Geçide ışık kendisine yeşilken girmiş olan yayanın geçişini tamamlaması beklenir; yeşil ışık yayayı tehlikeye atma hakkı vermez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-218",
+    "konu": "adap",
+    "metin": "Trafik adabı kurallarına uyması beklenenler aşağıdakilerden hangisinde doğru verilmiştir?",
+    "siklar": [
+      "Sürücü, yolcu ve yaya olarak yolu kullanan herkes",
+      "Yalnızca sürücü belgesi sahibi olanlar",
+      "Yalnızca ticari araç kullanan sürücüler",
+      "Yalnızca trafikte görev yapan denetim görevlileri"
+    ],
+    "dogru": 0,
+    "aciklama": "Trafik ortak bir yaşam alanıdır; sürücüler kadar yayalar ve yolcular da saygı ve sorumlulukla davranmakla yükümlüdür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-219",
+    "konu": "adap",
+    "metin": "Trafik kurallarını eksiksiz bilen bir sürücünün, trafikte gerçekten örnek bir yol kullanıcısı olabilmesi için ayrıca neye ihtiyacı vardır?",
+    "siklar": [
+      "Daha yüksek motor gücüne sahip bir araca",
+      "Daha kapsamlı bir kasko sigortasına",
+      "Bildiklerini kendiliğinden uygulamasını sağlayacak olumlu değer ve tutumlara",
+      "Cezaların yerlerini gösteren bir uygulamaya"
+    ],
+    "dogru": 2,
+    "aciklama": "Kuralı bilmek tek başına yeterli değildir; kuralı içtenlikle uygulatan şey kişinin sahip olduğu değerler ve tutumlardır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-220",
+    "konu": "adap",
+    "metin": "Hemzemin geçitte bariyerler inmiş ve tren henüz görünmemiştir. Bekleyen bazı sürücüler karşı şeride geçip bariyerin yanından dolanmaktadır. Trafik adabına sahip sürücü nasıl davranır?",
+    "siklar": [
+      "Diğerlerini izleyerek o da tren görünmediği sürece bariyerin yanından dolanır",
+      "Korna çalarak öndeki araçları geçide girmeye zorlar",
+      "Karşı şeride geçip kuyruğun en önüne yerleşir",
+      "Bariyerler kalkana kadar kendi sırasında sabırla bekler"
+    ],
+    "dogru": 3,
+    "aciklama": "Başkalarının yanlışı bir gerekçe olamaz; sabırla beklemek hem hayatı korur hem de karşıdan gelecek araçların yolunu açık tutar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-221",
+    "konu": "adap",
+    "metin": "Düğün konvoyundaki sürücülerin, araçlarını yan yana dizip caddeyi bir süre trafiğe kapatması için aşağıdakilerden hangisi söylenebilir?",
+    "siklar": [
+      "Sevinç paylaşıldığı için diğer sürücülerin de hoşgörüyle karşılaması gereken bir davranıştır",
+      "Konvoydaki araçların güvenliğini artıran doğru bir önlemdir",
+      "Diğer yol kullanıcılarının geçiş hakkını ve güvenliğini ihlal eden bir davranıştır",
+      "Trafiği yavaşlattığı için kazaları azaltan bir davranıştır"
+    ],
+    "dogru": 2,
+    "aciklama": "Kimsenin eğlencesi başkalarının yolunu kesme hakkı vermez; kapatılan yolda ambulans gibi acil araçlar da bekleyebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-222",
+    "konu": "adap",
+    "metin": "Şehir içinde bir motosikletin arkasında seyreden otomobil sürücüsünün hangi davranışı doğrudur?",
+    "siklar": [
+      "Motosiklet az yer kapladığı için aynı şeritte yanına girip onunla birlikte yan yana ilerlemesi",
+      "Bir otomobili takip eder gibi yeterli mesafe bırakıp motosikletin şeridine ortak olmaması",
+      "Motosiklet çabuk durabildiği için çok yakından takip etmesi",
+      "Korna çalarak motosikletin şeridin kenarına çekilmesini istemesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Motosikletli de şeridin tamamını kullanma hakkına sahiptir ve korunmasızdır; yakın takip veya şeride ortak olmak onu tehlikeye atar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-223",
+    "konu": "adap",
+    "metin": "Mahalle arasında seyreden sürücü, park hâlindeki araçların arasından yola doğru bir topun yuvarlandığını görmüştür. Sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Topun üzerinden geçmemek için karşı şeridi kontrol etmeden ani bir manevrayla karşı şeride geçmelidir",
+      "Topun ardından bir çocuğun çıkabileceğini düşünerek yavaşlamalı ve durmaya hazır olmalıdır",
+      "Hızını değiştirmeden korna çalarak yoluna devam etmelidir",
+      "Top yoldan çıkana kadar hızlanarak bölgeden uzaklaşmalıdır"
+    ],
+    "dogru": 1,
+    "aciklama": "Çocuklar oyuna daldıklarında trafiği unutur; topun arkasından koşan bir çocuk olabileceği her zaman hesaba katılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-224",
+    "konu": "adap",
+    "metin": "Sokakta taşıt yolunun kenarından yürüyen bir yaya, arkasından yaklaşan aracın kısa korna uyarısına hiçbir tepki vermemiştir. Sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Yaya duyana kadar kornaya kesintisiz basması",
+      "Yayaya çok yaklaşıp motor sesiyle kendini fark ettirmesi ve yayanın kenara çekilmesini beklemesi",
+      "Yayanın işitme engelli olabileceğini düşünüp yavaşlaması ve geniş bir mesafeyle geçmesi",
+      "Camı açıp yayaya bağırarak tepki göstermesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Her yaya uyarıyı duyamayabilir; sürücü, karşısındakinin işitme engelli olabileceğini hesaba katarak sabırlı ve dikkatli davranmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-225",
+    "konu": "adap",
+    "metin": "Seyir hâlindeki sürücü, önündeki otomobilin bagaj kapağının açık kaldığını ve eşyaların düşmek üzere olduğunu fark etmiştir. Sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Görüntüyü kaydedip sosyal medyada alay konusu yapması",
+      "Aralıksız korna ve uzun farla öndeki sürücüyü paniğe sokarak hemen durmaya zorlaması",
+      "Güvenli bir anda işaretle veya sözle öndeki sürücüyü nazikçe bilgilendirmesi",
+      "\"Nasılsa kendisi fark eder\" diyerek hiç ilgilenmemesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir tehlikeyi fark eden kişinin bunu sakin bir biçimde haber vermesi, trafikteki yardımlaşmanın ve sorumluluğun gereğidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-226",
+    "konu": "adap",
+    "metin": "Akaryakıt istasyonunda yakıtını alan sürücü, markete de uğramak istemektedir. Pompanın önünde sırada bekleyen araçlar vardır. Sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Aracını pompanın önünde bırakıp alışverişini rahatça yapması",
+      "Bekleyenlere \"biraz sabredin\" deyip aracını pompanın önünde bırakarak markete gitmesi",
+      "Aracını istasyonun çıkış yolunu kapatacak biçimde bırakması",
+      "Aracını pompanın önünden çekip uygun bir yere bıraktıktan sonra markete gitmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Pompa ortak kullanılan bir alandır; işi biten sürücünün yeri boşaltması, sırada bekleyenlerin zamanına saygının gereğidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-227",
+    "konu": "adap",
+    "metin": "Kavşakta yanından geçen bir sürücü, hiçbir neden yokken hakaret anlamı taşıyan bir el hareketi yapmıştır. Buna muhatap olan sürücünün en doğru davranışı hangisidir?",
+    "siklar": [
+      "Aynı hareketle karşılık verip camı açarak bağırması",
+      "O aracın önüne geçip ani fren yaparak ders vermesi",
+      "Karşılık vermeden ve inatlaşmadan yoluna sakince devam etmesi",
+      "Aracı takip edip ilk ışıkta sürücüyle yüzleşmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Kışkırtmaya karşılık vermek olayı büyütür; öfkesini denetleyebilen sürücü tartışmaya girmeden uzaklaşır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-228",
+    "konu": "adap",
+    "metin": "Işıksız ve levhasız bir kavşağa aynı anda ulaşan iki sürücüden biri, karşısındakiyle göz teması kurup gülümseyerek eliyle \"buyurun\" işareti yapmıştır. Bu davranış aşağıdakilerden hangisine örnektir?",
+    "siklar": [
+      "Olumlu beden diliyle iletişim kurmaya",
+      "Trafikte inatlaşmaya",
+      "Geçiş hakkını ihlal etmeye",
+      "Öfkeyi dışa vurmaya"
+    ],
+    "dogru": 0,
+    "aciklama": "Göz teması, gülümseme ve el işareti sözsüz iletişim araçlarıdır; doğru kullanıldıklarında belirsizliği ve gerginliği ortadan kaldırırlar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-229",
+    "konu": "adap",
+    "metin": "Trafikte yaşanan bir anlaşmazlıkta \"Sen ne biçim sürücüsün!\", \"Hep senin gibiler yüzünden!\" gibi suçlayıcı ifadeler kullanmanın en olası sonucu aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Karşı tarafın savunmaya geçmesi ve gerginliğin artması",
+      "Karşı tarafın hatasını hemen kabul edip özür dilemesi ve sakinleşmesi",
+      "Anlaşmazlığın kısa sürede tatlıya bağlanması",
+      "Taraflar arasında güven ortamının oluşması"
+    ],
+    "dogru": 0,
+    "aciklama": "Kişiliğe yönelik suçlayıcı sözler karşıdakini savunmaya ve öfkeye iter; sorun çözülmez, büyür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-230",
+    "konu": "adap",
+    "metin": "Trafiğin sıkıştığı bir caddede kaldırıma çıkarak ilerleyen motosiklet sürücüsü, öncelikle kimin hakkını ihlal etmiş olur?",
+    "siklar": [
+      "Arkasından gelen otomobil sürücülerinin",
+      "Karşı yönden gelen araç sürücülerinin",
+      "Yol kenarındaki iş yeri sahiplerinin",
+      "Kaldırımı kullanan yayaların"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaldırım yayalara ayrılmış güvenli alandır; burada araç sürmek yayaların hem hakkını hem can güvenliğini çiğner.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-231",
+    "konu": "adap",
+    "metin": "\"Ben çok iyi araç kullanırım, bana bir şey olmaz.\" düşüncesiyle hareket eden bir sürücüde bu aşırı özgüven aşağıdakilerden hangisine yol açar?",
+    "siklar": [
+      "Riskleri küçümseyip tehlikeli davranışlara yönelmesine",
+      "Kurallara daha titizlikle uymasına",
+      "Diğer yol kullanıcılarına daha saygılı davranmasına",
+      "Kendi hatalarını daha kolay fark etmesine"
+    ],
+    "dogru": 0,
+    "aciklama": "Kendine aşırı güvenen sürücü tehlikeyi hafife alır, hız ve takip mesafesi gibi konularda daha riskli kararlar verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-232",
+    "konu": "adap",
+    "metin": "I. Dönüş sinyal lambaları\nII. Fren lambaları\nIII. El ve baş işaretleri\nYukarıdakilerden hangileri sürücülerin trafikte birbirleriyle iletişim kurmasını sağlar?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 3,
+    "aciklama": "Sürücüler niyetlerini sinyal ve fren lambalarıyla, ayrıca el ve baş işaretleri gibi beden diliyle birbirlerine iletir; üçü de iletişim aracıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-233",
+    "konu": "adap",
+    "metin": "Yoğun trafikte uzun süredir çok yavaş ilerleyen ve gerildiğini hisseden bir sürücünün stresini azaltmak için yapabileceği en uygun davranış hangisidir?",
+    "siklar": [
+      "Öndeki araca iyice yaklaşarak ilerlemesi için baskı kurmak ve korna çalarak acele ettirmek",
+      "Durumu değiştiremeyeceğini kabullenip derin nefes alarak sakin kalmaya çalışmak",
+      "Gecikmenin sorumlusu saydığı diğer sürücülere söylenmek",
+      "Zaman geçirmek için telefonundan sosyal medyaya göz atmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Sıkışıklık sürücünün denetiminde değildir; bunu kabullenmek ve sakin kalmak gerginliği azaltır, diğer davranışlar ise stresi veya riski artırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-234",
+    "konu": "adap",
+    "metin": "Bireyin trafik kültürünü edinmeye başladığı ilk ortam aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Sürücü kursu",
+      "İş yeri",
+      "Trafik tescil şubesi",
+      "Aile"
+    ],
+    "dogru": 3,
+    "aciklama": "Çocuk, trafikle ilgili ilk tutum ve alışkanlıklarını anne babasını ve yakınlarını gözlemleyerek aile içinde kazanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-235",
+    "konu": "adap",
+    "metin": "Şehir içinde seyreden sürücü, duraktan yolcusunu almış bir belediye otobüsünün sol sinyalini yakarak duraktan çıkmak istediğini görmüştür. Sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Hızlanıp otobüs çıkmadan önüne geçmesi",
+      "Korna çalarak otobüsün durakta kalmasını istemesi",
+      "Yavaşlayarak otobüsün duraktan çıkmasına fırsat vermesi",
+      "Otobüsün yanına yaklaşıp çıkışını zorlaştırması"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplu taşıma aracı onlarca kişiyi taşır; ona kolaylık göstermek birçok insanın zamanına saygı göstermek demektir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-236",
+    "konu": "adap",
+    "metin": "Yakınını beklemek için aracını otobüs durağının cebine park eden sürücü, aşağıdakilerden hangisine yol açar?",
+    "siklar": [
+      "Otobüsün durağa yanaşamamasına ve yolcuların taşıt yolunda inip binmesine",
+      "Yolcuların otobüse daha kısa sürede ve kaldırımdan inmeden kolayca binebilmesine",
+      "Duraktaki yolcuların daha güvende beklemesine",
+      "Otobüslerin seferlerini daha dakik yapmasına"
+    ],
+    "dogru": 0,
+    "aciklama": "Durak cebi toplu taşıma içindir; işgal edildiğinde otobüs yolun ortasında durur, yolcular araçların arasında inip binmek zorunda kalır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-237",
+    "konu": "adap",
+    "metin": "Kırmızı ışıkta beklerken aracını yaya geçidi çizgilerinin tam üzerinde durduran sürücü için aşağıdakilerden hangisi söylenebilir?",
+    "siklar": [
+      "Yayaları duran araçların arasından geçmeye zorlayarak onların alanını işgal etmiştir",
+      "Işığa yakın durarak kendi şeridindeki araçların kavşaktan daha çabuk boşalmasını sağlamıştır",
+      "Yayaların karşıya daha güvenli geçmesine yardımcı olmuştur",
+      "Arkasındaki sürücülere yer açarak nazik davranmıştır"
+    ],
+    "dogru": 0,
+    "aciklama": "Yaya geçidi yayalara ayrılmış alandır; sürücü durma çizgisinde, geçidi boş bırakacak şekilde durmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-238",
+    "konu": "adap",
+    "metin": "Sürücüye yeşil ışık yanmaktadır; ancak kavşağın çıkışındaki trafik tıkalı olduğu için kavşağa giren araç ortada kalacaktır. Trafik adabına sahip sürücü nasıl davranır?",
+    "siklar": [
+      "Yeşil yandığı için kavşağa girip ortasında bekler",
+      "Arkasındakiler korna çalmasın diye öndeki aracın dibine kadar ilerler",
+      "Kavşağa girmeyip çıkışın boşalmasını bekler",
+      "Yan yoldan gelenlerin önünü kesecek biçimde çapraz durur"
+    ],
+    "dogru": 2,
+    "aciklama": "Kavşağın ortasında kalan araç, ışığı yeşile dönen diğer yöndeki sürücülerin yolunu keser ve trafiği kilitler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-239",
+    "konu": "adap",
+    "metin": "Dolmuşla yolculuk eden bir yolcunun aşağıdaki davranışlarından hangisi trafik adabına aykırıdır?",
+    "siklar": [
+      "İneceği durağı sürücüye önceden bildirmesi",
+      "Kavşağın ortasında araçtan inmek için sürücüye ısrar etmesi",
+      "Ücretini binmeden önce hazırlaması",
+      "İnerken arkadan araç gelip gelmediğine bakması"
+    ],
+    "dogru": 1,
+    "aciklama": "Kavşak içinde yolcu indirmek tehlikelidir ve trafiği aksatır; yolcu, sürücüyü kural dışı davranmaya zorlamamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-240",
+    "konu": "adap",
+    "metin": "Görüşün açık olduğu bir gecede arka sis lambalarını yanık unutarak seyreden sürücü, aşağıdakilerden hangisine neden olur?",
+    "siklar": [
+      "Arkasındaki sürücülerin gözünün kamaşmasına ve rahatsız olmasına",
+      "Arkasındaki sürücülerin yolu daha iyi görmesine",
+      "Aracın fren lambalarının daha kolay fark edilmesine",
+      "Karşıdan gelen sürücülerin daha güvenli seyretmesine"
+    ],
+    "dogru": 0,
+    "aciklama": "Arka sis lambaları çok parlaktır; sis, yoğun yağış gibi durumlar dışında yakılması arkadaki sürücüleri rahatsız eder ve fren lambasının fark edilmesini zorlaştırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-241",
+    "konu": "adap",
+    "metin": "Kavşakta kendisine yeşil ışık yanan sürücü, yan yoldan sireni açık bir itfaiye aracının yaklaştığını görmüştür. Sürücünün hangi davranışı doğrudur?",
+    "siklar": [
+      "Işık yeşil olsa da durup itfaiye aracının geçmesini beklemesi",
+      "Yeşil yandığı için geçiş hakkının kendisinde olduğunu düşünüp kavşağa girmesi",
+      "İtfaiye aracından önce geçmek için hızını artırması",
+      "Kavşağın ortasında durup hangi yöne gideceğine bakması"
+    ],
+    "dogru": 0,
+    "aciklama": "Görev hâlindeki itfaiye aracının bir an önce ulaşması can kurtarabilir; yeşil ışık, geçiş üstünlüğü olan araca yol vermeyi engellemez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-242",
+    "konu": "adap",
+    "metin": "Karlı bir gecenin sabahında aracının üzeri kalın bir kar tabakasıyla kaplanmış olan sürücünün hangi davranışı sorumluluk bilincini gösterir?",
+    "siklar": [
+      "Yalnızca ön camda göz hizasında küçük bir alan açması",
+      "Karın yolda kendiliğinden dökülmesini beklemesi",
+      "Yola çıkmadan önce camlarla birlikte aracın tavanındaki karı da temizlemesi",
+      "Karı silecekleri çalıştırarak seyir hâlinde temizlemesi, tavandaki karın ise rüzgârla düşmesini beklemesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Tavanda bırakılan kar ve buz, seyir sırasında arkadaki aracın camına düşerek veya frende öne kayarak tehlike oluşturur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-243",
+    "konu": "adap",
+    "metin": "Aracının çatı bagajında eşya taşıyan sürücü, yükü sıkıca bağlamış ve mola yerinde bağlantıları yeniden kontrol etmiştir. Bu davranış öncelikle aşağıdakilerden hangisini gösterir?",
+    "siklar": [
+      "Yolculuğu bir an önce bitirmek istediğini",
+      "Aracının dış görünüşüne önem verdiğini",
+      "Diğer sürücülerle yarış hâlinde olduğunu",
+      "Arkasından gelen yol kullanıcılarının güvenliğini düşündüğünü"
+    ],
+    "dogru": 3,
+    "aciklama": "Yola düşen bir yük arkadan gelenler için büyük tehlikedir; yükünü sağlama alan sürücü başkalarına karşı sorumluluğunu yerine getirir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-244",
+    "konu": "adap",
+    "metin": "Gece seyir hâlindeyken yola aniden çıkan bir köpeğe çarpan sürücünün hangi davranışı trafik adabına ve sorumluluk bilincine uygundur?",
+    "siklar": [
+      "Güvenli bir yerde durup hayvanın durumunu ilgili ekiplere bildirmesi",
+      "Kimse görmediği için hiçbir yerde durmadan hızla olay yerinden uzaklaşması",
+      "Hayvanı yolun ortasında bırakıp yalnızca aracının hasarına bakması",
+      "Arkadan gelenleri uyarmadan yolun ortasında aracından inmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Yaralı bir canlıyı kaderine terk etmek vicdani sorumlulukla bağdaşmaz; sürücü kendi güvenliğini sağlayıp yardım çağırmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-245",
+    "konu": "adap",
+    "metin": "Aracı iki yönlü dar bir yolda arızalanan sürücünün, diğer yol kullanıcılarını düşündüğünü gösteren davranışı hangisidir?",
+    "siklar": [
+      "Mümkünse aracı yolun dışına alması, dörtlü ışıkları yakıp reflektör koyması",
+      "Aracı olduğu yerde bırakıp dörtlüleri yakmadan yardım aramak için yaya olarak uzaklaşması",
+      "Işıkları kapatıp aracın içinde çekiciyi beklemesi",
+      "Gelen araçları durdurmak için yolun ortasında durması"
+    ],
+    "dogru": 0,
+    "aciklama": "Arızalı araç diğer sürücüler için bir engeldir; onu görünür kılmak ve yolu olabildiğince açmak başkalarının güvenliğini korur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-246",
+    "konu": "adap",
+    "metin": "Kavşakta düz gidecek olan bir sürücü, sıra beklememek için yalnızca sağa dönüşe ayrılmış boş şeride girip ışıkta en öne geçmiştir. Bu sürücü öncelikle aşağıdakilerden hangisine neden olur?",
+    "siklar": [
+      "Kavşaktaki trafiğin daha düzenli akmasına",
+      "Yayaların karşıya daha rahat geçmesine",
+      "Düz gidecek sürücülerin bekleme süresinin kısalmasına",
+      "Sağa dönecek sürücülerin geçişinin engellenmesine"
+    ],
+    "dogru": 3,
+    "aciklama": "Dönüş şeridini amacı dışında kullanan sürücü, o şeridi kullanma hakkı olanların yolunu tıkar ve kavşakta karışıklığa yol açar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-247",
+    "konu": "adap",
+    "metin": "Otoparkta ilerleyen sürücü, park yerinden geri geri çıkmaya başlamış ve görüş alanı dar olan bir aracı fark etmiştir. Sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Durup aracın çıkışını tamamlamasına fırsat vermesi",
+      "Araç çıkmadan arkasından hızla geçmesi",
+      "Aracın hemen arkasına yanaşıp beklemesi",
+      "Uzun uzun korna çalarak aracı yerine geri sokması"
+    ],
+    "dogru": 0,
+    "aciklama": "Geri çıkan sürücünün görüşü sınırlıdır; birkaç saniye beklemek hem kazayı önler hem de anlayışlı bir davranıştır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-248",
+    "konu": "adap",
+    "metin": "Kiraladığı elektrikli skuteri işi bitince kaldırımın ortasına bırakan kişi, öncelikle kimler için tehlike ve engel oluşturur?",
+    "siklar": [
+      "Taşıt yolunda seyreden kamyon sürücüleri için",
+      "Otoyolda seyreden otomobil sürücüleri için",
+      "Yalnızca skuteri kiraya veren işletme ile bu işletmenin sigorta şirketi için",
+      "Görme engelliler başta olmak üzere kaldırımı kullanan yayalar için"
+    ],
+    "dogru": 3,
+    "aciklama": "Kaldırıma gelişigüzel bırakılan araçlar yayaların, özellikle görme engellilerin ve tekerlekli sandalye kullananların yolunu keser.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-249",
+    "konu": "adap",
+    "metin": "Şehirler arası yolda hız denetimi yapıldığını gören bir sürücü, karşı yönden gelen sürücülere selektör yaparak denetimi haber vermektedir. Bu davranış için aşağıdakilerden hangisi söylenebilir?",
+    "siklar": [
+      "Trafikte yardımlaşmanın en güzel örneklerinden biridir",
+      "Sürücülerin kuralları içselleştirmesini sağlayan ve denetimin amacına hizmet eden bir davranıştır",
+      "Can güvenliği için yapılan denetimin amacını boşa çıkaran yanlış bir dayanışmadır",
+      "Selektörün amacına en uygun kullanım biçimidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Denetim, hız yapan sürücüleri durdurarak hayat kurtarmayı amaçlar; denetimi haber vermek, kural ihlalini ve riskli sürüşü korumak anlamına gelir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-250",
+    "konu": "adap",
+    "metin": "Bir yemekten çıkarken, alkol almış olan arkadaşının aracını kendisinin kullanacağını söylediğini duyan kişinin sorumlu davranışı hangisidir?",
+    "siklar": [
+      "Arkadaşının kararına karışmayıp onu yalnız bırakmamak için araca yolcu olarak binmesi",
+      "Yavaş kullanmasını söyleyerek arkadaşını uğurlaması",
+      "Arkadaşını araç kullanmaması için ikna edip başka bir ulaşım yolu ayarlaması",
+      "Arkadaşının arkasından kendi aracıyla eşlik etmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Alkollü sürücüye sessiz kalmak, onun ve başkalarının hayatını riske atmasına ortak olmaktır; sorumlu kişi buna engel olmaya çalışır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-251",
+    "konu": "adap",
+    "metin": "Arka koltukta oturan yolcu \"Yol kısa, gerek yok\" diyerek emniyet kemerini takmak istememektedir. Sürücünün hangi davranışı sorumluluk bilincine uygundur?",
+    "siklar": [
+      "Yolcunun tercihine saygı duyup yola çıkması",
+      "Yolcu kemersiz olduğu için daha hızlı gidip yolu kısaltması",
+      "Yalnızca denetim noktası görünce yolcuyu uyarması",
+      "Bütün yolcular kemerini takmadan aracı hareket ettirmemesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Sürücü, aracındaki herkesin güvenliğinden sorumludur; kemersiz arka koltuk yolcusu kazada hem kendisine hem öndekilere zarar verebilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-252",
+    "konu": "adap",
+    "metin": "Yoğun trafikte sürekli şerit değiştirip araçların arasından hızla geçerek ilerleyen (\"makas atan\") sürücü için aşağıdakilerden hangisi söylenebilir?",
+    "siklar": [
+      "Araç kullanma becerisi yüksek olduğu ve boşlukları iyi değerlendirdiği için risk oluşturmamaktadır",
+      "Diğer sürücüleri ani frene zorlayarak can güvenliklerini hiçe saymaktadır",
+      "Boşlukları değerlendirerek trafiğin akışını hızlandırmaktadır",
+      "Diğer sürücülerin zamanına saygı göstermektedir"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu davranış birkaç dakika kazanmak uğruna herkesi tehlikeye atar; trafik adabının temelindeki saygı ve sorumluluk anlayışına tümüyle aykırıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-253",
+    "konu": "adap",
+    "metin": "Çevre yolunda güvenli takip mesafesi bırakarak seyreden sürücünün önündeki boşluğa yan şeritten bir araç girmiştir. Sürücünün hangi davranışı doğrudur?",
+    "siklar": [
+      "Araya giren sürücüyü korna ve selektörle uyarıp sıkıştırması",
+      "Bir daha araya girilmesin diye öndeki araca iyice yaklaşarak boşluk bırakmaması",
+      "Hızını hafifçe azaltarak takip mesafesini yeniden oluşturması",
+      "Araya giren aracı sollayıp önünde fren yapması"
+    ],
+    "dogru": 2,
+    "aciklama": "Takip mesafesi güvenlik içindir, sahiplenilecek bir alan değildir; sakin kalıp mesafeyi yeniden kurmak en doğru tepkidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-254",
+    "konu": "adap",
+    "metin": "Işıksız bir yaya geçidinde sürücü durarak bekleyen yayaya yol vermiştir. Yayanın hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Telefonuna bakarak ağır ağır yürümesi",
+      "Oyalanmadan karşıya geçmesi ve sürücüye baş ya da el işaretiyle teşekkür etmesi",
+      "Geçidin ortasında durup arkadaşını beklemesi",
+      "Karşıya geçmekten vazgeçip sürücüye hiçbir işaret vermeden kaldırımda beklemeye devam etmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Nezaket karşılıklıdır; yaya da kendisine yol veren sürücüyü gereksiz yere bekletmemeli ve küçük bir teşekkürle karşılık vermelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-255",
+    "konu": "adap",
+    "metin": "I. Sarı ışığı görünce hızlanıp kavşaktan geçmek\nII. Işık yeşile döner dönmez öndeki araca korna çalmak\nIII. Öndeki aracı geçmek için görüşün açıldığı bir yere kadar beklemek\nYukarıdaki davranışlardan hangileri sürücünün sabırsız olduğunu gösterir?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 1,
+    "aciklama": "Sarıda hızlanmak ve yeşil yanar yanmaz korna çalmak sabırsızlık belirtisidir; uygun koşul oluşana kadar beklemek ise sabırlı sürücünün davranışıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-256",
+    "konu": "adap",
+    "metin": "I. Şerit değiştirmeden önce sinyal vermek\nII. Yanında motosikletli varken cam yıkama suyunu fışkırtmak\nIII. Egzozundan yoğun duman çıkan aracı onartmadan kullanmayı sürdürmek\nYukarıdaki davranışlardan hangileri diğer yol kullanıcılarına karşı saygısızlıktır?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 2,
+    "aciklama": "Sıçrayan cam suyu motosikletlinin görüşünü bozar, yoğun egzoz dumanı da arkadakileri ve çevreyi rahatsız eder; sinyal vermek ise saygılı ve doğru bir davranıştır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-257",
+    "konu": "adap",
+    "metin": "I. Yola, acele etmeyi gerektirmeyecek kadar erken çıkmak\nII. Diğer sürücülerin hatalarını kişisel bir saldırı olarak görmemek\nIII. Çok yorgun veya aç hâldeyken uzun yola çıkmamak\nYukarıdakilerden hangileri sürücünün trafikte öfkelenme olasılığını azaltır?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 3,
+    "aciklama": "Zaman baskısı, hataları kişisel algılama, yorgunluk ve açlık öfkeyi tetikler; bu etkenlerin üçünü de ortadan kaldırmak sürücünün sakin kalmasını kolaylaştırır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-258",
+    "konu": "adap",
+    "metin": "I. Yanlışlıkla sinyal vermeyi unutan sürücünün küçük hatasını anlayışla karşılamak\nII. Sürücü olan arkadaşının kırmızı ışıkta geçmesine ses çıkarmamak\nIII. Alkollü olan yakınının direksiyona geçmesine göz yummak\nYukarıdakilerden hangileri trafikte \"hoşgörü\" olarak değerlendirilebilir?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 0,
+    "aciklama": "Hoşgörü, istemeden yapılan küçük hataları anlayışla karşılamaktır; can güvenliğini tehlikeye atan bilinçli ihlallere göz yummak hoşgörü değil, sorumsuzluktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-259",
+    "konu": "adap",
+    "metin": "Sabah okul önünde park yeri bulamayan veli, çocuğunu bırakmak üzeredir. Velinin hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Okul kapısının önünde çift sıra durup çocuğunu yol tarafındaki kapıdan indirerek hızla oradan ayrılması",
+      "Aracını biraz ileride uygun bir yere park edip çocuğuna okul kapısına kadar eşlik etmesi",
+      "Aracını yaya geçidinin üzerinde durdurup çocuğunu indirmesi",
+      "Okul servislerine ayrılan cebe girip aracını orada bırakması"
+    ],
+    "dogru": 1,
+    "aciklama": "Okul önünde düzensiz durmak hem trafiği kilitler hem de çocukların görülmesini zorlaştırır; birkaç adım yürümek herkes için daha güvenlidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-260",
+    "konu": "adap",
+    "metin": "Apartman otoparkından caddeye çıkacak olan sürücünün aracı, çıkışta kaldırımın üzerinden geçmek zorundadır. Kaldırımda yürüyen yayalar varken sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Aracın burnunu kaldırıma çıkarıp yayaları durmaya zorlamalıdır",
+      "Korna çalarak yayaların hızlanmasını istemelidir",
+      "Kaldırımın gerisinde durup yayalar geçtikten sonra çıkmalıdır",
+      "Caddedeki boşluğu kaçırmamak için hızla çıkmalıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaldırım yayalara aittir; kaldırımı kesmek zorunda olan sürücü, orada yürüyen yayalara öncelik vermelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-261",
+    "konu": "adap",
+    "metin": "Kırmızı ışıkta beklerken, yan şeritteki başka şehir plakalı aracın sürücüsü camını açıp bir adresi sormuştur. Sorulan yeri bilmeyen sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Yardımcı görünmek için bilmediği hâlde rastgele bir yol tarif etmesi",
+      "Duymamış gibi yapıp camını kapatması",
+      "Bilmediğini nazikçe söyleyip mümkünse sorabileceği bir yer önermesi",
+      "Navigasyon kullanmadığı için sürücüyü azarlaması"
+    ],
+    "dogru": 2,
+    "aciklama": "Yardımseverlik dürüstlükle birlikte anlam taşır; yanlış tarif yabancı sürücüyü daha zor bir duruma sokar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-262",
+    "konu": "adap",
+    "metin": "Trafikte başkalarının hakkına saygı göstermenin temelinde aşağıdaki düşüncelerden hangisi yer alır?",
+    "siklar": [
+      "Büyük ve güçlü aracın her zaman öncelikli olduğu",
+      "Yolların, herkesin eşit hakla kullandığı ortak alanlar olduğu",
+      "Acelesi olan sürücünün kurallardan muaf sayılacağı",
+      "Deneyimli sürücünün deneyimsizden üstün olduğu"
+    ],
+    "dogru": 1,
+    "aciklama": "Yol kimsenin özel mülkü değildir; aracı, yaşı veya deneyimi ne olursa olsun herkes aynı haklara sahiptir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-263",
+    "konu": "adap",
+    "metin": "Bir hastanenin önünden geçmekte olan sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Yayaları uyarmak için kısa aralıklarla korna çalması",
+      "Bölgeyi çabuk geçmek için hızlanması",
+      "Acil servis girişinin önünde durup yolcu beklemesi",
+      "Zorunlu olmadıkça korna çalmadan, yavaş ve sessiz biçimde geçmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Hastane çevresinde gürültü hastaları rahatsız eder; acil servis girişinin açık tutulması ise hayati önem taşır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-264",
+    "konu": "adap",
+    "metin": "Park hâlindeki aracına çarpıp durmadan uzaklaşan bir otomobili gören sürücünün, hakkını ararken izleyeceği doğru yol hangisidir?",
+    "siklar": [
+      "Aracın plakasını not edip durumu kolluk kuvvetine bildirmek",
+      "Aracın peşine düşüp önünü keserek durdurmak",
+      "Aracı yakalayıp sürücüsünden zorla para istemek",
+      "Plakayı sosyal medyada paylaşıp sürücüyü hedef göstererek kendi cezasını vermek"
+    ],
+    "dogru": 0,
+    "aciklama": "Haklı olmak kişiye kendi cezasını kesme yetkisi vermez; kovalamaca yeni kazalara, yüzleşme ise kavgaya yol açabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-265",
+    "konu": "adap",
+    "metin": "Aracına döndüğünde, başka bir aracın kendi çıkışını kapatacak biçimde park edildiğini gören sürücünün hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Engelleyen aracın lastiklerinin havasını indirmesi",
+      "Engelleyen aracın kaportasını anahtarla çizmesi",
+      "Araç sahibi gelene kadar beklemesi, gelince de üzerine yürüyüp hakaret etmesi",
+      "Araç sahibine ulaşmaya çalışması, ulaşamazsa durumu yetkililere bildirmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Uğranılan haksızlık, karşılık olarak zarar vermeyi veya hakareti haklı çıkarmaz; sorun medeni ve yasal yollarla çözülmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-266",
+    "konu": "adap",
+    "metin": "Önünde yavaş ilerleyen aracın plakasına bakıp \"Bu şehrin sürücüleri zaten hep böyle kullanır.\" diyen sürücünün tutumu aşağıdakilerden hangisiyle açıklanır?",
+    "siklar": [
+      "Önyargı",
+      "Empati",
+      "Öz eleştiri",
+      "Diğerkâmlık"
+    ],
+    "dogru": 0,
+    "aciklama": "Kişileri tanımadan plakasına, yaşına veya cinsiyetine göre yargılamak önyargıdır ve trafikte gereksiz öfkeyi besler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-267",
+    "konu": "adap",
+    "metin": "Kırmızı ışıkta beklerken yan şeritteki aracın sürücüsü motoru bağırtarak yarış teklif eder gibi davranmaktadır. Trafik adabına sahip sürücü ışık yeşile döndüğünde nasıl davranır?",
+    "siklar": [
+      "Geri kalmamak için gaza sonuna kadar basar",
+      "Kışkırtmaya aldırmadan olağan biçimde hareket eder",
+      "Yan aracın önüne kırarak yolunu keser",
+      "Camı açıp diğer sürücüyle sözlü tartışmaya girer ve ardından yarışı kabul eder"
+    ],
+    "dogru": 1,
+    "aciklama": "Yol yarış pisti değildir; olgun sürücü, başkalarının kışkırtmasıyla kendisini ve çevresindekileri tehlikeye atmaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-268",
+    "konu": "adap",
+    "metin": "İki şeridin birleştiği noktada yan yana gelen iki sürücü de diğerine yol vermeyi reddetmiş, araçlarını aynaları birbirine değecek kadar yaklaştırarak ilerlemeyi sürdürmüştür. Sürücülerin bu tutumu aşağıdakilerden hangisiyle ifade edilir?",
+    "siklar": [
+      "Hoşgörü",
+      "Yardımlaşma",
+      "İnatlaşma",
+      "Nezaket"
+    ],
+    "dogru": 2,
+    "aciklama": "Küçük bir yol verme davranışıyla çözülecek durumu güç gösterisine çevirmek inatlaşmadır ve çoğu zaman kazayla sonuçlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-269",
+    "konu": "adap",
+    "metin": "Muayene sırasında, aracının far ayarının bozuk olduğunu ve karşıdan gelenlerin gözünü aldığını öğrenen sürücünün hangi davranışı sorumluluk bilincine uygundur?",
+    "siklar": [
+      "Kendi görüşü iyi olduğu için durumu önemsememesi",
+      "Selektör yaparak uyaran sürücülere aynı biçimde karşılık vermesi",
+      "Geceleri yalnızca sis lambalarıyla seyretmesi",
+      "En kısa sürede far ayarını yaptırması"
+    ],
+    "dogru": 3,
+    "aciklama": "Aracın bakımı yalnızca sürücünün konforu için değil, başkalarının güvenliği için de yapılır; kusuru bilerek sürdürmek sorumsuzluktur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-270",
+    "konu": "adap",
+    "metin": "Belediye otobüsünde yolculuk eden kişi, şoförün kullandığı güzergâhtan memnun kalmamıştır. Bu yolcunun hangi davranışı trafik adabına uygundur?",
+    "siklar": [
+      "Araç seyir hâlindeyken şoförle yüksek sesle tartışarak güzergâhı değiştirmesini istemesi",
+      "Şoförün dikkatini çekmek için sürücü bölmesine vurması",
+      "Diğer yolcuları şoföre karşı kışkırtması",
+      "Şikâyetini araç durduğunda sakin bir dille iletmesi veya ilgili birime bildirmesi"
+    ],
+    "dogru": 3,
+    "aciklama": "Seyir hâlindeki şoförle tartışmak onun dikkatini dağıtır ve bütün yolcuları tehlikeye atar; şikâyetin de bir yeri ve yolu vardır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-271",
+    "konu": "adap",
+    "metin": "Şehir içinde bisikletiyle yolculuk eden bir kişinin aşağıdaki davranışlarından hangisi trafik adabına uygundur?",
+    "siklar": [
+      "Kalabalık kaldırımda yayaların arasından hızla ilerlemesi",
+      "Bisiklet yolu varsa onu kullanması ve dönüşlerde niyetini el işaretiyle bildirmesi",
+      "Daha kısa olduğu için tek yönlü yola ters yönden girmesi",
+      "Kulaklıkla yüksek sesle müzik dinleyerek şeritler arasında işaret vermeden gidip gelmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Bisikletli de trafiğin bir parçasıdır; kendi alanını kullanmak ve niyetini bildirmek hem kendisini hem çevresindekileri korur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-272",
+    "konu": "adap",
+    "metin": "Bir toplumdaki yol kullanıcılarının trafikte benimsediği ortak değer, tutum ve davranış biçimlerinin bütününe ne ad verilir?",
+    "siklar": [
+      "Trafik kültürü",
+      "Trafik yoğunluğu",
+      "Trafik tescili",
+      "Trafik zabıtası"
+    ],
+    "dogru": 0,
+    "aciklama": "Trafik kültürü, toplumun trafikteki davranış alışkanlıklarını ve bu alışkanlıkların dayandığı değerleri ifade eder.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-273",
+    "konu": "adap",
+    "metin": "Yazılı kurallar trafikte karşılaşılabilecek her durumu tek tek düzenleyemez. Açık bir kuralın bulunmadığı bir durumda sürücüye en doğru biçimde yol gösteren aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Aracının motor gücü",
+      "Sağduyu ve karşılıklı saygı",
+      "Sürücü belgesinin eskiliği",
+      "O anki ruh hâli"
+    ],
+    "dogru": 1,
+    "aciklama": "Trafik adabı, kuralların sustuğu yerde devreye girer; sağduyu ve saygıyla hareket eden sürücü kimseyi mağdur etmeden çözüm bulur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-274",
+    "konu": "adap",
+    "metin": "Dalgınlıkla kırmızı ışığı geç fark edip son anda durabilen ve bir kazayı kıl payı atlatan sürücünün, olayın ardından hangi tutumu doğrudur?",
+    "siklar": [
+      "\"Bir şey olmadı\" diyerek olayı hemen unutması",
+      "Kendi payına düşen hatayı düşünüp bir daha yaşamamak için ders çıkarması",
+      "Işığın süresini ve kavşağın düzenini suçlayıp kendisini tamamen haklı görmesi",
+      "Şansına güvenerek aynı biçimde sürmeye devam etmesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Ucuz atlatılan olaylar birer uyarıdır; kendini eleştirebilen sürücü bunlardan ders çıkarır ve davranışını düzeltir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-275",
+    "konu": "adap",
+    "metin": "Uzun yolda arka koltuktaki çocuklar kavga etmeye başlamış ve sürücünün dikkati iyice dağılmıştır. Sürücünün en doğru davranışı hangisidir?",
+    "siklar": [
+      "Güvenli bir yerde durup çocuklarla araç dururken ilgilenmesi",
+      "Seyir hâlindeyken arkaya dönerek çocukları ayırmaya çalışması",
+      "Bir an önce varmak için hızını artırması",
+      "Dikiz aynasından sürekli çocukları izleyerek yola devam etmesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Dikkati bölünmüş sürücü herkes için tehlikedir; sorunu çözmenin güvenli yolu önce aracı uygun bir yerde durdurmaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-276",
+    "konu": "adap",
+    "metin": "Otoyolda ineceği çıkışı kaçırdığını fark eden sürücünün, hatasının bedelini başkalarına ödetmeyen davranışı hangisidir?",
+    "siklar": [
+      "Emniyet şeridinde geri geri giderek çıkışa dönmesi",
+      "Ani frenle şeritleri keserek çıkışa yönelmesi",
+      "Yoluna devam edip bir sonraki çıkıştan geri dönmesi",
+      "Sol şeritte durup uygun bir boşluk beklemesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaçırılan çıkış birkaç dakikalık bir kayıptır; ani ve kural dışı manevralar ise başkalarının hayatını tehlikeye atar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-277",
+    "konu": "adap",
+    "metin": "Engelli park yerinin yanındaki taralı alana motosikletini bırakan sürücü için aşağıdakilerden hangisi söylenebilir?",
+    "siklar": [
+      "Park yerinin çizgileri içine girmediği için kimsenin hakkını çiğnememiştir",
+      "Boş duran bir alanı değerlendirerek yer kazandırmıştır",
+      "Engelli sürücünün aracını korumaya almıştır",
+      "Engelli sürücünün araca binip inmesi için gereken alanı işgal etmiştir"
+    ],
+    "dogru": 3,
+    "aciklama": "Taralı alan, tekerlekli sandalyenin araca yanaşabilmesi için bırakılır; burası kapatılırsa engelli sürücü aracına binemez veya inemez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-278",
+    "konu": "adap",
+    "metin": "Üç şeritli otoyolda, sağ şeritler boş olduğu hâlde en sol şeritte düşük hızla seyretmeyi sürdüren sürücünün davranışı nasıl değerlendirilir?",
+    "siklar": [
+      "Hız yapanları yavaşlattığı için trafik güvenliğine katkı sağlayan ve örnek alınması gereken bir davranıştır",
+      "Arkadan gelenlerin geçişini zorlaştıran ve şeridi gereksiz yere işgal eden bir davranıştır",
+      "Sağ şeridi boş bıraktığı için diğer sürücülere gösterilen bir inceliktir",
+      "Geçiş üstünlüğü bulunan araçların yolunu açan bir davranıştır"
+    ],
+    "dogru": 1,
+    "aciklama": "Sol şerit geçme içindir; orayı gereksiz yere tutmak diğer sürücüleri sağdan geçmek gibi hatalı davranışlara iter ve gerginlik yaratır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-279",
+    "konu": "adap",
+    "metin": "Hekiminin yazdığı ilacın prospektüsünde \"uyku hâli yapabilir\" uyarısını okuyan sürücünün sorumlu davranışı hangisidir?",
+    "siklar": [
+      "İlacı yola çıkmadan hemen önce alıp yolculuğa başlaması",
+      "Uykusu gelirse camı açarak yola devam etmesi",
+      "İlaç hekim tarafından reçete edildiği için hiçbir sakınca görmeden araç kullanması",
+      "Hekimine danışması ve ilacın etkisi altındayken araç kullanmaması"
+    ],
+    "dogru": 3,
+    "aciklama": "Dikkati ve tepki süresini etkileyen ilaçlar sürücüyü başkaları için de tehlikeli kılar; sorumlu sürücü bu riski göze almaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "adp-280",
+    "konu": "adap",
+    "metin": "Trafik adabını benimseyerek araç kullanmanın sürücünün kendisine sağladığı yarar aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Daha az gerginlik yaşaması ve daha güvenli yolculuk etmesi",
+      "Trafik cezalarından muaf tutulması",
+      "Kavşaklarda geçiş üstünlüğü kazanması",
+      "Zorunlu trafik sigortası yaptırmak zorunda kalmaması"
+    ],
+    "dogru": 0,
+    "aciklama": "Sabırlı, saygılı ve hoşgörülü sürücü daha az çatışma yaşar, daha az hata yapar; bu da yolculuğunu daha huzurlu ve güvenli kılar.",
+    "kaynak": "ozgun"
+  }
+]

@@ -1,0 +1,1248 @@
+[
+  {
+    "id": "trf-401",
+    "konu": "trafik",
+    "metin": "Yerleşim yeri dışındaki bölünmüş yolda saatte 110 kilometre hızla seyreden bir otomobil sürücüsü, yerleşim yerinin başladığını bildiren levhayı geçiyor. Hızla ilgili başka bir işaret bulunmadığına göre sürücü hızını saatte en fazla kaç kilometreye düşürmelidir?",
+    "siklar": [
+      "50",
+      "70",
+      "90",
+      "110"
+    ],
+    "dogru": 0,
+    "aciklama": "Aksine bir işaret yoksa yerleşim yeri içinde otomobiller için azami hız saatte 50 kilometredir; yolun bölünmüş olması bu sınırı değiştirmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-402",
+    "konu": "trafik",
+    "metin": "Otomobiller için aksine bir işaret bulunmadığında geçerli olan azami hızlarla ilgili,\nI. Yerleşim yeri içinde saatte 50 kilometre\nII. Şehirler arası çift yönlü karayolunda saatte 110 kilometre\nIII. Yerleşim yeri dışındaki bölünmüş yolda saatte 90 kilometre\neşleştirmelerinden hangileri doğrudur?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 0,
+    "aciklama": "Otomobilin azami hızı yerleşim yeri içinde 50, şehirler arası çift yönlü karayolunda 90, bölünmüş yolda 110 km/saattir; II ve III yer değiştirilerek verilmiştir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-403",
+    "konu": "trafik",
+    "metin": "Aşağıdakilerden hangisi, sürücülerin hızlarını azaltmak zorunda oldukları yerlerden biri değildir?",
+    "siklar": [
+      "Dar yollar ile dar köprü ve menfezlere yaklaşılan kesimler",
+      "Yapım ve onarım çalışması yapılan yol kesimleri",
+      "Yaya geçitlerine ve hemzemin geçitlere yaklaşılan kesimler",
+      "Görüşün açık olduğu, düz ve boş bölünmüş yol kesimleri"
+    ],
+    "dogru": 3,
+    "aciklama": "Yaya geçidi, hemzemin geçit, dar yol ve onarım alanlarına yaklaşırken hız azaltılır; görüşü açık düz yol kesimi bu yerlerden değildir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-404",
+    "konu": "trafik",
+    "metin": "Yerleşim yeri içindeki bir caddede, üzerinde \"70\" yazan azami hız sınırlaması levhası bulunmaktadır. Bu levhadan sonra bir otomobil sürücüsü saatte en fazla kaç kilometre hızla gidebilir?",
+    "siklar": [
+      "50",
+      "70",
+      "90",
+      "110"
+    ],
+    "dogru": 1,
+    "aciklama": "Levha ile belirlenen hız sınırı genel hız sınırından önce gelir; levha 70 gösteriyorsa bu kesimde azami hız 70 km/saattir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-405",
+    "konu": "trafik",
+    "metin": "Aksine bir işaret bulunmayan şehirler arası çift yönlü karayolunda, arkasına römork takılmış bir otomobilin azami hızı saatte kaç kilometredir?",
+    "siklar": [
+      "60",
+      "70",
+      "80",
+      "90"
+    ],
+    "dogru": 2,
+    "aciklama": "Römork takmış araçların azami hızı, aynı cins römorksuz araca göre saatte 10 km düşüktür; otomobil için 90 - 10 = 80 km/saat olur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-406",
+    "konu": "trafik",
+    "metin": "Sürücünün tehlikeyi fark ettiği an ile ayağını fren pedalına basıncaya kadar geçen sürede aracın kat ettiği yola ne ad verilir?",
+    "siklar": [
+      "Reaksiyon (intikal) mesafesi",
+      "Görüş mesafesi",
+      "Fren mesafesi",
+      "Takip mesafesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Tehlikenin görülmesi ile frene basılması arasında alınan yol reaksiyon mesafesidir; duruş mesafesi bu mesafe ile fren mesafesinin toplamıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-407",
+    "konu": "trafik",
+    "metin": "Öndeki aracın bir yol kenarı direğinin hizasından geçtiğini gören sürücü \"seksen sekiz, seksen dokuz\" diye saymaya başlıyor ve sayma bitmeden kendisi de aynı direğin hizasına ulaşıyor. Bu durumda sürücü ne yapmalıdır?",
+    "siklar": [
+      "Takip mesafesi yeterli olduğu için aynı hızla devam etmelidir.",
+      "Öndeki araca daha fazla yaklaşarak onu hızlanmaya ya da sağa çekilmeye zorlamalıdır.",
+      "Hemen sol şeride geçerek öndeki aracı geçmelidir.",
+      "Takip mesafesi yetersiz olduğu için öndeki araçla arasındaki mesafeyi artırmalıdır."
+    ],
+    "dogru": 3,
+    "aciklama": "\"88-89\" sayma yöntemi yaklaşık iki saniyelik güvenli aralığı ölçer; sayma bitmeden aynı noktaya varılıyorsa mesafe yetersizdir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-408",
+    "konu": "trafik",
+    "metin": "Yerleşim yeri dışında kol (konvoy) hâlinde seyreden araçların sürücüleri, araçları arasında ne kadar açıklık bırakmak zorundadır?",
+    "siklar": [
+      "Kendilerini geçmek isteyen araçların güvenle girebileceği kadar",
+      "Yalnızca bir motosikletin sığabileceği kadar",
+      "Bir araç boyunun yarısı kadar",
+      "Araya başka hiçbir aracın giremeyeceği kadar az"
+    ],
+    "dogru": 0,
+    "aciklama": "Kol hâlinde seyreden araçlar arasında, geçiş yapan araçların güvenle girebileceği kadar açıklık bırakılması zorunludur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-409",
+    "konu": "trafik",
+    "metin": "Takip mesafesiyle ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+    "siklar": [
+      "Yorgun veya dikkati azalmış sürücü, öndeki araçla arasını daha çok açmalıdır.",
+      "Araç hızı arttıkça takip mesafesi kısaltılabilir.",
+      "Güvenli takip mesafesi, kilometre cinsinden saatteki hızın en az yarısı kadar metredir.",
+      "Lastikleri aşınmış bir araçla seyredilirken mesafe daha fazla tutulmalıdır."
+    ],
+    "dogru": 1,
+    "aciklama": "Hız arttıkça duruş mesafesi uzadığından takip mesafesinin kısaltılması değil artırılması gerekir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-410",
+    "konu": "trafik",
+    "metin": "Kuru bir yolda saatte 100 kilometre hızla seyreden sürücü, öndeki aracı 30 metre arkasından izlemektedir. Takip mesafesi kuralına uyabilmesi için aradaki mesafeyi en az kaç metre daha artırmalıdır?",
+    "siklar": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "dogru": 3,
+    "aciklama": "100 km/saat hızda takip mesafesi en az 50 metredir; 30 metreden izleyen sürücü mesafeyi en az 20 metre artırmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-411",
+    "konu": "trafik",
+    "metin": "İki yönlü bir karayolunda tepe üstüne yaklaşırken önünde çok yavaş giden bir kamyon bulunan otomobil sürücüsü nasıl davranmalıdır?",
+    "siklar": [
+      "Karşıdan araç gelmediğini varsayarak, tepeye varmadan hızla sol şeride çıkıp kamyonu geçmelidir.",
+      "Korna çalarak kamyonu uyarmalı ve hemen geçmeye başlamalıdır.",
+      "Tepe üstü aşılıp karşı yönün görüşü açılıncaya kadar geçme yapmadan kamyonu izlemelidir.",
+      "Kamyonun sağındaki banketten yararlanarak geçmelidir."
+    ],
+    "dogru": 2,
+    "aciklama": "Görüşün yetersiz olduğu tepe üstlerinde öndeki aracı geçmek yasaktır; sürücü görüş açılana kadar beklemelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-412",
+    "konu": "trafik",
+    "metin": "Çok şeritli bir caddede, yan şeritteki aracın yaya geçidi önünde yavaşlayıp durduğunu gören sürücü ne yapmalıdır?",
+    "siklar": [
+      "Korna çalarak yayaları uyarmalı ve duran aracın yanından geçmelidir.",
+      "Şerit değiştirip duran aracın önüne geçerek, geçide yaya girmeden yoluna devam etmelidir.",
+      "Kendi şeridi boş olduğu için hızını değiştirmeden geçide girmelidir.",
+      "Geçitte yaya olabileceğini düşünerek yavaşlamalı ve duran aracı geçmeden durmalıdır."
+    ],
+    "dogru": 3,
+    "aciklama": "Yaya geçidinde yayalara yol vermek için duran veya yavaşlayan aracı geçmek yasaktır; görülmeyen bir yaya geçitte olabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-413",
+    "konu": "trafik",
+    "metin": "Azami hız sınırının saatte 90 kilometre olduğu bir yolda, saatte 85 kilometre hızla giden aracı geçmek isteyen sürücü için aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Geçme sırasında da azami hız sınırını aşamaz.",
+      "Yalnızca gündüz saatlerinde hız sınırını aşarak geçebilir.",
+      "Geçmeyi çabuk bitirmek için hız sınırını en çok 20 kilometre aşabilir.",
+      "Geçme süresince hız sınırlamasına bağlı değildir."
+    ],
+    "dogru": 0,
+    "aciklama": "Öndeki aracı geçmek hız sınırını aşma hakkı vermez; geçme, o yol için belirlenen azami hız içinde yapılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-414",
+    "konu": "trafik",
+    "metin": "Dar bir taşıt yolunda ağır ve yavaş seyreden kamyonun sürücüsü, arkasında kendisini geçmek isteyen araçların biriktiğini fark ederse ne yapmalıdır?",
+    "siklar": [
+      "Geçilmeyi önlemek için yolun ortasından seyretmelidir.",
+      "Sağa yanaşmalı, gerekirse yavaşlayarak veya durarak geçilmeyi kolaylaştırmalıdır.",
+      "Arkadaki araçlardan kurtulmak için hızını artırmalıdır.",
+      "Sol dönüş ışığını yakarak arkadakilere, yol uygun olsa bile geçmemelerini bildirmelidir."
+    ],
+    "dogru": 1,
+    "aciklama": "Dar yollarda yavaş giden araç sürücüleri, geçilirken sağa yanaşmak, gerekirse yavaşlamak ve durmak zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-415",
+    "konu": "trafik",
+    "metin": "Öndeki aracı geçmek isteyen bir sürücünün yapması gereken,\nI. Sola dönüş ışığını yakmak\nII. Aynalardan arkayı, ileriden karşı yönü kontrol etmek\nIII. Sol şeride geçip geçilecek araçla arasında yeterli açıklık bırakarak ilerlemek\nişlemlerinin doğru sıralaması hangisidir?",
+    "siklar": [
+      "I - II - III",
+      "I - III - II",
+      "II - I - III",
+      "III - II - I"
+    ],
+    "dogru": 2,
+    "aciklama": "Önce yol ve trafik durumu kontrol edilir, sonra işaret verilir, en son sol şeride geçilerek geçme yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-416",
+    "konu": "trafik",
+    "metin": "İki yönlü bir karayolunda, önünüzdeki otomobil onun da önündeki kamyonu geçmek için sol şeride çıkmış durumdadır. Bu durumda siz ne yapmalısınız?",
+    "siklar": [
+      "Otomobil ile kamyonun arasına girerek geçmelisiniz.",
+      "Selektör yaparak otomobilin sağa çekilip yol vermesini istemeli ve onu da kamyonla birlikte geçmelisiniz.",
+      "Önünüzdeki otomobil geçmesini tamamlayıp sağ şeride dönene kadar geçmeye başlamamalısınız.",
+      "Otomobilin hemen arkasına takılarak iki aracı birlikte geçmelisiniz."
+    ],
+    "dogru": 2,
+    "aciklama": "Başka bir aracı geçmekte olan araç geçilmez; sürücü, öndeki aracın geçme işlemini bitirmesini beklemelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-417",
+    "konu": "trafik",
+    "metin": "İki yönlü trafiğin kullanıldığı üç şeritli bir yolda seyreden sürücü için aşağıdakilerden hangisi yasaktır?",
+    "siklar": [
+      "Geçmeyi tamamladıktan sonra sağ şeride dönmek",
+      "Öndeki aracı geçmek için ortadaki şeridi kullanmak",
+      "Normal seyrini en sağdaki şeritten yapmak",
+      "Öndeki aracı geçmek için en soldaki şeride girmek"
+    ],
+    "dogru": 3,
+    "aciklama": "İki yönlü üç şeritli yollarda geçme için yalnızca orta şerit kullanılabilir; karşı yöne ait olan en soldaki şeride girilmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-418",
+    "konu": "trafik",
+    "metin": "İki yönlü, dört şeritli ve ayırıcısı bulunmayan bir yolda kendi yönüne ait iki şeridin de araçlarla dolu olduğunu gören sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Karşı yönden gelen trafiğe ayrılmış şeritlere girmeden kendi şeridinde ilerlemelidir.",
+      "Karşı yön boşsa oradaki şeritlerden birini kullanarak öne geçebilir.",
+      "Karşı yönün yalnızca kendine yakın olan şeridini, karşıdan araç gelmiyorsa geçme için kullanabilir.",
+      "Dörtlü flaşörlerini yakarak karşı yönün şeritlerinden ilerleyebilir."
+    ],
+    "dogru": 0,
+    "aciklama": "İki yönlü dört veya daha fazla şeritli yollarda, karşı yönden gelen trafiğe ayrılan şeritlere girmek yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-419",
+    "konu": "trafik",
+    "metin": "Şerit çizgileriyle ayrılmış bir yolda, aracını şerit çizgisini ortalayarak iki şeridi birden kaplayacak biçimde süren sürücünün bu davranışı için hangisi söylenebilir?",
+    "siklar": [
+      "Yalnızca gece saatlerinde yasaktır.",
+      "Şerit izleme kuralına aykırıdır; araç tek bir şeridin içinde sürülmelidir.",
+      "Diğer sürücülerin geçmesini kolaylaştırdığı ve yolu dengeli kullandığı için doğru bir davranıştır.",
+      "Yol boşsa kurallara uygundur."
+    ],
+    "dogru": 1,
+    "aciklama": "Sürücüler şeridi izlemek zorundadır; iki şeridi birden kullanmak (şerit ihlali) yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-420",
+    "konu": "trafik",
+    "metin": "Trafiğin yoğun olduğu çok şeritli bir yolda, öne geçebilmek için sürekli şerit değiştirerek araçların arasından ilerleyen sürücü hakkında hangisi doğrudur?",
+    "siklar": [
+      "Yalnızca yerleşim yeri içinde kural ihlali yapmış sayılır.",
+      "Dönüş ışıklarını kullandığı sürece kurallara uygun davranmaktadır.",
+      "Trafiği tehlikeye düşürdüğü için kural ihlali yapmaktadır.",
+      "Trafik akışını hızlandırdığı için doğru davranmaktadır."
+    ],
+    "dogru": 2,
+    "aciklama": "Gereksiz yere ve trafiği tehlikeye sokacak biçimde ardı ardına şerit değiştirmek yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-421",
+    "konu": "trafik",
+    "metin": "Kavşağa yaklaşırken yere çizilmiş oklarla yön şeritlerine ayrılmış bir yolda, sola dönüş şeridine yanlışlıkla giren ve aslında doğru gitmek isteyen sürücü ne yapmalıdır?",
+    "siklar": [
+      "Kavşağın içinde şerit değiştirerek doğru gitmelidir.",
+      "Şeridinde durup dörtlü flaşörlerini yakarak yan şeritteki araçlardan doğru gitmek için yol istemelidir.",
+      "Geri giderek doğru şeride girmelidir.",
+      "Bulunduğu şeridin gösterdiği yöne dönmeli, güzergâhını daha sonra düzeltmelidir."
+    ],
+    "dogru": 3,
+    "aciklama": "Kavşaklarda sürücüler girdikleri şeridin yönünde ilerlemek zorundadır; kavşak içinde şerit değiştirilmez ve geri gidilmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-422",
+    "konu": "trafik",
+    "metin": "Yalnızca toplu taşıma araçlarına ayrıldığı levha ve yer işaretleriyle belirtilmiş bir şerit için aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Bu şerit, ayrıldığı araçlar dışındaki araçlarla seyir için kullanılamaz.",
+      "Otomobiller bu şeridi yalnızca öndeki aracı geçmek için kullanabilir.",
+      "Gece saatlerinde bütün araçlar bu şeritten seyredebilir.",
+      "Trafik sıkışıkken bütün araçlar bu şeridi kullanabilir."
+    ],
+    "dogru": 0,
+    "aciklama": "Belirli araçlara ayrılan şeritler, levhada aksi belirtilmedikçe yalnızca o araçlar tarafından kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-423",
+    "konu": "trafik",
+    "metin": "Kavşaklarda yapılan sağa ve sola dönüşlerde aracın izlemesi gereken kavis (yay) hangi seçenekte doğru verilmiştir?",
+    "siklar": [
+      "Her iki dönüşte de geniş kavis",
+      "Sağa dönüşte dar kavis - sola dönüşte geniş kavis",
+      "Sağa dönüşte geniş kavis - sola dönüşte dar kavis",
+      "Her iki dönüşte de dar kavis"
+    ],
+    "dogru": 1,
+    "aciklama": "Sağa dönüşler dar, sola dönüşler ise karşı yönün şeridine taşmayacak şekilde geniş kavisle yapılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-424",
+    "konu": "trafik",
+    "metin": "Işıklı işaret ve görevli bulunmayan bir kavşakta sola dönecek olan sürücü,\nI. Karşı yönden gelip doğru geçmekte olan araçlara\nII. Sağından gelen araçlara\nIII. Arkasından gelen ve kendisini izleyen araçlara\nyukarıdakilerden hangilerine ilk geçiş hakkını vermek zorundadır?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 1,
+    "aciklama": "Sola dönen sürücü, karşıdan gelen ve sağdan gelen araçların geçmesini bekler; arkadan gelen araçlar ise dönen aracı bekler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-425",
+    "konu": "trafik",
+    "metin": "Dönel kavşakta ada çevresinde dönerek geldiği yöne geri dönecek (U dönüşü yapacak) olan sürücü, kavşağa girerken hangi şeridi izlemelidir?",
+    "siklar": [
+      "En sağdaki şeridi",
+      "Hangi şerit boşsa onu",
+      "Orta adaya yakın olan sol şeridi",
+      "Sağ ve sol şeridi birlikte"
+    ],
+    "dogru": 2,
+    "aciklama": "Dönel kavşakta sola veya geriye dönecek sürücüler adaya yakın (sol) şeridi, sağa dönecek olanlar sağ şeridi izler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-426",
+    "konu": "trafik",
+    "metin": "Geriye dönüş (U dönüşü) yapmak isteyen sürücü için aşağıdakilerden hangisi yanlıştır?",
+    "siklar": [
+      "Dönüş niyetini önceden işaretle bildirmelidir.",
+      "Görüşün yetersiz olduğu dönemeç ve tepe üstlerinde bu dönüşü yapmamalıdır.",
+      "Dönüşün levha ile yasaklanmamış olması gerekir.",
+      "Yol yoğunsa diğer araçları durmaya zorlayarak dönüşünü yapabilir."
+    ],
+    "dogru": 3,
+    "aciklama": "Geriye dönüş, ancak yasaklanmamış yerlerde ve trafiği engellemeden, tehlikeye düşürmeden yapılabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-427",
+    "konu": "trafik",
+    "metin": "Tek yönlü bir yolda geri gitme (geri manevra) hangi durumda yapılabilir?",
+    "siklar": [
+      "Yalnızca duraklama veya park etme manevrası sırasında",
+      "Yolun sonuna kadar gitmemek için, dörtlü flaşör yakılarak",
+      "Kaçırılan bir sokağa dönebilmek için istenildiği kadar",
+      "Arkadan gelen araç bulunmadığı her durumda"
+    ],
+    "dogru": 0,
+    "aciklama": "Tek yönlü yollarda geri gitmek, duraklama veya park etme manevraları dışında yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-428",
+    "konu": "trafik",
+    "metin": "Dönüş ışıklarının kullanılma zamanıyla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "İşaret, direksiyon çevrilmeye başlandığı anda verilmelidir.",
+      "İşaret manevradan önce verilmeli, manevra boyunca sürmeli ve sonunda kapatılmalıdır.",
+      "Manevra bittikten sonra, arkadakilerin anlaması için işaret bir süre daha yanık bırakılmalıdır.",
+      "Yol boşsa dönüşlerde işaret vermeye gerek yoktur."
+    ],
+    "dogru": 1,
+    "aciklama": "Dönüş ve şerit değiştirme niyeti önceden bildirilir; işaret manevra boyunca devam eder ve manevra bitince söndürülür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-429",
+    "konu": "trafik",
+    "metin": "Görev hâlindeki bir itfaiye aracı ile suçlu takip eden bir polis aracı aynı anda bir kavşağa yaklaşmaktadır. Bu iki araçtan hangisi kavşaktan önce geçer?",
+    "siklar": [
+      "Kavşağa sağdan yaklaşan araç",
+      "Hızı daha yüksek olan araç",
+      "İtfaiye aracı",
+      "Polis aracı"
+    ],
+    "dogru": 2,
+    "aciklama": "Geçiş üstünlüğüne sahip araçlar arasındaki sırada itfaiye araçları, zabıta araçlarından önce gelir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-430",
+    "konu": "trafik",
+    "metin": "Trafik işareti ve görevli bulunmayan bir kavşakta karşılaşan iş makinesi ile kamyondan hangisi diğerine yol vermelidir?",
+    "siklar": [
+      "Yükü ağır olan araç diğerine yol verir.",
+      "Kamyon iş makinesine yol verir.",
+      "Kavşağa hızlı yaklaşan yavaş olana yol verir.",
+      "İş makinesi kamyona yol verir."
+    ],
+    "dogru": 3,
+    "aciklama": "Kontrolsüz kavşaklarda iş makinesi sürücüleri diğer motorlu araçlara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-431",
+    "konu": "trafik",
+    "metin": "Işıklı kavşakta yeşil ışık yanarken ilerleyen sürücü, yan yoldan sireni ve tepe lambası açık bir cankurtaranın kavşağa yaklaştığını fark ediyor. Sürücü ne yapmalıdır?",
+    "siklar": [
+      "Yeşil ışık yansa bile durup cankurtaranın geçmesini beklemelidir.",
+      "Işık kendisine yeşil yandığı için yoluna devam etmelidir.",
+      "Hızlanarak cankurtarandan önce kavşağı geçmelidir.",
+      "Kavşağın ortasında durarak cankurtaranı beklemelidir."
+    ],
+    "dogru": 0,
+    "aciklama": "Geçiş üstünlüğü hakkını kullanan araçlara, ışık yeşil olsa da bütün sürücüler ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-432",
+    "konu": "trafik",
+    "metin": "\"DUR\" levhası bulunan bir kavşağa gelen sürücü, kesişen yolun tamamen boş olduğunu görmektedir. Sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Yol boş olduğu için yalnızca hızını azaltıp vites küçülterek durmadan geçmesi yeterlidir.",
+      "Yol boş olsa da aracını tam olarak durdurmalı, yolu kontrol ettikten sonra geçmelidir.",
+      "Korna çalarak durmadan geçmelidir.",
+      "Yol boş olduğu için yavaşlamadan geçebilir."
+    ],
+    "dogru": 1,
+    "aciklama": "DUR levhası kesin durmayı gerektirir; sürücü yol boş görünse bile durmalı ve kontrol ettikten sonra hareket etmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-433",
+    "konu": "trafik",
+    "metin": "Işıklı kavşakta yeşil ışıkta sağa dönen sürücü, girdiği yolun yaya geçidinden kendilerine yanan yeşil ışıkla geçmekte olan yayalarla karşılaşırsa ne yapmalıdır?",
+    "siklar": [
+      "Yayaların arasındaki boşluktan yavaşça geçmelidir.",
+      "Kendisine de yeşil yandığı için yayaları durdurarak geçmelidir.",
+      "Durup yayaların geçmesini beklemelidir.",
+      "Korna çalarak yayaların hızlanmasını sağlamalıdır."
+    ],
+    "dogru": 2,
+    "aciklama": "Dönüş yapan sürücüler, girecekleri yolu kurallara uygun olarak geçmekte olan yayalara ilk geçiş hakkını vermek zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-434",
+    "konu": "trafik",
+    "metin": "Trafik işareti ve görevli bulunmayan bir kavşağa aynı anda gelen iki araçtan otomobil soldan, kamyon ise sağdan yaklaşmaktadır. İkisi de doğru gideceğine göre hangisi önce geçer?",
+    "siklar": [
+      "Küçük ve hızlı olduğu için otomobil",
+      "Kavşağa girerken önce korna çalan araç",
+      "Sürücüsü daha deneyimli olan araç",
+      "Sağdan gelen kamyon"
+    ],
+    "dogru": 3,
+    "aciklama": "Kontrolsüz kavşaklarda motorlu araçlardan soldaki, sağdan gelene yol verir; aracın büyüklüğü bu kuralı değiştirmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-435",
+    "konu": "trafik",
+    "metin": "Kırmızı ışıkta bekleyen sürücüye yeşil ışık yandığında, önceki ışıkta kavşağa girmiş bazı araçların hâlâ kavşağı boşaltamadığı görülmektedir. Sürücü ne yapmalıdır?",
+    "siklar": [
+      "Kavşak içindeki araçların kavşağı boşaltmasına izin verdikten sonra hareket etmelidir.",
+      "Sürekli korna çalarak araçların çekilmesini sağlamalıdır.",
+      "Kavşağın ortasına kadar ilerleyip orada beklemelidir.",
+      "Yeşil yandığı için geçiş hakkı kendisinde olduğundan hemen hareket edip diğer araçları durmaya zorlamalıdır."
+    ],
+    "dogru": 0,
+    "aciklama": "Yeşil ışık, kavşak uygunsa geçme izni verir; kavşakta kalmış araçların çıkması beklenmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-436",
+    "konu": "trafik",
+    "metin": "Geçiş üstünlüğüne sahip bir aracın sürücüsü bu hakkını aşağıdaki şartlardan hangisiyle kullanabilir?",
+    "siklar": [
+      "Görevini tamamlamış olsa bile garaja dönerken tepe lambasını sürekli yakıyor olmak",
+      "Görev hâlinde olmak ve sesli ile ışıklı uyarı işaretlerini birlikte vermek",
+      "Aracın üzerinde kurum adının yazılı olması",
+      "Yalnızca tepe lambasını yakmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Geçiş üstünlüğü yalnızca görev sırasında, sesli ve ışıklı uyarı birlikte verilerek ve can ile mal güvenliği tehlikeye sokulmadan kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-437",
+    "konu": "trafik",
+    "metin": "\"DUR\" levhası bulunan bir kavşakta trafiği yöneten polis, yaklaşan sürücüye durmadan geçmesini işaret etmektedir. Sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Önce levhaya uyup durmalı, sonra polise bakmalıdır.",
+      "Kavşağı kontrolsüz kabul edip sağındaki araca yol vermelidir.",
+      "Polisin işaretine uyarak durmadan geçmelidir.",
+      "Polisin işaretini dikkate almadan levhaya göre hareket etmelidir."
+    ],
+    "dogru": 2,
+    "aciklama": "Trafik görevlisinin işaretleri, trafik levhalarından ve diğer işaretlerden önce gelir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-438",
+    "konu": "trafik",
+    "metin": "Trafiğin düzenlenmesinde uyulacak öncelik sırası düşünüldüğünde, aşağıdakilerden hangisi sıralamanın en sonunda yer alır?",
+    "siklar": [
+      "Işıklı trafik işaret cihazları",
+      "Trafik görevlisinin işaretleri",
+      "Trafik levhaları ve yer işaretlemeleri",
+      "Genel trafik kuralları"
+    ],
+    "dogru": 3,
+    "aciklama": "Öncelik sırası; görevli, ışıklı işaret cihazı, levha ve yer işaretlemeleri, en son da genel trafik kuralları şeklindedir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-439",
+    "konu": "trafik",
+    "metin": "Işıklı işaret cihazı tamamen sönük (arızalı) olan, trafik görevlisi ve geçiş hakkını düzenleyen levha bulunmayan bir kavşakta sürücüler neye göre hareket etmelidir?",
+    "siklar": [
+      "Kavşaklardaki genel geçiş hakkı kurallarına göre",
+      "Büyük araçların önce geçeceği kuralına göre",
+      "Cihaz arızalanmadan önce en son yanan ışığa göre",
+      "Kavşağa en hızlı yaklaşan aracın önce geçeceği kuralına göre"
+    ],
+    "dogru": 0,
+    "aciklama": "Görevli, çalışan ışıklı cihaz ve levha yoksa kavşak kontrolsüz sayılır ve genel geçiş hakkı kuralları uygulanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-440",
+    "konu": "trafik",
+    "metin": "Kaldırım kenarında park yeri bulamayan sürücünün, aracını kurallara uygun park etmiş araçların yanına ikinci sıra olarak bırakması hakkında hangisi doğrudur?",
+    "siklar": [
+      "Dörtlü flaşörler yakılırsa serbesttir.",
+      "Kısa süreli de olsa yasaktır.",
+      "Sürücü aracın içinde beklerse serbesttir.",
+      "Yalnızca gece saatlerinde serbesttir."
+    ],
+    "dogru": 1,
+    "aciklama": "Duraklayan veya park etmiş araçların yanına ikinci sıra olarak duraklamak ve park etmek yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-441",
+    "konu": "trafik",
+    "metin": "Düz vitesli otomobilini çıkış (yokuş yukarı) eğimli bir yola park eden sürücü, el frenini çektikten sonra vitesi hangi konumda bırakmalıdır?",
+    "siklar": [
+      "Boşta",
+      "En yüksek ileri viteste",
+      "Birinci viteste",
+      "Geri viteste"
+    ],
+    "dogru": 2,
+    "aciklama": "Çıkış eğiminde araç geriye kaçmaya çalışacağından birinci vitese, iniş eğiminde ise geri vitese takılı bırakılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-442",
+    "konu": "trafik",
+    "metin": "Yerleşim yeri içinde aracını park edecek olan sürücü aşağıdaki yerlerden hangisine park edebilir?",
+    "siklar": [
+      "Bir apartman garajının giriş-çıkış yolunun önüne",
+      "Otobüs durağı levhasının 10 metre ilerisine",
+      "Yangın musluğunun 3 metre gerisine",
+      "Park yeri olarak işaretlenmiş yol kenarındaki cebe"
+    ],
+    "dogru": 3,
+    "aciklama": "Durak levhalarına 15 metre, yangın musluklarına 5 metre mesafe içinde ve geçiş yolları önünde park etmek yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-443",
+    "konu": "trafik",
+    "metin": "Yerleşim yeri dışındaki bir karayolunda dinlenmek için mola vermek isteyen sürücü aracını nereye bırakmalıdır?",
+    "siklar": [
+      "Taşıt yolu dışındaki park yeri veya dinlenme alanına",
+      "Taşıt yolunun sağ şeridine",
+      "Görüşü kapatmayan bir dönemecin içine",
+      "Kavşağın hemen çıkışındaki şeride"
+    ],
+    "dogru": 0,
+    "aciklama": "Yerleşim yeri dışındaki karayolunda, zorunlu hâller dışında taşıt yolu üzerinde duraklamak ve park etmek yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-444",
+    "konu": "trafik",
+    "metin": "Aracını kaldırım kenarına park eden sürücü, taşıt yolu tarafındaki kapıyı açmadan önce ne yapmalıdır?",
+    "siklar": [
+      "Korna çalarak ineceğini bildirmelidir.",
+      "Arkadan araç veya bisikletli gelip gelmediğini aynadan ve omzunun üzerinden kontrol etmelidir.",
+      "Yalnızca sola dönüş ışığını yakmalı, arkadan gelenlerin kendisini göreceğini varsayarak kontrol etmeden inmelidir.",
+      "Kapıyı hızla ve sonuna kadar açıp hemen inmelidir."
+    ],
+    "dogru": 1,
+    "aciklama": "Araçların kapıları, trafik kontrol edilmeden ve diğer yol kullanıcılarını tehlikeye sokacak biçimde açılamaz.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-445",
+    "konu": "trafik",
+    "metin": "Duraklama ve park etme yasakları arasındaki ilişkiyle ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "İki yasak yalnızca yerleşim yeri dışında geçerlidir.",
+      "Park etmenin yasak olduğu her yerde duraklamak da yasaktır.",
+      "Duraklamanın yasak olduğu her yerde park etmek de yasaktır.",
+      "Duraklamanın yasak olduğu yerlerde park etmek serbesttir."
+    ],
+    "dogru": 2,
+    "aciklama": "Park etme duraklamadan daha uzun süreli olduğundan, duraklamanın yasak olduğu yerlerin tamamında park etmek de yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-446",
+    "konu": "trafik",
+    "metin": "Yerleşim yeri dışında seyreden sürücü, telefonla konuşmak için görüşün kapalı olduğu bir dönemecin içinde aracını sağa çekip durduruyor. Bu davranış için hangisi söylenebilir?",
+    "siklar": [
+      "Sağa yanaştığı için kurallara uygundur.",
+      "Dörtlü flaşörleri yaktıysa kurallara uygundur.",
+      "Beş dakikayı geçmediği ve dörtlü flaşörler yandığı sürece duraklama kurallarına uygundur.",
+      "Görüşün yetersiz olduğu dönemeçte duraklamak yasak olduğundan hatalıdır."
+    ],
+    "dogru": 3,
+    "aciklama": "Görüşün yeterli olmadığı tepelerde ve dönemeçlerde duraklamak yasaktır; arkadan gelen sürücü aracı zamanında göremez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-447",
+    "konu": "trafik",
+    "metin": "Gece, yerleşim yeri dışında öndeki aracı geçen sürücü ışıklarını nasıl kullanmalıdır?",
+    "siklar": [
+      "Geçilen araçla yan yana gelinceye kadar kısa farları, sonra uzun farları yakmalıdır.",
+      "Geçme süresince yalnızca park lambalarını yakmalıdır.",
+      "Geçme süresince sis lambalarını ve dörtlü flaşörleri birlikte yakarak karşıdan gelenleri uyarmalıdır.",
+      "Geçmenin başından sonuna kadar uzun farları yakmalıdır."
+    ],
+    "dogru": 0,
+    "aciklama": "Geçmede, öndeki aracın sürücüsünün gözünü almamak için yan yana gelinceye kadar yakını gösteren ışıklar kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-448",
+    "konu": "trafik",
+    "metin": "Gece, yerleşim yeri içinde aydınlatması yeterli bir caddede seyreden sürücü hangi ışıkları kullanmalıdır?",
+    "siklar": [
+      "Ön ve arka sis lambalarını",
+      "Yakını gösteren ışıkları (kısa farları)",
+      "Uzağı gösteren ışıkları (uzun farları)",
+      "Yalnızca park lambalarını"
+    ],
+    "dogru": 1,
+    "aciklama": "Aydınlatması yeterli yollarda ve yerleşim yeri içinde yakını gösteren ışıklar kullanılır; yalnızca park lambasıyla seyredilmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-449",
+    "konu": "trafik",
+    "metin": "Gece seyrederken karşı yönden gelen aracın farları gözünü kamaştıran sürücü ne yapmalıdır?",
+    "siklar": [
+      "Kendisi de uzun farlarını yakarak karşılık vermelidir.",
+      "Gözlerini karşıdaki aracın farlarından ayırmamalıdır.",
+      "Hızını azaltmalı ve bakışını yolun sağ kenarına yöneltmelidir.",
+      "Hızını artırarak karşılaşmayı çabuk bitirmelidir."
+    ],
+    "dogru": 2,
+    "aciklama": "Göz kamaşmasında hız azaltılır ve yolun sağ kenarı izlenir; uzun farla karşılık vermek iki sürücüyü de tehlikeye sokar.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-450",
+    "konu": "trafik",
+    "metin": "Gündüz saatinde uzun bir karayolu tüneline giren sürücü ışıklarla ilgili olarak ne yapmalıdır?",
+    "siklar": [
+      "Yalnızca dörtlü flaşörleri yakmalıdır.",
+      "Yalnızca iç aydınlatma lambasını yakmalıdır.",
+      "Tünel aydınlatılmışsa hiçbir ışık yakmamalıdır.",
+      "Yakını gösteren ışıkları yakmalıdır."
+    ],
+    "dogru": 3,
+    "aciklama": "Tünellerde gündüz de olsa yakını gösteren ışıklar yakılır; böylece araç hem görür hem de görülür.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-451",
+    "konu": "trafik",
+    "metin": "Gece seyir hâlindeki sürücü,\nI. Karşı yönden gelen araçla karşılaşırken\nII. Öndeki aracı yakından izlerken\nIII. Aydınlatılmamış ve boş şehirler arası yolda tek başına seyrederken\nyukarıdaki durumların hangilerinde uzağı gösteren ışıkları kullanmamalıdır?",
+    "siklar": [
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "dogru": 1,
+    "aciklama": "Karşılaşmalarda ve öndeki araç yakından izlenirken uzun farlar söndürülür; boş ve aydınlatılmamış yolda ise uzun farlar kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-452",
+    "konu": "trafik",
+    "metin": "Eğimli ve dar bir yolda çıkan araçla karşılaşan, yokuş aşağı inen aracın sürücüsü geçişi kolaylaştırmak için ne yapmalıdır?",
+    "siklar": [
+      "Varsa sığınma cebine girmeli, yoksa sağ kenara yanaşıp durmalı, gerekirse geri gitmelidir.",
+      "Uzun farları yakarak çıkan araçtan geri gitmesini istemelidir.",
+      "Yokuş aşağı inen araç öncelikli olduğundan yolun ortasından inmeye devam ederek çıkan aracı durdurmalıdır.",
+      "Hızlanarak dar kesimi çıkan araçtan önce geçmelidir."
+    ],
+    "dogru": 0,
+    "aciklama": "Eğimli dar yolda inen araç; sığınma cebine girerek, cep yoksa sağa yanaşıp durarak, gerekirse geri giderek çıkan araca yol verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-453",
+    "konu": "trafik",
+    "metin": "Uzun bir yokuştan aşağı inerken aşağıdaki davranışlardan hangisi yasaktır ve tehlikelidir?",
+    "siklar": [
+      "İnişe başlamadan önce vites küçültmek",
+      "Vitesi boşa almak veya motoru durdurarak inmek",
+      "Motor freninden yararlanmak",
+      "Hızı düşük tutarak inmek"
+    ],
+    "dogru": 1,
+    "aciklama": "İnişlerde vitesi boşa almak ve motoru durdurmak yasaktır; araç motor freninden yoksun kalır ve frenler aşırı ısınır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-454",
+    "konu": "trafik",
+    "metin": "Taşıt yolunun dar olduğu bir yerde karşılaşan minibüs ile otobüs için, aksine bir işaret yoksa aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Yolcusu az olan araç diğerine geçiş kolaylığı sağlar.",
+      "Dar kesime sonra giren araç her durumda bekler.",
+      "Otobüs minibüse geçiş kolaylığı sağlar.",
+      "Minibüs otobüse geçiş kolaylığı sağlar."
+    ],
+    "dogru": 2,
+    "aciklama": "Dar yollardaki karşılaşmada sıra otomobil, minibüs, kamyonet, otobüs, kamyon şeklindedir; otobüs minibüse yol verir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-455",
+    "konu": "trafik",
+    "metin": "Taşıt yolunun dar olduğu bir yerde aynı anda karşılaşan,\nI. Kamyon\nII. Otomobil\nIII. Lastik tekerlekli traktör\naraçlarının, aksine bir işaret yoksa geçiş sırası nasıl olmalıdır?",
+    "siklar": [
+      "I - II - III",
+      "II - I - III",
+      "II - III - I",
+      "III - II - I"
+    ],
+    "dogru": 1,
+    "aciklama": "Dar yolda geçiş önceliği sırası otomobil, minibüs, kamyonet, otobüs, kamyon, arazi taşıtı, lastik tekerlekli traktör ve iş makinesi biçimindedir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-456",
+    "konu": "trafik",
+    "metin": "Dik bir yokuşu çıkarken motorun zorlandığını ve hızın düştüğünü fark eden sürücü ne yapmalıdır?",
+    "siklar": [
+      "Debriyaj pedalına yarım basarak çıkmaya devam etmelidir.",
+      "Vitesi büyütmelidir.",
+      "Vitesi boşa alıp gaza basmalıdır.",
+      "Vitesi küçültmelidir."
+    ],
+    "dogru": 3,
+    "aciklama": "Çıkış eğimlerinde motor zorlanıyorsa çekiş gücünü artırmak için küçük vitese geçilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-457",
+    "konu": "trafik",
+    "metin": "Bariyerli bir demiryolu geçidine yaklaşan sürücü, bariyerler henüz inmeden ışıklı ve sesli uyarı işaretinin çalışmaya başladığını görüyor. Sürücü ne yapmalıdır?",
+    "siklar": [
+      "Geçide girmeden durmalı ve tren geçip işaret sona erene kadar beklemelidir.",
+      "Bariyerler inmeden geçebilmek için hızlanmalıdır.",
+      "Bariyerler tamamen inene kadar geçmeye devam edebilir.",
+      "Korna çalarak yavaşça geçmelidir."
+    ],
+    "dogru": 0,
+    "aciklama": "Işıklı veya sesli işaret verildiğinde tren yaklaşmaktadır; bariyer inmemiş olsa bile geçide girilmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-458",
+    "konu": "trafik",
+    "metin": "Bariyersiz bir demiryolu geçidinde bekleyen sürücü, önünden bir trenin geçtiğini görüyor. Tren geçer geçmez sürücü nasıl davranmalıdır?",
+    "siklar": [
+      "Arkasındaki araçlar geçtikten sonra, geçidin boşaldığından emin olarak en son kendisi geçmelidir.",
+      "Diğer yönden ikinci bir tren gelmediğinden emin olduktan sonra geçmelidir.",
+      "Geçidin üzerinde durup iki yönü de kontrol etmelidir.",
+      "Tren geçtiği için hiç beklemeden geçide girmelidir."
+    ],
+    "dogru": 1,
+    "aciklama": "Geçen trenin ardından diğer hattan başka bir tren gelebilir; her iki yön kontrol edilmeden geçilmemelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-459",
+    "konu": "trafik",
+    "metin": "Demiryolu geçidinin karşı tarafında trafik sıkışmış ve araçlar kuyruk oluşturmuştur. Geçide yaklaşan sürücü ne yapmalıdır?",
+    "siklar": [
+      "Önündeki araca iyice yaklaşıp gerekirse geçidin üzerinde bekleyerek kuyruğun ilerlemesini izlemelidir.",
+      "Rayların üzerinde durarak sıranın ilerlemesini beklemelidir.",
+      "Karşı tarafta aracının sığacağı kadar yer açılmadan geçide girmemelidir.",
+      "Karşı yönün şeridine geçerek kuyruğu aşmalıdır."
+    ],
+    "dogru": 2,
+    "aciklama": "Demiryolu geçidi üzerinde durmak ve beklemek yasaktır; sürücü geçidi kesintisiz geçebileceğinden emin olmadan girmemelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-460",
+    "konu": "trafik",
+    "metin": "Taşıt yolunda yürümek zorunda kalan düzenli bir yaya kafilesi (yürüyüş kolu) için aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Taşıt yolunun ortasından yürür.",
+      "Karşıdan gelen trafiği görebilmek için en soldan yürür ve işaret gerekmez.",
+      "Taşıt yolunun tamamını kaplayarak yürür.",
+      "Taşıt yolunun en sağından yürür ve gece önde ve arkada ışıkla işaretlenir."
+    ],
+    "dogru": 3,
+    "aciklama": "Tek yürüyen yayaların aksine yaya kafileleri taşıt yolunun en sağını kullanır; gece önde beyaz, arkada kırmızı ışık taşınır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-461",
+    "konu": "trafik",
+    "metin": "Gece, yaya yolu bulunmayan ve aydınlatılmamış bir karayolunun kenarında yürümek zorunda kalan yaya, sürücüler tarafından fark edilebilmek için ne yapmalıdır?",
+    "siklar": [
+      "Açık renkli giysi giymeli veya ışık ya da ışığı yansıtan bir gereç taşımalıdır.",
+      "Taşıt yolunun ortasına yakın yürümelidir.",
+      "Araçlar yaklaşırken taşıt yoluna doğru adım atmalıdır.",
+      "Koyu renkli giysiler giymelidir."
+    ],
+    "dogru": 0,
+    "aciklama": "Gece yürüyen yayalar görülebilirliklerini artırmak için açık renk giysi, ışık veya yansıtıcı kullanmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-462",
+    "konu": "trafik",
+    "metin": "Yağmurlu bir günde su birikintisi bulunan yolun kenarında yayaların yürüdüğünü gören sürücü ne yapmalıdır?",
+    "siklar": [
+      "Hızını değiştirmeden yoluna devam etmelidir.",
+      "Yayalara su sıçratmamak için hızını iyice azaltmalıdır.",
+      "Su birikintisinden çabuk çıkmak için hızlanmalıdır.",
+      "Korna çalarak yayaların uzaklaşmasını istemelidir."
+    ],
+    "dogru": 1,
+    "aciklama": "Sürücüler, yayalara su, çamur sıçratmamak ve onları korkutmamak için gerekli önlemi almak zorundadır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-463",
+    "konu": "trafik",
+    "metin": "Yüz metre içinde yaya geçidi veya kavşak bulunmayan bir yolda karşıya geçmek isteyen yaya nasıl davranmalıdır?",
+    "siklar": [
+      "Araçları durdurarak dilediği yerden geçmelidir.",
+      "Taşıt yolunu, araçları daha iyi görebilmek için çapraz doğrultuda yürüyerek geçmelidir.",
+      "Araçlara ilk geçiş hakkını vererek taşıt yolunu en kısa doğrultuda geçmelidir.",
+      "Duran araçların arasından aniden çıkarak geçmelidir."
+    ],
+    "dogru": 2,
+    "aciklama": "Geçit bulunmayan yerlerde yayalar, trafiği engellemeden ve araçlara yol vererek en kısa doğrultuda karşıya geçer.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-464",
+    "konu": "trafik",
+    "metin": "Yayalarla ilgili,\nI. Otoyola girmeleri yasaktır.\nII. Taşıt yolu üzerinde oyun oynamaları ve trafiği engelleyecek biçimde durmaları yasaktır.\nIII. Yaya yolu bulunsa bile diledikleri zaman taşıt yolunda yürüyebilirler.\nifadelerinden hangileri doğrudur?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "dogru": 2,
+    "aciklama": "Yayalar otoyola giremez ve taşıt yolunda trafiği engelleyemez; yaya yolu varsa taşıt yolunda yürüyemezler.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-465",
+    "konu": "trafik",
+    "metin": "Bisiklet yolu bulunan bir caddede bisiklet sürücüsü bisikletini nerede sürmek zorundadır?",
+    "siklar": [
+      "Taşıt yolunun sol şeridinde",
+      "Taşıt yolunun ortasında",
+      "Yaya kaldırımında",
+      "Bisiklet yolunda"
+    ],
+    "dogru": 3,
+    "aciklama": "Ayrı bisiklet yolu varsa bisikletler taşıt yolunda sürülemez; bisiklet yolu yoksa taşıt yolunun sağ kenarı kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-466",
+    "konu": "trafik",
+    "metin": "Bisiklet sürücüleri için aşağıdaki davranışlardan hangisi yasaktır?",
+    "siklar": [
+      "Seyir hâlindeki başka bir araca tutunarak ilerlemek",
+      "Gece ön ve arka ışıklarını yakmak",
+      "Dönüş yapmadan önce kol işareti vermek",
+      "Bisiklet yolu yoksa taşıt yolunun sağ kenarından gitmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Bisiklet ve motosiklet sürücülerinin başka bir araca bağlanarak, asılarak veya tutunarak gitmeleri yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-467",
+    "konu": "trafik",
+    "metin": "Motosiklet sürücüsünün, işaret verme hâli dışında aracını sürerken uyması gereken kural aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Trafik sıkışınca yaya kaldırımından ilerlemek",
+      "Gidonu iki eliyle tutarak sürmek",
+      "Gece yalnızca park lambasıyla seyretmek",
+      "Duran araçların arasından hız yaparak geçmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Motosikletlerin iki elle sürülmesi zorunludur; yaya yollarında sürülmeleri yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-468",
+    "konu": "trafik",
+    "metin": "Gece bisiklet kullanan sürücünün bisikletinde aşağıdakilerden hangisi bulunmalı ve yanmalıdır?",
+    "siklar": [
+      "Yalnızca pedallarda sarı yansıtıcı",
+      "Önde ve arkada mavi renkli yanıp sönen ışık",
+      "Önde beyaz ışık, arkada kırmızı ışık veya kırmızı yansıtıcı",
+      "Önde kırmızı ışık, arkada beyaz ışık"
+    ],
+    "dogru": 2,
+    "aciklama": "Bisikletlerde gece görülebilmek için önde beyaz ışık, arkada kırmızı ışık veya kırmızı yansıtıcı bulunur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-470",
+    "konu": "trafik",
+    "metin": "Freni ve direksiyonu sağlam, motoru arızalı bir otomobil halatla çekilecektir. Çekilen otomobilin direksiyonunda kim bulunmalıdır?",
+    "siklar": [
+      "O aracı sürmeye yetkili sürücü belgesi olan bir kişi",
+      "Sürücü belgesi olmayan yetişkin bir yolcu",
+      "Hiç kimse; araç boş çekilmelidir",
+      "Aracın sahibi olması şartıyla belgesi olmayan bir kişi"
+    ],
+    "dogru": 0,
+    "aciklama": "Halatla çekilen araç yönetildiği ve frenlendiği için direksiyonunda o aracı kullanma yetkisi olan bir sürücü bulunmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-471",
+    "konu": "trafik",
+    "metin": "Bir kamyonete yüklenen eşyanın, aracın kasasından sağa ve sola doğru taşmasıyla ilgili hangisi doğrudur?",
+    "siklar": [
+      "Yalnızca sağ yandan yarım metre taşabilir.",
+      "Yük, kasadan sağa ve sola taşacak şekilde yüklenemez.",
+      "Kırmızı bez bağlanırsa istenildiği kadar taşabilir.",
+      "Her iki yandan birer metre taşabilir."
+    ],
+    "dogru": 1,
+    "aciklama": "Yük önden ve arkadan belirli ölçüde taşabilir, ancak kasadan sağa ve sola taşacak biçimde yüklenmesi yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-472",
+    "konu": "trafik",
+    "metin": "Sürücüsü dâhil beş kişilik olarak tescil edilmiş bir otomobile, kısa bir yolculuk için sürücüyle birlikte altı yetişkin binmek istemektedir. Bu durumla ilgili hangisi doğrudur?",
+    "siklar": [
+      "Yerleşim yeri içindeyse fazla yolcu alınabilir.",
+      "Yol kısaysa bir kişi fazla alınabilir.",
+      "Taşıma sınırının üzerinde yolcu alınamaz.",
+      "Fazla olan kişi bagajda taşınabilir."
+    ],
+    "dogru": 2,
+    "aciklama": "Araçlara, tescil belgesinde yazılı taşıma sınırının üzerinde yolcu almak yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-473",
+    "konu": "trafik",
+    "metin": "Açık kasalı bir kamyonetle kum taşıyan sürücü, yükle ilgili olarak aşağıdakilerden hangisini yapmak zorundadır?",
+    "siklar": [
+      "Kasanın arka kapağını açık bırakmak",
+      "Yükü kasa kenarlarının üstüne kadar yığmak",
+      "Yükün üzerini açık bırakıp hızlı gitmek",
+      "Yükün dökülmesini ve savrulmasını önleyecek şekilde üzerini örtmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Yükler; dökülmeyecek, savrulmayacak, kaymayacak ve çevreyi kirletmeyecek biçimde yüklenmeli ve gerekiyorsa örtülmelidir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-474",
+    "konu": "trafik",
+    "metin": "Yük taşıyan bir kamyonun kasasında, yükün üzerine oturtularak yolcu taşınması hakkında hangisi söylenebilir?",
+    "siklar": [
+      "Yasaktır.",
+      "Yalnızca gündüz serbesttir.",
+      "Araç yavaş sürülürse serbesttir.",
+      "Yük sağlam bağlanmışsa serbesttir."
+    ],
+    "dogru": 0,
+    "aciklama": "Yükün üzerinde yolcu taşımak, düşme ve savrulma tehlikesi nedeniyle yasaktır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-475",
+    "konu": "trafik",
+    "metin": "Hava yastığı bulunan bir otomobilde emniyet kemeri kullanımıyla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "siklar": [
+      "Hava yastığı olan araçlarda kemer yalnızca arka koltukta takılır.",
+      "Hava yastığı kemerin yerini tutmaz; kemer yine takılmalıdır.",
+      "Hava yastığı varsa kemer takmaya gerek yoktur.",
+      "Kemer yalnızca hava yastığı arızalıysa takılır."
+    ],
+    "dogru": 1,
+    "aciklama": "Hava yastığı, emniyet kemeriyle birlikte koruma sağlayan tamamlayıcı bir sistemdir; kemer takılmazsa yaralanmaya bile yol açabilir.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-476",
+    "konu": "trafik",
+    "metin": "Otomobil koltuklarındaki başlıkların (koltuk başlığının) doğru ayarlanması, özellikle arkadan çarpmalarda aşağıdakilerden hangisini önlemeye yarar?",
+    "siklar": [
+      "Ayak bileği burkulmalarını",
+      "El ve parmak kırıklarını",
+      "Boyun bölgesindeki yaralanmaları",
+      "Diz yaralanmalarını"
+    ],
+    "dogru": 2,
+    "aciklama": "Arkadan çarpmada baş hızla geriye savrulur; doğru ayarlanmış koltuk başlığı boyun omurlarını korur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-477",
+    "konu": "trafik",
+    "metin": "Arkaya dönük bebek koltuğu, zorunlu olarak ön yolcu koltuğuna yerleştirilecekse aşağıdakilerden hangisi mutlaka yapılmalıdır?",
+    "siklar": [
+      "Bebek koltuğu kemerle bağlanmadan bırakılmalıdır.",
+      "Ön yolcu camı tamamen açılmalıdır.",
+      "Ön yolcu koltuğu en öne çekilmelidir.",
+      "Ön yolcu hava yastığı devre dışı bırakılmalıdır."
+    ],
+    "dogru": 3,
+    "aciklama": "Açılan hava yastığı arkaya dönük çocuk koltuğuna çarparak ağır yaralanmaya yol açabileceğinden mutlaka kapatılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-478",
+    "konu": "trafik",
+    "metin": "Otoyolda çıkması gereken kavşağı kaçırdığını fark eden sürücü ne yapmalıdır?",
+    "siklar": [
+      "Bir sonraki çıkışa kadar yoluna devam etmelidir.",
+      "Sağ şeritte durup trafiğin azalmasını bekleyerek geri dönmelidir.",
+      "Emniyet şeridinden geri geri giderek çıkışa dönmelidir.",
+      "Orta ayırıcıdaki boşluktan karşı yöne dönmelidir."
+    ],
+    "dogru": 0,
+    "aciklama": "Otoyolda geri gitmek ve geriye dönmek yasaktır; kaçırılan çıkış için bir sonraki çıkış kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-479",
+    "konu": "trafik",
+    "metin": "Otoyoldan ayrılmak isteyen sürücü hızını nerede azaltmalıdır?",
+    "siklar": [
+      "Çıkışa gelmeden çok önce, sol şeritteyken",
+      "Önceden sağ şeride geçip girdiği yavaşlama şeridinde",
+      "Çıkışın tam hizasına gelince ani fren yaparak",
+      "Emniyet şeridine girerek orada"
+    ],
+    "dogru": 1,
+    "aciklama": "Otoyoldan çıkacak sürücü işaret verip sağ şeride, oradan yavaşlama şeridine geçer ve hızını bu şeritte azaltır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-480",
+    "konu": "trafik",
+    "metin": "Otoyolda seyreden sürücü için,\nI. Geriye dönmek\nII. Orta ayırıcıdaki boşluklardan karşı yöne geçmek\nIII. Dinlenme tesisinin park alanında mola vermek\ndavranışlarından hangileri yasaktır?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I ve II"
+    ],
+    "dogru": 3,
+    "aciklama": "Otoyolda geri dönmek ve ayırıcıdaki boşluklardan geçmek yasaktır; mola için dinlenme tesisi ve park alanları kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-481",
+    "konu": "trafik",
+    "metin": "Tarlasına kısa yoldan ulaşmak isteyen bir lastik tekerlekli traktör sürücüsünün otoyolu kullanmasıyla ilgili hangisi doğrudur?",
+    "siklar": [
+      "Yalnızca gündüz saatlerinde girebilir.",
+      "Emniyet şeridini kullanarak girebilir.",
+      "Traktörlerin otoyola girmesi yasaktır.",
+      "En sağ şeritten gitmek şartıyla girebilir."
+    ],
+    "dogru": 2,
+    "aciklama": "Otoyola yayalar, hayvanlar, motorsuz araçlar, lastik tekerlekli traktörler ve iş makineleri giremez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-482",
+    "konu": "trafik",
+    "metin": "Yoğun siste uzağı gösteren ışıkların (uzun farların) yakılması neden sakıncalıdır?",
+    "siklar": [
+      "Uzun farların ısısı sis damlacıklarını çoğaltarak sisin daha da yoğunlaşmasına neden olur.",
+      "Uzun farlar siste hiç ışık vermez.",
+      "Uzun farlar yakıt tüketimini aşırı artırır.",
+      "Işık sis damlacıklarından geri yansıyarak sürücünün görüşünü daha da azaltır."
+    ],
+    "dogru": 3,
+    "aciklama": "Siste uzun farların ışığı yansıyarak göz kamaştırır; bu nedenle kısa farlar ve varsa sis lambaları kullanılır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-483",
+    "konu": "trafik",
+    "metin": "Sağanak yağmurda yol üzerinde biriken suda, lastiklerin yolla temasının kesilmesi ve aracın su üstünde kayması (suda kızaklama) tehlikesine karşı sürücü öncelikle ne yapmalıdır?",
+    "siklar": [
+      "Hızını azaltmalıdır.",
+      "Hızını artırmalıdır.",
+      "Lastiklerin havasını indirmelidir.",
+      "Uzun farlarını yakmalıdır."
+    ],
+    "dogru": 0,
+    "aciklama": "Suda kızaklama yüksek hızda ortaya çıkar; hız azaltıldığında lastikler suyu tahliye ederek yola tutunur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-484",
+    "konu": "trafik",
+    "metin": "Soğuk havalarda gizli buzlanma ile öncelikle aşağıdaki yol kesimlerinden hangisinde karşılaşılır?",
+    "siklar": [
+      "Tünellerin orta kısımlarında",
+      "Köprü ve viyadüklerin üzerinde, gölgede kalan kesimlerde",
+      "Yerleşim yeri içindeki işlek caddelerde",
+      "Güneş alan düz yol kesimlerinde"
+    ],
+    "dogru": 1,
+    "aciklama": "Alttan da soğuyan köprü ve viyadükler ile güneş görmeyen kesimler diğer yerlerden önce buzlanır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-485",
+    "konu": "trafik",
+    "metin": "Karlı ve buzlu yolda araç kullanan sürücü için aşağıdakilerden hangisi yanlış bir davranıştır?",
+    "siklar": [
+      "Hızını azaltıp yumuşak hareketlerle sürmek",
+      "Takip mesafesini normalden fazla tutmak",
+      "Ani fren yapmak ve direksiyonu sert çevirmek",
+      "Kış lastiği kullanmak, gerektiğinde zincir takmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaygan zeminde ani fren ve sert direksiyon hareketi aracın kaymasına yol açar; bütün hareketler yumuşak yapılmalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-486",
+    "konu": "trafik",
+    "metin": "Gece araç kullanan sürücü hızını neye göre ayarlamalıdır?",
+    "siklar": [
+      "Gündüz aynı yolda yaptığı hıza göre",
+      "Yol boş olacağından azami hız sınırının üzerinde",
+      "Karşıdan gelen araçların hızına göre",
+      "Farlarının aydınlattığı görüş mesafesi içinde durabilecek şekilde"
+    ],
+    "dogru": 3,
+    "aciklama": "Gece görüş mesafesi farların aydınlattığı alanla sınırlıdır; sürücü bu mesafe içinde durabileceği hızı aşmamalıdır.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-487",
+    "konu": "trafik",
+    "metin": "Arıza veya kaza nedeniyle taşıt yolunda kalan aracın önüne ve arkasına konulan kırmızı yansıtıcılar (reflektörler), diğer sürücüler tarafından en az kaç metre uzaktan açıkça görülebilecek şekilde yerleştirilmelidir?",
+    "siklar": [
+      "50",
+      "100",
+      "150",
+      "200"
+    ],
+    "dogru": 2,
+    "aciklama": "Reflektörler aracın en az 30 metre önüne ve arkasına, en az 150 metreden görülebilecek biçimde konulur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-488",
+    "konu": "trafik",
+    "metin": "Trafik kazası sonucu araçlardan yakıt sızdığı görülen bir kaza yerinde alınması gereken önlem aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Araçların kontağını kapatmak ve çevrede sigara içilmesini, ateş yakılmasını önlemek",
+      "Sızan yakıtın üzerine su dökmeden kibritle kontrol etmek",
+      "Kaza yerine yardım edebilmeleri için meraklı kalabalığın araçların çevresinde toplanmasını sağlamak",
+      "Araçların motorunu çalışır durumda bırakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Yangın tehlikesine karşı kontak kapatılır ve kaza yerinde sigara içilmesine, ateşle yaklaşılmasına izin verilmez.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-489",
+    "konu": "trafik",
+    "metin": "Yaralanmalı bir trafik kazasında, yetkililer gelinceye kadar kaza yerindeki araçların konumu ve izlerle ilgili olarak hangisi doğrudur?",
+    "siklar": [
+      "Fren izlerinin üzeri toprakla örtülmelidir.",
+      "Can güvenliği için zorunlu olmadıkça araçların yeri ve izler değiştirilmemelidir.",
+      "Trafik akışının sağlanması için araçlar hemen yol dışına çekilmeli, izler de temizlenmelidir.",
+      "Kırılan parçalar toplanıp kaldırılmalıdır."
+    ],
+    "dogru": 1,
+    "aciklama": "Kazanın oluş biçiminin belirlenebilmesi için, zorunlu hâller dışında kaza yerindeki durum ve izler korunur.",
+    "kaynak": "ozgun"
+  },
+  {
+    "id": "trf-490",
+    "konu": "trafik",
+    "metin": "Yerleşim yeri dışındaki iki yönlü bir karayolunda seyrederken aracı arızalanan sürücünün, mümkünse ilk yapması gereken aşağıdakilerden hangisidir?",
+    "siklar": [
+      "Aracını bulunduğu şeritte bırakıp yardım aramaya gitmek",
+      "Kaputu açıp şeridin ortasında onarıma başlamak",
+      "Aracını taşıt yolunun dışına veya bankete çıkarmak",
+      "Yolcuları taşıt yolunda bekletmek"
+    ],
+    "dogru": 2,
+    "aciklama": "Arızalanan araç öncelikle trafiği tehlikeye düşürmeyecek şekilde taşıt yolu dışına alınır; alınamıyorsa uyarı işaretleri konulur.",
+    "kaynak": "ozgun"
+  }
+]
