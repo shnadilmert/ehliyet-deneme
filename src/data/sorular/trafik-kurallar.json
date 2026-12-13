@@ -607,7 +607,7 @@
     "metin": "Trafiği engelleyecek biçimde, zorunlu bir neden yokken aşırı yavaş araç sürmekle ilgili hangisi doğrudur?",
     "siklar": [
       "Yasaktır; diğer araçların ilerleyişine engel olunmamalıdır.",
-      "Yalnızca otoyolda yasaktır, diğer yollarda serbesttir.",
+      "Yalnızca otoyolda yasaktır; diğer yollarda her hızda serbesttir.",
       "Yakıt tasarrufu sağladığı için önerilir.",
       "Sol şeritte yapılması koşuluyla serbesttir."
     ],
@@ -718,7 +718,7 @@
     "konu": "trafik",
     "metin": "Aşağıdakilerden hangisi öndeki aracı geçmenin yasak olduğu yerlerden biri değildir?",
     "siklar": [
-      "Görüşün yetersiz olduğu tepe üstleri",
+      "Görüşün yeterli olmadığı tepe üstlerine yakın yol kesimleri",
       "Yaya ve okul geçitleri",
       "Tek yönlü, çok şeritli ve görüşün açık olduğu yollar",
       "Demiryolu geçitleri"
@@ -734,7 +734,7 @@
     "siklar": [
       "Hızını artırmamak ve bulunduğu şeridi izlemek",
       "Hızlanarak geçen araçla yarışmak",
-      "Sola yanaşarak geçişi zorlaştırmak",
+      "Sola yanaşarak arkadaki aracın geçişini zorlaştırmak",
       "Dönüş ışığıyla sürekli geç işareti vermek"
     ],
     "dogru": 0,
@@ -789,7 +789,7 @@
     "metin": "Gece, yerleşim yeri dışında öndeki aracı geçmek isteyen sürücü geçme isteğini nasıl bildirmelidir?",
     "siklar": [
       "Uzun ve kısa farları art arda yakıp söndürerek (selektör yaparak)",
-      "Uzun süre korna çalarak",
+      "Öndeki sürücü yol verene kadar uzun süre ve kesintisiz korna çalarak",
       "Acil uyarı ışıklarını yakarak",
       "Sis ışıklarını yakarak"
     ],
@@ -802,10 +802,10 @@
     "konu": "trafik",
     "metin": "İki yönlü trafiğin kullanıldığı bir karayolunda geçme yapan sürücü, sağ şeride ne zaman dönmelidir?",
     "siklar": [
-      "Geçtiği aracın ön hizasına gelir gelmez",
+      "Geçtiği aracın ön hizasına gelir gelmez, sağa dönüş işareti vermeden",
       "Geçtiği araç sürücüsü korna çaldığında",
       "Karşıdan gelen araç selektör yaptığında",
-      "Geçtiği aracı dikiz aynasında gördükten ve sağa dönüş işareti verdikten sonra"
+      "Geçtiği aracı dikiz aynasında görüp sağa işaret verdikten sonra"
     ],
     "dogru": 3,
     "aciklama": "Geçilen araç iç dikiz aynasından görülebilecek kadar geride kaldığında sağa işaret verilerek şeride dönülür.",
@@ -818,7 +818,7 @@
     "siklar": [
       "Yolun ortasından",
       "Yolun sağından, çok şeritli yollarda trafik durumuna göre uygun şeritten",
-      "Her zaman en sol şeritten",
+      "Yol boş olduğu sürece, çok şeritli yollarda hıza uygun olan en sol şeritten",
       "Banketten"
     ],
     "dogru": 1,
@@ -832,8 +832,8 @@
     "siklar": [
       "Aynalardan gireceği şeridi kontrol etmelidir.",
       "Niyetini dönüş ışığıyla önceden bildirmelidir.",
-      "Gireceği şeritteki araçların geçmesini beklemelidir.",
-      "İşaret verdiği anda diğer araçlar yol vermek zorunda olduğundan beklemeden şeride girebilir."
+      "Gireceği şeritteki araçların güvenle geçmesini beklemeli ve onlara yol vermelidir.",
+      "İşaret verince diğerleri yol vermek zorunda olduğundan beklemeden girebilir."
     ],
     "dogru": 3,
     "aciklama": "İşaret vermek geçiş hakkı kazandırmaz; sürücü gireceği şeritteki araçların güvenle geçmesini beklemek zorundadır.",
@@ -859,7 +859,7 @@
     "metin": "Sağa dönüş yapacak bir sürücünün uyması gereken kurallarla ilgili hangisi doğrudur?",
     "siklar": [
       "Sol şeritten, geniş kavisle dönmelidir.",
-      "Dönüş işaretini dönüşe başladıktan sonra vermelidir.",
+      "Dönüş işaretini ancak direksiyonu kırıp dönüşe başladıktan sonra vermelidir.",
       "Önceden sağ şeride geçmeli, hızını azaltmalı ve dar kavisle dönmelidir.",
       "Hızını artırarak dönüşü çabuk tamamlamalıdır."
     ],
@@ -1098,7 +1098,7 @@
     "siklar": [
       "Hızını artırıp aracın önünde gitmelidir.",
       "Olduğu şeritte aniden durmalıdır.",
-      "Aracın arkasına takılıp onu yakından izlemelidir.",
+      "Aracın arkasına takılıp açılan boşluktan onu yakından izleyerek ilerlemelidir.",
       "Yolu açmalı, gerekiyorsa sağa yanaşıp durarak geçmesini beklemelidir."
     ],
     "dogru": 3,
@@ -1127,7 +1127,7 @@
       "Cankurtaran ve yaralı veya acil hasta taşıyan araçlara",
       "İtfaiye araçlarına",
       "Trafik polisi araçlarına",
-      "Koruma altına alınmış araçlara"
+      "Koruma altına alınmış araçlar ile bunları koruyan araçlara"
     ],
     "dogru": 0,
     "aciklama": "Geçiş üstünlüğüne sahip araçlar arasındaki sıralamada ilk hak cankurtaran ile yaralı veya acil hasta taşıyan araçlarındır.",
@@ -1280,7 +1280,7 @@
     "siklar": [
       "Uzun farları yakık bırakmalıdır.",
       "Tüm ışıkları söndürmelidir.",
-      "Yalnızca iç aydınlatma lambasını yakmalıdır.",
+      "Aracın içinde bekleyip yalnızca iç aydınlatma lambasını yakmalıdır.",
       "Park lambalarını yakmalı, gerekirse reflektörle de uyarmalıdır."
     ],
     "dogru": 3,
@@ -1292,8 +1292,8 @@
     "konu": "trafik",
     "metin": "Engelli sürücüler veya engelli taşıyan araçlar için ayrılmış park yerleriyle ilgili hangisi doğrudur?",
     "siklar": [
-      "Kısa süreliğine herkes park edebilir.",
-      "Yalnızca bu hakka sahip araçlar park edebilir; diğer araçların park etmesi yasaktır.",
+      "Park yeri boşsa, sürücüsü aracında kalmak şartıyla herkes kısa süre park edebilir.",
+      "Yalnızca bu hakka sahip araçlar park edebilir; diğerleri park edemez.",
       "Gece saatlerinde tüm araçlara serbesttir.",
       "Dörtlü ışıklar yakılırsa park edilebilir."
     ],
@@ -1321,7 +1321,7 @@
     "metin": "Gece seyir hâlindeyken karşı yönden gelen bir araçla karşılaşan sürücü ışıkları nasıl kullanmalıdır?",
     "siklar": [
       "Uzağı gösteren ışıkları söndürüp yakını gösteren ışıkları yakmalıdır.",
-      "Uzağı gösteren ışıklarla devam etmelidir.",
+      "Karşıdaki sürücü uyarana kadar uzağı gösteren ışıklarla devam etmelidir.",
       "Tüm ışıkları söndürmelidir.",
       "Yalnızca park lambalarıyla seyretmelidir."
     ],
@@ -1349,8 +1349,8 @@
     "metin": "Sis ışıklarının kullanımıyla ilgili olarak aşağıdakilerden hangisi doğrudur?",
     "siklar": [
       "Her gece sürüşünde yakılması zorunludur.",
-      "Yalnızca sisli, karlı ve sağanak yağmurlu havalarda görüşün yetersiz olduğu durumlarda kullanılır.",
-      "Uzun farların yerine her zaman kullanılabilir.",
+      "Yalnızca sis, kar ve sağanak yağışta, görüş yetersiz kaldığında kullanılır.",
+      "Gece karşıdan araç gelirken göz almaması için kısa farların yerine kullanılır.",
       "Öndeki aracı geçerken uyarı amacıyla yakılır."
     ],
     "dogru": 1,
@@ -1404,7 +1404,7 @@
     "konu": "trafik",
     "metin": "Acil uyarı ışıklarının (dörtlü flaşörlerin) kullanılması aşağıdaki durumların hangisinde uygundur?",
     "siklar": [
-      "Park yasağı olan yere kısa süreli park ederken",
+      "Park yasağı olan bir yerde, sürücü araçtayken kısa süreli beklerken",
       "Aracın arızalanması veya kaza nedeniyle yolda kalması hâlinde",
       "Kavşaktan düz geçerken",
       "Yağmurlu havada normal seyir sırasında"
@@ -1475,7 +1475,7 @@
     "metin": "Aracın boyunu arkadan aşan yükün ucuna, gece ve gündüz uyarı amacıyla ne konulmalıdır?",
     "siklar": [
       "Gündüz kırmızı bez, gece kırmızı ışık veya kırmızı yansıtıcı",
-      "Gündüz sarı ışık, gece beyaz bez",
+      "Gündüz sarı yanıp sönen ışık, gece ise beyaz bez veya beyaz yansıtıcı",
       "Gündüz ve gece yalnızca beyaz bez",
       "Herhangi bir işaret gerekmez"
     ],
@@ -1630,7 +1630,7 @@
     "siklar": [
       "Reaksiyon (tepki) süresini uzatır, dikkat ve muhakemeyi zayıflatır.",
       "Görüş alanını genişletir.",
-      "Mesafe ve hız tahminini kolaylaştırır.",
+      "Mesafe ve hız tahminini kolaylaştırarak sürüş güvenliğini olumlu etkiler.",
       "Sürücünün refleksini hızlandırır."
     ],
     "dogru": 0,
@@ -1700,7 +1700,7 @@
     "siklar": [
       "Tutanak düzenlemeden olay yerinden ayrılıp sigortaya sözlü bildirim yapabilirler.",
       "Kusurlu tarafın sürücü belgesine el koyabilirler.",
-      "Trafik zabıtasını beklemeden aralarında maddi hasarlı kaza tespit tutanağı düzenleyebilirler.",
+      "Zabıtayı beklemeden aralarında kaza tespit tutanağı düzenleyebilirler.",
       "Araçları trafikten men edebilirler."
     ],
     "dogru": 2,
@@ -1755,7 +1755,7 @@
     "metin": "Yerleşim yeri dışında, yaralanmalı bir trafik kazasıyla karşılaşan ve kazaya karışmamış olan sürücünün ilk yapması gereken hangisidir?",
     "siklar": [
       "Fotoğraf çekip yoluna devam etmek",
-      "Yaralıları hemen kendi aracıyla taşımak",
+      "Güvenlik tedbiri almadan yaralıları hemen kendi aracıyla hastaneye taşımak",
       "Kaza yerinde yeni bir kazayı önlemek için güvenlik tedbiri almak",
       "Kusurlu sürücüyü belirlemek"
     ],
@@ -1783,9 +1783,9 @@
     "metin": "Kaza yerinden geçmekte olan araç sürücülerinin yükümlülüğüyle ilgili hangisi doğrudur?",
     "siklar": [
       "Hiçbir yükümlülükleri yoktur.",
-      "Yalnızca tanıdıkları yaralanmışsa yardım ederler.",
+      "Yalnızca yaralılar arasında bir yakınları veya tanıdıkları varsa yardım etmek zorundadırlar.",
       "Yardım etmeleri yasaktır.",
-      "Yetkililerin talebi hâlinde yaralıları en yakın sağlık kuruluşuna götürmek zorundadırlar."
+      "Yetkililer isterse yaralıları en yakın sağlık kuruluşuna götürmek zorundadırlar."
     ],
     "dogru": 3,
     "aciklama": "Kaza yerinden geçen sürücüler, yetkililerce istendiğinde yaralıları en yakın sağlık kuruluşuna taşımakla yükümlüdür.",
@@ -1938,7 +1938,7 @@
     "siklar": [
       "Korna çalarak yayaları durdurmalıdır.",
       "Hızını artırıp yayalardan önce geçmelidir.",
-      "Yayaların arasından yavaşça geçmelidir.",
+      "Yayaların geçişini beklemeden, aralarındaki boşluklardan yavaşça geçmelidir.",
       "Yavaşlamalı, gerekiyorsa durarak yayalara ilk geçiş hakkını vermelidir."
     ],
     "dogru": 3,
@@ -1965,8 +1965,8 @@
     "metin": "Okul taşıtlarıyla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
     "siklar": [
       "Arkalarında 'OKUL TAŞITI' yazısı bulunur.",
-      "İndirme ve bindirme sırasında diğer araçlardan öncelikli olarak kırmızı ışıkta geçebilirler.",
-      "Öğrenciler indirilip bindirilirken 'DUR' işareti yakılır.",
+      "İndirme-bindirme sırasında kırmızı ışıkta diğer araçlardan önce geçebilirler.",
+      "Öğrenciler indirilip bindirilirken arkadaki sürücüleri uyaran 'DUR' ışığı yakılır.",
       "Taşıma sınırının üzerinde öğrenci taşıyamazlar."
     ],
     "dogru": 1,
@@ -1978,7 +1978,7 @@
     "konu": "trafik",
     "metin": "Bariyeri, ışıklı ve sesli işareti bulunmayan bir demiryolu geçidine yaklaşan sürücü nasıl davranmalıdır?",
     "siklar": [
-      "Hızını artırarak geçidi bir an önce geçmelidir.",
+      "Tren görünmüyorsa beklemeden hızını artırarak geçidi bir an önce geçmelidir.",
       "Korna çalarak durmadan geçmelidir.",
       "Geçitten önce durmalı, tren gelmediğinden emin olduktan sonra geçmelidir.",
       "Öndeki aracı yakından takip ederek geçmelidir."
@@ -1994,7 +1994,7 @@
     "siklar": [
       "Yolcuları indirmek ve aracı en kısa sürede raylardan uzaklaştırmaya çalışmak",
       "Araçta kalıp yardım beklemek",
-      "Arızayı raylar üzerinde onarmaya çalışmak",
+      "Araç raylar üzerindeyken arızayı kendi imkânlarıyla onarıp yola devam etmeye çalışmak",
       "Aracı kilitleyip uzaklaşmak"
     ],
     "dogru": 0,
@@ -2036,8 +2036,8 @@
     "siklar": [
       "Otoyoldaki araçlar kendisine yol vermek zorundadır.",
       "Hızlanma şeridinde durup beklemesi zorunludur.",
-      "Hızlanma şeridini kullanarak hızını ayarlamalı ve otoyoldaki araçlara ilk geçiş hakkını vermelidir.",
-      "Emniyet şeridinden ilerleyerek uygun yerde otoyola girmelidir."
+      "Hızlanma şeridinde hızını ayarlayıp otoyoldaki araçlara ilk geçiş hakkını vermelidir.",
+      "Emniyet şeridinde hızlandıktan sonra trafiğin boşaldığı ilk yerden otoyola girmelidir."
     ],
     "dogru": 2,
     "aciklama": "Otoyola giren sürücü hızlanma şeridinde hızını ayarlar ve otoyolda seyreden araçların geçiş hakkına uyar.",
@@ -2062,8 +2062,8 @@
     "konu": "trafik",
     "metin": "Otoyolda aracı arızalanan sürücü ne yapmalıdır?",
     "siklar": [
-      "Aracını en sağdaki emniyet şeridine (bankete) almalı ve gerekli uyarı önlemlerini almalıdır.",
-      "Aracını bulunduğu şeritte bırakıp yürüyerek yardım aramalıdır.",
+      "Aracını emniyet şeridine (bankete) alıp gerekli uyarı önlemlerini almalıdır.",
+      "Aracını bulunduğu şeritte dörtlü ışıkları yanar hâlde bırakıp yürüyerek yardım aramalıdır.",
       "Aracını orta refüje çekmelidir.",
       "Aracı geri geri sürerek önceki çıkışa gitmelidir."
     ],
@@ -2076,7 +2076,7 @@
     "konu": "trafik",
     "metin": "Otoyoldaki emniyet şeridi (banket) ile ilgili olarak hangisi doğrudur?",
     "siklar": [
-      "Trafik sıkıştığında herkesin kullanabileceği ek şerittir.",
+      "Trafik sıkıştığında bütün sürücülerin düşük hızla kullanabileceği ek bir şerittir.",
       "Arıza gibi zorunlu hâller dışında araç sürmek ve durmak için kullanılamaz.",
       "Dinlenmek ve telefonla konuşmak için ayrılmıştır.",
       "Ağır taşıtların seyir şerididir."
@@ -2090,10 +2090,10 @@
     "konu": "trafik",
     "metin": "Emniyet kemeri kullanımıyla ilgili olarak aşağıdakilerden hangisi doğrudur?",
     "siklar": [
-      "Yalnızca şehirlerarası yollarda zorunludur.",
+      "Yalnızca şehirlerarası yollarda ve otoyollarda zorunludur; şehir içinde isteğe bağlıdır.",
       "Yalnızca sürücü takmak zorundadır.",
       "Hava yastığı olan araçlarda gerekmez.",
-      "Kemer bulunan araçlarda sürücü ve tüm yolcular, yerleşim yeri içi ve dışında takmak zorundadır."
+      "Sürücü ve tüm yolcular, yerleşim yeri içinde de dışında da takmak zorundadır."
     ],
     "dogru": 3,
     "aciklama": "Emniyet kemeri bulunan araçlarda sürücü ve yolcuların, yolun türüne bakılmaksızın kemer takması zorunludur.",
@@ -2104,7 +2104,7 @@
     "konu": "trafik",
     "metin": "Küçük çocukların otomobilde taşınmasıyla ilgili olarak aşağıdakilerden hangisi doğrudur?",
     "siklar": [
-      "Yetişkinin kucağında taşınmaları en güvenli yoldur.",
+      "Arka koltukta, emniyet kemeri takan bir yetişkinin kucağında taşınmaları en güvenli yoldur.",
       "Ön koltukta kemersiz oturabilirler.",
       "Boy ve kilolarına uygun çocuk bağlama sistemi (çocuk koltuğu) içinde taşınmalıdırlar.",
       "Arka koltukta ayakta durabilirler."
@@ -2120,7 +2120,7 @@
     "siklar": [
       "Sürücü için koruma başlığı (kask) ve gözlük, yolcu için koruma başlığı",
       "Yalnızca sürücü için eldiven",
-      "Sürücü ve yolcu için yalnızca gözlük",
+      "Sürücü için yalnızca koruma gözlüğü, yolcu için ise koruma başlığı ve eldiven",
       "Yalnızca yolcu için koruma başlığı"
     ],
     "dogru": 0,
@@ -2132,7 +2132,7 @@
     "konu": "trafik",
     "metin": "Seyir hâlindeyken cep telefonu kullanımıyla ilgili olarak hangisi doğrudur?",
     "siklar": [
-      "Düşük hızda gidiliyorsa serbesttir.",
+      "Trafik yoğun değilse ve düşük hızda gidiliyorsa elde kullanmak serbesttir.",
       "Sürücülerin seyir hâlinde cep telefonunu elde kullanması yasaktır.",
       "Yalnızca otoyolda yasaktır.",
       "Yalnızca mesaj yazmak serbesttir."
@@ -2148,7 +2148,7 @@
     "siklar": [
       "Aracın fren mesafesini kısaltır.",
       "Yakıt tüketimini azaltır.",
-      "Aracın yol tutuşunu artırır.",
+      "Aracın virajlarda savrulmasını önleyerek yol tutuşunu belirgin biçimde artırır.",
       "Sürücü ve yolcuların öne savrulmasını ve araçtan fırlamasını önler."
     ],
     "dogru": 3,
@@ -2217,7 +2217,7 @@
     "metin": "Aracın motor yağını değiştiren bir kişi, çıkan atık yağı ne yapmalıdır?",
     "siklar": [
       "Toprağa dökmelidir.",
-      "Kanalizasyona boşaltmalıdır.",
+      "Bol su ile iyice seyrelttikten sonra kanalizasyon sistemine boşaltmalıdır.",
       "Yetkili atık toplama noktalarına veya servislere teslim etmelidir.",
       "Çöp kutusuna atmalıdır."
     ],
@@ -2247,7 +2247,7 @@
       "Araçların çevreye yaydığı zararlı gazların sınırlar içinde kalmasını sağlamak",
       "Aracın azami hızını belirlemek",
       "Lastiklerin durumunu kontrol etmek",
-      "Sürücünün sağlık durumunu belirlemek"
+      "Sürücünün egzoz gazından etkilenip etkilenmediğini sağlık açısından belirlemek"
     ],
     "dogru": 0,
     "aciklama": "Egzoz emisyon ölçümüyle araçların havayı kirleten gazları denetlenir ve sınır değerlerin aşılması önlenir.",

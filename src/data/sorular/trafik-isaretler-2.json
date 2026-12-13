@@ -50,7 +50,7 @@
     "metin": "Şekildeki işaretin bulunduğu yolda aşağıdakilerden hangisinin yapılması yasaktır?",
     "gorsel": "isaret-egim-inis.svg",
     "siklar": [
-      "Çıkışta kullanılan vitesle inmek",
+      "Yokuşa uygun küçük vitese takıp motor freniyle inmek",
       "Hızı azaltmak",
       "Vitesi boşa alarak veya motoru durdurarak inmek",
       "Takip mesafesini artırmak"
@@ -201,7 +201,7 @@
     "gorsel": "isaret-gecme-yasagi.svg",
     "siklar": [
       "Geçme yasağı sonu levhasının bulunduğu yerde",
-      "İlk kavşaktan 100 metre önce",
+      "İlk kavşağa yaklaşık 100 metre kala kendiliğinden",
       "Levhadan tam 1 kilometre sonra",
       "Öndeki araç yavaşladığında"
     ],
@@ -257,7 +257,7 @@
   {
     "id": "trf-618",
     "konu": "trafik",
-    "metin": "Şekildeki işaretin bulunduğu yerde yapılan bekleme, en az kaç dakikayı aştığında park etme sayılır?",
+    "metin": "Şekildeki işaretin bulunduğu yerde yapılan bekleme, kaç dakikayı aştığında park etme sayılır?",
     "gorsel": "isaret-park-yasak.svg",
     "siklar": [
       "1 dakika",
@@ -336,7 +336,7 @@
     "gorsel": "isaret-mecburi-bisiklet-yolu.svg",
     "siklar": [
       "Bu yolda seyredemez ve aracını park edemez",
-      "Bisiklet yoksa bu yolu kullanabilir",
+      "Bisiklet bulunmadığı sürece bu yolda seyredebilir",
       "Yalnızca sollama yaparken kullanabilir",
       "Kısa süreli park için kullanabilir"
     ],
@@ -410,7 +410,7 @@
     "metin": "Şekildeki ışık yanmasına rağmen sürücü hangi durumda kavşağa girmemelidir?",
     "gorsel": "isik-yesil.svg",
     "siklar": [
-      "Arkasındaki araç korna çalıyorsa",
+      "Arkasındaki araç sabırsızlanıp sürekli korna çalıyorsa",
       "Kavşakta kendisinden başka araç yoksa",
       "Düz gidecekse",
       "Kavşak içinde trafik tıkalıysa ve kavşakta kalacaksa"
@@ -546,7 +546,7 @@
     "gorsel": "kavsak-sola-donen-duz-giden.svg",
     "siklar": [
       "Sinyal verdiği için önce kendisi dönmelidir",
-      "2 numaralı aracı durdurmak için selektör yapmalıdır",
+      "2 numaralı aracı durdurmak için selektör yapıp dönüşünü hızla tamamlamalıdır",
       "Dönüşten vazgeçip geri gitmelidir",
       "Karşıdan gelen 2 numaralı aracın geçmesini bekleyip sonra dönmelidir"
     ],
@@ -637,7 +637,7 @@
     "siklar": [
       "Hızını azaltıp öndeki araçla arasındaki mesafeyi artırması",
       "Öndeki aracı yakından takip etmesi",
-      "Hızını artırarak kesimi çabuk geçmesi",
+      "Hızını artırıp gevşek zeminli kesimi bir an önce geride bırakması",
       "Ani fren yaparak durması"
     ],
     "dogru": 0,
@@ -786,7 +786,7 @@
     "gorsel": "isaret-yolda-calisma.svg",
     "siklar": [
       "Çalışma alanını en hızlı şekilde geçmelidir",
-      "Çalışanları korna ile uzaklaştırmalıdır",
+      "Korna çalarak çalışanları uzaklaştırmalı ve aynı hızla devam etmelidir",
       "Geçici işaretleri dikkate almamalıdır",
       "Hızını azaltmalı, çalışanlara ve geçici işaretlere dikkat etmelidir"
     ],
@@ -908,7 +908,7 @@
       "Azami hız saatte 50 kilometredir",
       "Öndeki taşıtı geçmek yasaktır",
       "Öndeki taşıt 50 metreden daha yakından takip edilemez",
-      "50 metre sonra yol trafiğe kapalıdır"
+      "50 metre ileride yol her iki yönden de trafiğe kapalıdır"
     ],
     "dogru": 2,
     "aciklama": "Arka arkaya iki taşıt ve mesafe değeri, öndeki taşıtın en az 50 metre geriden izlenmesi gerektiğini bildirir.",
@@ -1192,7 +1192,7 @@
     "siklar": [
       "Yol boşsa durmadan geçmelidir",
       "Yalnızca yavaşlaması yeterlidir",
-      "Yazının üzerinde durup beklemelidir",
+      "Yazının üzerine kadar ilerleyip orada durmalı, yol boşsa geçişini sürdürmelidir",
       "Çizgiyi geçmeden mutlaka durmalı, yolu kontrol ettikten sonra geçmelidir"
     ],
     "dogru": 3,
@@ -1251,7 +1251,7 @@
     "gorsel": "kavsak-itfaiye-tali-yol.svg",
     "siklar": [
       "1 numaralı araçta, çünkü ana yoldadır",
-      "1 numaralı araçta, çünkü düz gitmektedir",
+      "1 numaralı araçta, çünkü düz gitmektedir ve itfaiye aracı tali yoldadır",
       "2 numaralı araçta, çünkü geçiş üstünlüğüne sahiptir",
       "Kavşağa hangisi önce girerse ondadır"
     ],
@@ -1296,7 +1296,7 @@
     "gorsel": "kavsak-traktor-otomobil.svg",
     "siklar": [
       "1 numaralı araçta, çünkü traktör diğer motorlu araçlara yol verir",
-      "2 numaralı araçta, çünkü sağdan gelmektedir",
+      "2 numaralı araçta, çünkü 1 numaralı aracın sağından gelerek kavşağa yaklaşmaktadır",
       "2 numaralı araçta, çünkü daha ağırdır",
       "Kavşağa önce yaklaşan araçta"
     ],

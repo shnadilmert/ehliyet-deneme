@@ -53,3 +53,14 @@ test('SVG dosyaları dış kaynak içermez ve 5 KB’ı aşmaz', () => {
   });
   expect(kotu).toEqual([]);
 });
+
+test('doğru şık uzunluğundan tahmin edilemez: hiçbir dosyada %30’u aşmaz', () => {
+  const asan = readdirSync('src/data/sorular').flatMap(f => {
+    const sorular: Soru[] = JSON.parse(readFileSync(`src/data/sorular/${f}`, 'utf8'));
+    const n = sorular.filter(q =>
+      q.siklar.every((x, i) => i === q.dogru || x.length < q.siklar[q.dogru].length)).length;
+    const oran = Math.round((100 * n) / sorular.length);
+    return oran > 30 ? [`${f} %${oran}`] : [];
+  });
+  expect(asan).toEqual([]);
+});

@@ -4,7 +4,7 @@
     "konu": "motor",
     "metin": "İçten yanmalı bir motorun temel görevi aşağıdakilerden hangisidir?",
     "siklar": [
-      "Elektrik enerjisini depolamak",
+      "Yakıtın kimyasal enerjisini elektrik enerjisine dönüştürüp aküde depolamak",
       "Yakıtın yanmasıyla oluşan ısı enerjisini mekanik enerjiye çevirmek",
       "Tekerleklerin dönüş hızını azaltmak",
       "Egzoz gazlarını temizlemek"
@@ -60,9 +60,9 @@
     "konu": "motor",
     "metin": "Dizel motorlarda bulunan kızdırma (ısıtma) bujilerinin görevi nedir?",
     "siklar": [
-      "Egzoz gazlarını soğutmak",
+      "Egzoz gazlarını soğutarak motorun sıcak havalarda hararet yapmasını önlemek",
       "Aküyü şarj etmek",
-      "Soğuk havalarda yanma odasını ısıtarak motorun ilk çalışmasını kolaylaştırmak",
+      "Soğukta yanma odasını ısıtarak motorun ilk çalışmasını kolaylaştırmak",
       "Motor yağını süzmek"
     ],
     "dogru": 2,
@@ -118,7 +118,7 @@
     "siklar": [
       "Yakıtı silindire püskürtmek",
       "Piston ile silindir arasında sızdırmazlığı sağlamak",
-      "Soğutma suyunu dolaştırmak",
+      "Soğutma suyunu motor bloğu ile radyatör arasında dolaştırmak",
       "Supapları açıp kapatmak"
     ],
     "dogru": 1,
@@ -130,10 +130,10 @@
     "konu": "motor",
     "metin": "Yağ çubuğuna bakıldığında motor yağının sütlü kahve rengine dönüp köpüklendiği görülüyorsa bunun en olası nedeni hangisidir?",
     "siklar": [
-      "Hava filtresinin yeni değiştirilmiş olması",
+      "Hava filtresinin tıkanması yüzünden yağa yoğun miktarda toz karışması",
       "Akünün tam şarjlı olması",
       "Lastik basıncının yüksek olması",
-      "Silindir kapak contasının yanması sonucu yağa soğutma suyunun karışması"
+      "Silindir kapak contasının yanmasıyla yağa soğutma suyu karışması"
     ],
     "dogru": 3,
     "aciklama": "Silindir kapak contası yandığında soğutma suyu yağ kanallarına geçebilir; suyla karışan yağ açık renkli ve köpüklü görünür.",
@@ -159,7 +159,7 @@
     "metin": "Motor yağ seviyesi kontrol edilirken aşağıdakilerden hangisine dikkat edilmelidir?",
     "siklar": [
       "Araç yokuş yukarı park edilmiş olmalıdır",
-      "Motor yüksek devirde çalışıyor olmalıdır",
+      "Motor rölantide çalışırken ve yağ soğumadan ölçüm yapılmalıdır",
       "Araç düz zeminde ve motor durdurulmuş olmalıdır",
       "Araç hareket hâlinde olmalıdır"
     ],
@@ -187,7 +187,7 @@
     "metin": "Seyir hâlindeyken gösterge panelinde yağdanlık simgeli kırmızı ışık yanarsa sürücü ne yapmalıdır?",
     "siklar": [
       "Aracı güvenli bir yerde durdurup motoru hemen kapatmalıdır",
-      "Hızını artırarak en yakın şehre kadar devam etmelidir",
+      "Hızını artırmadan en yakın servise kadar sürmeye devam etmelidir",
       "Işık sönene kadar motor devrini yükseltmelidir",
       "Farları yakarak yola devam etmelidir"
     ],
@@ -270,7 +270,7 @@
     "konu": "motor",
     "metin": "Soğutma sisteminde termostatın görevi nedir?",
     "siklar": [
-      "Soğutma suyunu radyatöre pompalamak",
+      "Soğutma suyunu motor ile radyatör arasında sürekli ve basınçlı olarak dolaştırmak",
       "Motor yağının basıncını ayarlamak",
       "Motorun çalışma sıcaklığına çabuk ulaşmasını ve bu sıcaklıkta kalmasını sağlamak",
       "Kabin içine giren havayı süzmek"
@@ -284,7 +284,7 @@
     "konu": "motor",
     "metin": "Soğutma suyuna antifriz katılmasının temel amacı aşağıdakilerden hangisidir?",
     "siklar": [
-      "Yakıt tüketimini azaltmak",
+      "Soğutma suyunun ısı iletimini artırıp yakıt tüketimini azaltmak",
       "Soğuk havalarda suyun donmasını önlemek",
       "Motor yağını inceltmek",
       "Egzoz sesini azaltmak"
@@ -355,8 +355,8 @@
     "metin": "Soğutma sistemindeki fanın (vantilatörün) görevi nedir?",
     "siklar": [
       "Yakıtı depodan motora taşımak",
-      "Radyatör peteklerinden hava geçirerek suyun soğumasına yardımcı olmak",
-      "Egzoz gazlarını dışarı atmak",
+      "Radyatörden hava geçirerek suyun soğumasına yardımcı olmak",
+      "Egzoz manifoldunda biriken sıcak gazları aracın dışına atmak",
       "Aküye elektrik göndermek"
     ],
     "dogru": 1,
@@ -384,7 +384,7 @@
     "siklar": [
       "Egzoz gazlarını süzmek",
       "Motor yağını temizlemek",
-      "Yakıtın içindeki suyu ayırmak",
+      "Yakıtın içine karışmış olan su ve tortuyu motora gitmeden ayırmak",
       "Motora emilen havayı toz ve pisliklerden temizlemek"
     ],
     "dogru": 3,
@@ -452,7 +452,7 @@
     "konu": "motor",
     "metin": "Yakıt filtresinin görevi aşağıdakilerden hangisidir?",
     "siklar": [
-      "Yakıtın basıncını yükseltmek",
+      "Yakıtın basıncını yükseltip enjektörlere göndermek",
       "Yakıtı ısıtmak",
       "Yakıtı ateşlemek",
       "Yakıtın içindeki pislik ve suyu tutmak"
@@ -480,8 +480,8 @@
     "konu": "motor",
     "metin": "Egzoz sistemindeki katalitik konvertörün görevi nedir?",
     "siklar": [
-      "Egzoz gazlarındaki zararlı maddeleri daha az zararlı hâle dönüştürmek",
-      "Motorun gücünü artırmak",
+      "Egzozdaki zararlı maddeleri daha az zararlı hâle dönüştürmek",
+      "Egzoz gazlarının akış hızını yükselterek motorun çekiş gücünü artırmak",
       "Yakıt deposunu soğutmak",
       "Motor yağını filtrelemek"
     ],
@@ -508,7 +508,7 @@
     "konu": "motor",
     "metin": "Motoru çalışan bir araç kapalı garajda uzun süre bekletilmemelidir. Bunun temel nedeni hangisidir?",
     "siklar": [
-      "Akünün aşırı şarj olması",
+      "Rölantide çalışan motorun alternatörünün aküyü aşırı şarj etmesi",
       "Lastiklerin deforme olması",
       "Motor yağının donması",
       "Egzoz gazındaki karbonmonoksitin zehirlenmeye yol açması"
@@ -522,9 +522,9 @@
     "konu": "motor",
     "metin": "Araçta akünün görevi aşağıdakilerden hangisidir?",
     "siklar": [
-      "Motoru soğutmak",
+      "Motorda oluşan fazla ısıyı soğutma suyu yardımıyla dışarıya atmak",
       "Yakıtı püskürtmek",
-      "Elektrik enerjisini depolamak ve marş sırasında gerekli akımı sağlamak",
+      "Elektrik depolamak ve marş sırasında gerekli akımı sağlamak",
       "Egzoz gazlarını temizlemek"
     ],
     "dogru": 2,
@@ -579,7 +579,7 @@
     "metin": "Motor çalışır durumdayken yeniden marş yapılması hangi soruna yol açabilir?",
     "siklar": [
       "Lastiklerin aşınmasına",
-      "Fren hidroliğinin azalmasına",
+      "Fren hidroliğinin ısınıp kaynamasıyla frenlerin zayıflamasına",
       "Marş dişlisi ile volan dişlisinin zarar görmesine",
       "Soğutma suyunun donmasına"
     ],
@@ -593,7 +593,7 @@
     "metin": "Araçların elektrik devrelerinde sigorta kullanılmasının amacı nedir?",
     "siklar": [
       "Aşırı akım geçtiğinde devreyi keserek alıcıları ve kabloları korumak",
-      "Akünün daha hızlı şarj olmasını sağlamak",
+      "Alternatörden gelen akımı yükselterek akünün daha hızlı dolmasını sağlamak",
       "Farların daha parlak yanmasını sağlamak",
       "Motorun daha kolay çalışmasını sağlamak"
     ],
@@ -678,7 +678,7 @@
     "siklar": [
       "Her gece yolculuğunda",
       "Şehir içinde sürekli olarak",
-      "Karşıdan gelen sürücüyü uyarmak için",
+      "Karşıdan gelen sürücüyü uyarmak veya öndeki araçtan yol istemek için",
       "Sis, yoğun kar veya sağanak yağmur gibi görüşün azaldığı durumlarda"
     ],
     "dogru": 3,
@@ -718,7 +718,7 @@
     "konu": "motor",
     "metin": "Sinyal verildiğinde göstergedeki sinyal ışığı normalden çok daha hızlı yanıp sönüyorsa olası neden hangisidir?",
     "siklar": [
-      "Akünün aşırı şarj olması",
+      "Alternatörün aküyü gereğinden yüksek voltajla aşırı şarj etmesi",
       "O taraftaki sinyal ampullerinden birinin yanmış olması",
       "Fren hidroliğinin azalması",
       "Motor yağının eksilmesi"
@@ -732,7 +732,7 @@
     "konu": "motor",
     "metin": "Debriyajın (kavramanın) görevi aşağıdakilerden hangisidir?",
     "siklar": [
-      "Tekerleklerin kilitlenmesini önlemek",
+      "Ani frenlemelerde tekerleklerin kilitlenmesini ve aracın kaymasını önlemek",
       "Motoru soğutmak",
       "Aracın yönünü değiştirmek",
       "Motor ile vites kutusu arasındaki bağlantıyı kesmek ve yeniden sağlamak"
@@ -760,9 +760,9 @@
     "konu": "motor",
     "metin": "Vites kutusunun görevi nedir?",
     "siklar": [
-      "Motorun dönme hareketinin hızını ve çekiş gücünü yol ve yük durumuna göre değiştirmek",
+      "Yol ve yük durumuna göre aracın hızını ve çekiş gücünü değiştirmek",
       "Motor yağını soğutmak",
-      "Tekerleklerin yaylanmasını sağlamak",
+      "Bozuk yollarda tekerleklerden gelen darbeleri emerek gövdeye iletilmesini önlemek",
       "Yakıtı havayla karıştırmak"
     ],
     "dogru": 0,
@@ -900,10 +900,10 @@
     "konu": "motor",
     "metin": "ABS fren sisteminin sürücüye sağladığı temel yarar nedir?",
     "siklar": [
-      "Motor gücünü artırması",
+      "Frenleme sırasında motor devrini yükselterek aracın çekiş gücünü artırması",
       "Yakıt tüketimini yarıya indirmesi",
       "Lastiklerin hiç aşınmamasını sağlaması",
-      "Ani frenlemede tekerleklerin kilitlenmesini önleyerek direksiyon hâkimiyetini koruması"
+      "Tekerleklerin kilitlenmesini önleyip direksiyon hâkimiyetini koruması"
     ],
     "dogru": 3,
     "aciklama": "ABS, tekerlekler kilitlenmek üzereyken fren basıncını ayarlar; tekerlekler dönmeye devam ettiği için araç yönlendirilebilir kalır.",
@@ -944,7 +944,7 @@
     "siklar": [
       "Motor yağı azalır",
       "Fren balataları aşırı ısınır ve aşınır",
-      "Akü daha hızlı şarj olur",
+      "Alternatör zorlandığı için akü daha hızlı şarj olur",
       "Lastik basıncı artar"
     ],
     "dogru": 1,
@@ -970,7 +970,7 @@
     "konu": "motor",
     "metin": "Uzun ve dik bir inişte frenlerin aşırı ısınarak tutmaz hâle gelmemesi için sürücü ne yapmalıdır?",
     "siklar": [
-      "Vitesi boşa alıp sürekli frene basmalıdır",
+      "Debriyaj pedalına sürekli basarak aracı yalnızca frenle yavaşlatmalıdır",
       "Motoru durdurarak inmelidir",
       "Düşük viteste inerek motorun frenleme etkisinden yararlanmalıdır",
       "En yüksek vitese takıp gaz vermelidir"
@@ -985,7 +985,7 @@
     "metin": "Frene basıldığında tekerleklerden metalin metale sürtünmesi gibi bir ses geliyorsa bunun en olası nedeni hangisidir?",
     "siklar": [
       "Fren balatalarının bitmiş olması",
-      "Lastik basıncının düşük olması",
+      "Lastik basıncının düşük olması nedeniyle jantın zorlanması",
       "Motor yağının eskimesi",
       "Akünün zayıflaması"
     ],
@@ -999,8 +999,8 @@
     "metin": "Elektronik denge programının (ESP) görevi aşağıdakilerden hangisidir?",
     "siklar": [
       "Yakıt deposundaki yakıt miktarını ölçmek",
-      "Aracın savrulma eğilimini algılayıp gerekli tekerleklere fren uygulayarak dengeyi korumak",
-      "Farların yüksekliğini ayarlamak",
+      "Savrulmayı algılayıp ilgili tekerleklere fren uygulayarak aracı dengelemek",
+      "Aracın yük durumunu algılayıp farların aydınlatma yüksekliğini otomatik olarak ayarlamak",
       "Motoru otomatik olarak çalıştırmak"
     ],
     "dogru": 1,
@@ -1041,7 +1041,7 @@
     "metin": "Belirli hızlarda direksiyon simidinde titreme hissedilmesinin en olası nedeni hangisidir?",
     "siklar": [
       "Ön tekerleklerde balans ayarının bozuk olması",
-      "Motor yağının fazla olması",
+      "Motora gereğinden fazla miktarda yağ konulmuş olması",
       "Cam suyunun bitmesi",
       "Yakıt filtresinin kirlenmesi"
     ],
@@ -1057,7 +1057,7 @@
       "Motoru soğutmak",
       "Yayların salınımını sönümleyerek tekerleklerin yolla temasını sürdürmek",
       "Aracın hızını ölçmek",
-      "Egzoz gazlarını süzmek"
+      "Motordan gelen titreşimleri emerek egzoz sisteminin gürültüsünü azaltmak"
     ],
     "dogru": 1,
     "aciklama": "Amortisörler yayların aşırı salınım yapmasını engeller; böylece konfor ve yol tutuş artar, tekerlekler yerden kesilmez.",
@@ -1083,7 +1083,7 @@
     "metin": "Hava basıncı olması gerekenden düşük olan lastik için aşağıdakilerden hangisi doğrudur?",
     "siklar": [
       "Yakıt tüketimini azaltır",
-      "Yalnızca orta kısmından aşınır",
+      "Yalnızca sırtının orta kısmından aşınır, yakıt tüketimini de azaltır",
       "Yan kenarlarından (omuzlarından) aşınır ve yakıt tüketimini artırır",
       "Fren mesafesini kısaltır"
     ],
@@ -1139,8 +1139,8 @@
     "metin": "Kış lastikleri için aşağıdaki ifadelerden hangisi doğrudur?",
     "siklar": [
       "Yalnızca karlı yolda işe yarar, soğuk kuru yolda etkisizdir",
-      "Sıcak havalarda yaz lastiğinden daha uzun ömürlüdür",
-      "Düşük sıcaklıklarda sertleşmeyen hamuru ve özel diş yapısı sayesinde daha iyi yol tutuşu sağlar",
+      "Sıcak ve kuru asfaltta yaz lastiğine göre daha kısa fren mesafesi sağlar",
+      "Soğukta sertleşmeyen hamuru ve dişleriyle daha iyi yol tutuşu sağlar",
       "Diş derinliği önemli değildir"
     ],
     "dogru": 2,
@@ -1250,7 +1250,7 @@
     "konu": "motor",
     "metin": "Hava yastığı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
     "siklar": [
-      "Emniyet kemeri takılmasa da tek başına tam koruma sağlar",
+      "Emniyet kemeri takılı olmasa da sürücüyü tek başına yeterince korur",
       "Yalnızca araç dururken açılır",
       "Emniyet kemerinin yerini tutmaz, onunla birlikte koruma sağlar",
       "Her frenlemede açılır"
@@ -1335,7 +1335,7 @@
     "metin": "Aracın periyodik bakımları neye göre yaptırılmalıdır?",
     "siklar": [
       "Üreticinin bakım kitapçığında belirttiği kilometre veya süreye göre",
-      "Yalnızca araç arıza yaptığında",
+      "Yalnızca gösterge panelinde arıza uyarı ışığı yandığında veya araç yolda kaldığında",
       "Yalnızca araç satılmadan önce",
       "Yalnızca muayene tarihinden bir gün önce"
     ],
@@ -1349,9 +1349,9 @@
     "metin": "Krank milinin hareketini kam miline ileten triger kayışı için aşağıdakilerden hangisi doğrudur?",
     "siklar": [
       "Koptuğunda yalnızca klima çalışmaz",
-      "Hiçbir zaman değiştirilmesi gerekmez",
+      "Dayanıklı malzemeden yapıldığı için araç ömrü boyunca değiştirilmesi gerekmez",
       "Yalnızca dizel motorlarda bulunur",
-      "Üreticinin belirttiği aralıkta değiştirilmezse koparak motorda ağır hasara yol açabilir"
+      "Zamanında değiştirilmezse koparak motorda ağır hasara yol açabilir"
     ],
     "dogru": 3,
     "aciklama": "Triger kayışı supap zamanlamasını sağlar; koptuğunda pistonlar supaplara çarpabileceği için önerilen kilometrede mutlaka değiştirilmelidir.",

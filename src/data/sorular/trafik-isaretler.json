@@ -21,7 +21,7 @@
     "gorsel": "isaret-sola-tehlikeli-viraj.svg",
     "siklar": [
       "Hızını artırarak virajı bir an önce geçmesi",
-      "Sola dönüş yasak olduğu için düz devam etmesi",
+      "Sola dönüş yasak olduğu için yavaşlamadan düz devam etmesi",
       "Virajda öndeki aracı sollaması",
       "Hızını azaltıp viraja kendi şeridinden çıkmadan girmesi"
     ],
@@ -95,7 +95,7 @@
     "metin": "Şekildeki tehlike uyarı işareti sürücüye neyi bildirir?",
     "gorsel": "isaret-egim-cikis.svg",
     "siklar": [
-      "İleride tehlikeli bir iniş eğimi olduğunu",
+      "İleride tehlikeli bir iniş eğimi bulunduğunu",
       "Yolun her iki taraftan daraldığını",
       "İleride kasis bulunduğunu",
       "İleride tehlikeli bir çıkış eğimi olduğunu"
@@ -110,7 +110,7 @@
     "metin": "Şekildeki trafik işareti neyi bildirir?",
     "gorsel": "isaret-iki-taraftan-daralan-yol.svg",
     "siklar": [
-      "Yolun yalnızca sağdan daraldığını",
+      "Yolun yalnızca sağ taraftan daraldığını",
       "Yolun her iki taraftan daraldığını",
       "İki yönlü trafiğin başladığını",
       "Bölünmüş yolun sona erdiğini"
@@ -203,7 +203,7 @@
       "Korna çalarak hızını artırmalıdır",
       "Yalnızca okul saatlerinde kurallara uymalıdır",
       "Hızını azaltmalı, yola çıkabilecek çocuklar için durmaya hazır olmalıdır",
-      "Geçidi kullanan çocuklardan önce geçmeye çalışmalıdır"
+      "Korna çalarak uyarıp geçidi kullanan çocuklardan önce geçmeye çalışmalıdır"
     ],
     "dogru": 2,
     "aciklama": "İki çocuk figürlü üçgen levha okul geçidine yaklaşıldığını bildirir; sürücü yavaşlamalı ve öğrencilere yol vermelidir.",
@@ -248,7 +248,7 @@
       "Duraklamak ve park etmek yasaktır",
       "Dikkat (diğer işaretlerle belirtilmeyen bir tehlike)",
       "Yol trafiğe kapalıdır",
-      "İleride kontrollü kavşak vardır"
+      "İleride ışıklı işaretlerle yönetilen kontrollü bir kavşak vardır"
     ],
     "dogru": 1,
     "aciklama": "Ünlem işaretli üçgen levha, başka bir levhayla gösterilemeyen bir tehlikeye karşı sürücüyü uyarır.",
@@ -306,7 +306,7 @@
     "gorsel": "isaret-sagdan-ana-yola-giris.svg",
     "siklar": [
       "Yolun sağdan daralacağına",
-      "Sağa dönüşün yasak olduğuna",
+      "Ana yoldan sağdaki tali yola dönüşün yasak olduğuna",
       "Sağdan ana yola katılacak araçlar olabileceğine",
       "Sağ şeridin sona ereceğine"
     ],
@@ -335,7 +335,7 @@
     "metin": "Şekildeki trafik işaretinin anlamı nedir?",
     "gorsel": "isaret-kontrollu-demiryolu-gecidi.svg",
     "siklar": [
-      "Kontrolsüz demiryolu geçidi",
+      "Bariyeri bulunmayan kontrolsüz demiryolu geçidi",
       "Yolda çalışma var",
       "Taşıt trafiğine kapalı yol",
       "Kontrollü (bariyerli) demiryolu geçidi"
@@ -366,7 +366,7 @@
     "gorsel": "isaret-kontrolsuz-demiryolu-gecidi.svg",
     "siklar": [
       "Hızını artırarak geçidi çabucak geçmelidir",
-      "Yalnızca gece durmalı, gündüz durmadan geçmelidir",
+      "Yalnızca gece durup bakmalı, gündüz ise yavaşlayarak durmadan geçmelidir",
       "Korna çalıp yavaşlamadan geçmelidir",
       "Geçitten önce durmalı, tren gelmediğinden emin olduktan sonra geçmelidir"
     ],
@@ -427,7 +427,7 @@
     "siklar": [
       "Yavaşlamalı, ana yoldan gelen araçlara ilk geçiş hakkını vermelidir",
       "Hızını artırıp kavşağa ilk o girmelidir",
-      "Yol boş olsa bile motoru durdurup beklemelidir",
+      "Yol boş olsa bile her defasında motoru durdurup bir süre beklemelidir",
       "Yalnızca sağından gelen araçlara yol vermelidir"
     ],
     "dogru": 0,
@@ -440,7 +440,7 @@
     "metin": "Şekildeki işareti gören sürücü ne yapmalıdır?",
     "gorsel": "isaret-dur.svg",
     "siklar": [
-      "Yol boşsa durmadan, yavaşlayarak geçmelidir",
+      "Yolda yaklaşan araç görmüyorsa tam olarak durmadan, yavaşlayarak geçmelidir",
       "Yalnızca trafik polisi varsa durmalıdır",
       "Yol boş olsa bile mutlaka durmalı, yolu kontrol ettikten sonra geçmelidir",
       "Korna çalarak dikkatlice geçmelidir"
@@ -712,7 +712,7 @@
     "siklar": [
       "Yolun trafiğe kapalı olduğunu",
       "Park etmenin yasak olduğunu",
-      "Yalnızca geçme yasağının sona erdiğini",
+      "Yalnızca öndeki aracı geçme yasağının sona erdiğini",
       "Bütün yasaklama ve kısıtlamaların sona erdiğini"
     ],
     "dogru": 3,
@@ -740,7 +740,7 @@
     "metin": "Dar bir yol kesiminde şekildeki işareti gören sürücü için aşağıdakilerden hangisi doğrudur?",
     "gorsel": "isaret-karsidan-gelene-gore-oncelik.svg",
     "siklar": [
-      "Karşıdan gelen araca yol vermek zorundadır",
+      "Karşıdan gelen araca yol vermek, gerekirse durup beklemek zorundadır",
       "Bu yola girmesi yasaktır",
       "Yol tek yönlüdür, karşıdan araç gelmez",
       "Karşıdan gelen araca göre geçiş önceliğine sahiptir"
@@ -770,7 +770,7 @@
     "metin": "Şekildeki işaretin bulunduğu yerde sürücü aşağıdakilerden hangisini yapabilir?",
     "gorsel": "isaret-park-yasak.svg",
     "siklar": [
-      "Aracını kilitleyip alışverişe gitme",
+      "Aracını kilitleyip yakındaki dükkâna alışveriş yapmaya gitme",
       "Aracını gece boyunca bırakma",
       "Yolcu indirmek için kısa süreli duraklama",
       "Yarım saat araç içinde bekleme"
@@ -785,7 +785,7 @@
     "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
     "gorsel": "isaret-duraklama-park-yasak.svg",
     "siklar": [
-      "Yalnızca park etmenin yasak olduğunu",
+      "Yalnızca park etmenin yasak, duraklamanın serbest olduğunu",
       "Yolun trafiğe kapalı olduğunu",
       "Duraklamanın ve park etmenin yasak olduğunu",
       "Demiryolu geçidine yaklaşıldığını"
@@ -920,7 +920,7 @@
     "metin": "Şekildeki işaretin bulunduğu kavşakta sürücü nasıl hareket etmelidir?",
     "gorsel": "isaret-ada-etrafinda-donunuz.svg",
     "siklar": [
-      "Orta adanın solundan en kısa yoldan dönmelidir",
+      "Orta adanın solundan, ters yöne girerek en kısa yoldan dönmelidir",
       "Kavşakta U dönüşü yapmamalıdır",
       "Orta adanın etrafında okların gösterdiği yönde dönmelidir",
       "Kavşağa girmeden geri dönmelidir"
@@ -935,7 +935,7 @@
     "metin": "Şekildeki trafik işareti aşağıdakilerden hangisini bildirir?",
     "gorsel": "isaret-mecburi-yaya-yolu.svg",
     "siklar": [
-      "Yayaların giremeyeceği yolu",
+      "Yayaların girmesinin yasak olduğu, yalnızca taşıtlara ayrılan yolu",
       "Yalnızca yayaların kullanacağı mecburi yaya yolunu",
       "İleride yaya geçidi olduğunu",
       "Okul geçidini"
@@ -1160,7 +1160,7 @@
     "metin": "Şekildeki levhanın bulunduğu yolda seyreden sürücü için aşağıdakilerden hangisi doğrudur?",
     "gorsel": "isaret-ana-yol.svg",
     "siklar": [
-      "Her kavşakta durup sağından gelen araçlara yol vermelidir",
+      "Her kavşakta yavaşlayıp tali yoldan gelen araçlara ilk geçiş hakkını vermelidir",
       "Bu yolda öndeki aracı geçmesi yasaktır",
       "Kavşaklarda tali yoldan gelen araçlara göre ilk geçiş hakkına sahiptir",
       "Bu yolda park etmesi serbesttir"
@@ -1175,7 +1175,7 @@
     "metin": "Şekildeki trafik işaretini gören sürücü ne anlamalıdır?",
     "gorsel": "isaret-ana-yol-sonu.svg",
     "siklar": [
-      "Ana yola girdiğini",
+      "Tali yoldan çıkıp bir ana yola girmekte olduğunu",
       "Üzerinde bulunduğu ana yolun sona erdiğini",
       "Yolun trafiğe kapandığını",
       "Bütün yasaklamaların sona erdiğini"
@@ -1205,7 +1205,7 @@
     "metin": "Kavşağa yaklaşan sürücü, ışıklı işaret cihazında şekildeki ışığın yandığını görürse ne yapmalıdır?",
     "gorsel": "isik-kirmizi.svg",
     "siklar": [
-      "Yavaşlayarak dikkatle geçmelidir",
+      "Yol boş görünüyorsa yavaşlayarak dikkatle geçmelidir",
       "Durmalı ve yeşil ışık yanıncaya kadar beklemelidir",
       "Yol boşsa durmadan geçmelidir",
       "Hızını artırarak kavşağı boşaltmalıdır"
@@ -1295,7 +1295,7 @@
     "metin": "Şekildeki gibi kırmızı ışıkla birlikte sağı gösteren yeşil oklu ışık yanarken sağa dönecek sürücü ne yapmalıdır?",
     "gorsel": "isik-kirmizi-yesil-ok.svg",
     "siklar": [
-      "Kırmızı ışık sönene kadar kesinlikle beklemelidir",
+      "Kırmızı ışık sönüp tam yeşil yanana kadar sağa dönmeden yerinde beklemelidir",
       "Ok yönüne bakmadan düz devam edebilir",
       "Durmadan ve yavaşlamadan dönmelidir",
       "Yayalara ve geçiş hakkı olan araçlara engel olmadan ok yönünde dönebilir"

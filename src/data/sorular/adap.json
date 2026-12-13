@@ -19,7 +19,7 @@
     "metin": "Işık yeşile döndüğü hâlde öndeki aracın sürücüsü hareket etmekte birkaç saniye gecikmiştir. Arkasındaki sürücünün aşağıdaki davranışlarından hangisi trafik adabına uygundur?",
     "siklar": [
       "Araç hareket edene kadar kornaya kesintisiz basması",
-      "Selektör yapıp camı açarak öndeki sürücüye bağırması",
+      "Selektör yapıp camını açarak öndeki sürücüye dikkatsiz olduğunu bağırarak söylemesi",
       "Kısa bir süre sakince beklemesi, gerekirse kısa ve nazik bir uyarıda bulunması",
       "Ani bir manevrayla şerit değiştirip öndeki aracın önüne kırması"
     ],
@@ -102,7 +102,7 @@
     "konu": "adap",
     "metin": "Gece yolculuğunda karşı yönden gelen aracın uzun farları açık unutulmuştur. Trafik adabına sahip bir sürücü bu durumda nasıl davranır?",
     "siklar": [
-      "Misilleme olarak kendi uzun farlarını yakıp öyle seyreder",
+      "Karşıdakini uyarmak için kendi uzun farlarını yakıp araç geçene kadar öyle seyreder",
       "Kornaya basarak aracını karşıdaki araca doğru yaklaştırır",
       "Karşıdaki araç geçene kadar bütün ışıklarını söndürür",
       "Kendi farlarını kısada tutar, hızını azaltır ve yolun sağına bakarak seyreder"
@@ -144,7 +144,7 @@
     "konu": "adap",
     "metin": "Seyir hâlindeyken başka bir sürücünün davranışı yüzünden öfkelendiğini fark eden sürücünün yapması gereken en doğru davranış hangisidir?",
     "siklar": [
-      "Hızını artırarak o sürücüye yetişmeye çalışmak",
+      "O sürücüye yetişip yanından geçerken davranışının yanlış olduğunu sert bir dille anlatmak",
       "O sürücüyü takip edip aracını durdurmaya zorlamak",
       "Derin nefes alarak sakinleşmeye çalışmak, gerekirse uygun bir yerde durup mola vermek",
       "Camı açıp duygularını yüksek sesle dile getirmek"
@@ -159,7 +159,7 @@
     "metin": "Sıkışık trafikte arkadan sireni ve ışıklı uyarısı açık bir ambulans yaklaşmaktadır. Sürücülerin aşağıdaki davranışlarından hangisi doğrudur?",
     "siklar": [
       "Ambulansın açtığı boşluktan yararlanmak için hemen arkasına takılmak",
-      "\"Nasılsa başkaları yol verir\" diye düşünerek şeridinde beklemek",
+      "\"Nasılsa diğer sürücüler yol açar\" diye düşünerek kendi şeridinde aynı şekilde beklemeyi sürdürmek",
       "Hızlanarak ambulansın önünde gitmeye devam etmek",
       "Güvenli biçimde kenara yaklaşıp geçiş için koridor açmak ve ambulansın arkasına takılmamak"
     ],
@@ -173,8 +173,8 @@
     "metin": "Aşağıdaki sürücülerden hangisi \"trafik adamı\" olarak nitelendirilir?",
     "siklar": [
       "Yalnızca trafik polisi veya kamera gördüğünde kurallara uyan",
-      "Kuralları içselleştirerek uygulayan ve diğer yol kullanıcılarının haklarına saygı gösteren",
-      "Aracını çok iyi kullandığına güvenerek hız sınırlarını aşan",
+      "Kuralları içselleştiren ve diğer yol kullanıcılarının haklarına saygı gösteren",
+      "Aracını çok iyi kullandığına güvenip hız sınırlarını aşan ama kaza yapmamaya özen gösteren",
       "Varacağı yere erken ulaşmayı her şeyin üstünde tutan"
     ],
     "dogru": 1,
@@ -200,7 +200,7 @@
     "konu": "adap",
     "metin": "Yaya geçidinde, bastonla ağır ağır yürüyen yaşlı bir yaya karşıya geçmektedir. Geçide yaklaşan sürücünün hangi davranışı trafik adabına uygundur?",
     "siklar": [
-      "Acele etmesi için kısa aralıklarla korna çalması",
+      "Yayanın acele etmesi için kısa aralıklarla korna çalıp selektör yapması",
       "Aracını yavaş yavaş yayanın üzerine doğru sürmesi",
       "Aracını durdurup yaya karşıya geçene kadar sabırla beklemesi",
       "Yayanın arkasından dolanarak hızla geçmesi"
@@ -214,7 +214,7 @@
     "konu": "adap",
     "metin": "Yaya geçidi bulunmayan bir sokakta, beyaz bastonlu görme engelli bir yaya karşıya geçmeye çalışmaktadır. Yaklaşan sürücü nasıl davranmalıdır?",
     "siklar": [
-      "Geçit olmadığı için hızını değiştirmeden devam etmelidir",
+      "Yaya geçidi olmadığı için geçiş hakkını kullanıp yavaşlamadan devam etmelidir",
       "Kornaya basarak yayayı kaldırıma geri döndürmelidir",
       "Yayanın etrafından dolanıp en kısa sürede geçmelidir",
       "Aracını durdurup yayanın güvenle geçmesine imkân vermelidir"
@@ -287,7 +287,7 @@
       "İnatçılık",
       "Diğerkâmlık",
       "Kibir",
-      "Acelecilik"
+      "Kayıtsızlık"
     ],
     "dogru": 1,
     "aciklama": "Diğerkâmlık (özgecilik), kişinin karşılık beklemeden başkalarının iyiliğini kendi çıkarından önce düşünmesidir.",
@@ -424,7 +424,7 @@
     "konu": "adap",
     "metin": "Gece geç saatte yerleşim yeri içinde seyreden sürücünün aşağıdaki davranışlarından hangisi çevredekilere karşı saygısızlıktır?",
     "siklar": [
-      "Hızını yerleşim yeri sınırlarına uygun tutması",
+      "Hızını yerleşim yeri sınırlarına uygun şekilde sabit tutması",
       "Zorunlu olmadıkça korna kullanmaması",
       "Camları açık şekilde yüksek sesle müzik dinlemesi",
       "Yakını gösteren farlarla seyretmesi"
@@ -494,7 +494,7 @@
     "konu": "adap",
     "metin": "Kalabalık bir belediye otobüsünde, oturduğu koltuğu ayakta kalan hamile yolcuya veren kişinin davranışı aşağıdakilerden hangisiyle açıklanır?",
     "siklar": [
-      "Rekabet",
+      "Kayıtsızlık ve duyarsızlık",
       "Kayıtsızlık",
       "Bencillik",
       "Nezaket ve yardımseverlik"
@@ -537,7 +537,7 @@
     "metin": "Sinyal vermeden aniden şerit değiştirmeyi alışkanlık hâline getiren bir sürücü için aşağıdakilerden hangisi söylenebilir?",
     "siklar": [
       "Trafikte iletişim becerisi yüksektir",
-      "Diğer sürücülerle empati kurmaktadır",
+      "Diğer sürücülerle empati kurarak onların da işini kolaylaştırmaktadır",
       "Diğer yol kullanıcılarının güvenliğini ve hakkını önemsememektedir",
       "Sorumluluk bilinci gelişmiştir"
     ],
@@ -552,7 +552,7 @@
     "siklar": [
       "Hızını biraz azaltıp mesajı okumak",
       "Mesajı ilk kırmızı ışıkta beklerken yanıtlamak",
-      "Telefonu direksiyonun üzerine koyup ara ara bakmak",
+      "Telefonu göğüs hizasında tutup yola da bakarak mesajı ara ara okumak",
       "Uygun bir yerde aracını durdurup mesajla ondan sonra ilgilenmek"
     ],
     "dogru": 3,
@@ -564,7 +564,7 @@
     "konu": "adap",
     "metin": "Bir kutlamada alkol alan ve eve aracıyla dönmesi gereken kişinin hangi davranışı sorumluluk bilincine sahip olduğunu gösterir?",
     "siklar": [
-      "Yolun kısa olduğunu düşünerek aracını kendisinin kullanması",
+      "Yolun kısa ve tanıdık olduğunu düşünerek aracını yavaşça kendisinin kullanması",
       "Aracını kullanmayıp taksiyle veya alkol almamış bir yakınıyla dönmesi",
       "Denetim olmayan ara sokakları seçerek aracını kullanması",
       "Kahve içtikten sonra aracını kullanması"
@@ -592,7 +592,7 @@
     "konu": "adap",
     "metin": "Trafikte aceleci davranmanın önüne geçmek için alınabilecek en etkili önlem aşağıdakilerden hangisidir?",
     "siklar": [
-      "Sık sık şerit değiştirerek ilerlemek",
+      "Sık sık şerit değiştirerek daha hızlı akan şeritten ilerlemek",
       "Sarı ışıkta hızlanıp kavşağı geçmek",
       "Yolculuğu planlayıp yola yeterince erken çıkmak",
       "Takip mesafesini kısaltmak"
@@ -606,7 +606,7 @@
     "konu": "adap",
     "metin": "Otoyolda arkasındaki aracın çok yaklaşarak ve selektör yaparak kendisini sıkıştırdığını gören sürücü nasıl davranmalıdır?",
     "siklar": [
-      "Arkadaki sürücüyü cezalandırmak için aniden fren yapmalıdır",
+      "Arkadaki sürücüyü uyarmak ve uzaklaştırmak için aniden sert fren yapmalıdır",
       "Hızını iyice düşürerek inatla aynı şeritte kalmalıdır",
       "Hızını artırıp arkadaki araçla yarışa girmelidir",
       "İnatlaşmadan, uygun olduğunda güvenle sağ şeride geçip yol vermelidir"
@@ -679,7 +679,7 @@
       "Hayvanların kaçışması için uzun uzun korna çalmalıdır",
       "Hızını azaltmalı, hayvanları ürkütmeden ve gerekirse durarak geçmelidir",
       "Sürünün arasından hızını değiştirmeden geçmelidir",
-      "Motoru yüksek devirde çalıştırarak sürüyü dağıtmalıdır"
+      "Motorunu yüksek devirde çalıştırıp korna çalarak sürüyü yoldan uzaklaştırmalıdır"
     ],
     "dogru": 1,
     "aciklama": "Ürken hayvanlar beklenmedik şekilde yola fırlayabilir; yavaşlayıp sakin geçmek hem güvenliğin hem de canlılara saygının gereğidir.",
@@ -732,7 +732,7 @@
     "konu": "adap",
     "metin": "Ana yolda seyreden sürücü, tali yoldan gelen bir aracın durmadan kavşağa girdiğini fark etmiştir. Geçiş hakkı kendisinde olan sürücü nasıl davranmalıdır?",
     "siklar": [
-      "Hakkı kendisinde olduğu için hızını değiştirmeden devam etmelidir",
+      "Geçiş hakkı kendisinde olduğu için korna çalarak aynı hızla yoluna devam etmelidir",
       "Hakkı kendisinde olsa bile yavaşlayıp gerekirse durarak kazayı önlemelidir",
       "Kornaya basarak hızını artırmalıdır",
       "Diğer aracın yolunu kapatacak şekilde direksiyon kırmalıdır"
@@ -747,7 +747,7 @@
     "metin": "Gece yarısı, çevrede hiçbir aracın, yayanın, görevlinin ve kameranın bulunmadığı bir kavşakta kırmızı ışıkta durup yeşili bekleyen sürücü için aşağıdakilerden hangisi söylenebilir?",
     "siklar": [
       "Kuralları içselleştirmiştir, öz denetim sahibidir",
-      "Yalnızca ceza almamak için kurallara uymaktadır",
+      "Yalnızca ceza puanı almaktan çekindiği için kurallara uymaktadır",
       "Aceleci bir kişiliğe sahiptir",
       "Başkalarına gösteriş yapmaktadır"
     ],
@@ -805,7 +805,7 @@
       "Kendilerine yeşil ışık yanan sürücülerin ve yayaların",
       "Yalnızca aracında bulunan yolcuların",
       "Yalnızca kavşaktaki trafik görevlisinin",
-      "Hiç kimsenin; yalnızca kendisini riske atmıştır"
+      "Hiç kimsenin; yol boş görünüyorsa yalnızca kendisini riske atmıştır"
     ],
     "dogru": 0,
     "aciklama": "Yeşil ışık, o an geçiş hakkının kimde olduğunu gösterir; kırmızıda geçen sürücü bu hakkı çiğner ve onların canını tehlikeye atar.",
@@ -816,7 +816,7 @@
     "konu": "adap",
     "metin": "Otoyol çıkışında uzun bir araç kuyruğu oluşmuştur. Bir sürücü boş olan yan şeritten kuyruğun en başına kadar ilerleyip son anda araya girmiştir. Bu davranış için aşağıdakilerden hangisi söylenebilir?",
     "siklar": [
-      "Zamanı iyi kullanan örnek bir davranıştır",
+      "Boş şeridi değerlendirip zamanı iyi kullanan örnek bir davranıştır",
       "Trafik akışını hızlandıran bir davranıştır",
       "Sırasını bekleyen sürücülerin hakkını ihlal eden bir davranıştır",
       "Empati düzeyinin yüksek olduğunu gösteren bir davranıştır"
@@ -830,7 +830,7 @@
     "konu": "adap",
     "metin": "Yaya geçidinde yayalara yol vermek için duran sürücünün arkasındaki araç, hareket etmesi için ısrarla korna çalmaktadır. Öndeki sürücü ne yapmalıdır?",
     "siklar": [
-      "Baskıya dayanamayıp yayaların arasından geçmelidir",
+      "Arkadaki aracı daha fazla bekletmemek için yayaların arasından yavaşça geçmelidir",
       "Araçtan inip arkadaki sürücüyle tartışmalıdır",
       "Yayaları acele ettirmek için o da korna çalmalıdır",
       "Baskıya aldırmadan yayaların geçişini tamamlamasını beklemelidir"
@@ -846,7 +846,7 @@
     "siklar": [
       "Kişisel bir tercihtir, kimseyi ilgilendirmez",
       "Çevrede yaşayanların huzur ve dinlenme hakkını ihlal eder",
-      "Diğer sürücülerin dikkatini artırdığı için yararlıdır",
+      "Diğer yol kullanıcılarının aracı fark etmesini sağladığı için yararlıdır",
       "Aracın çevreye verdiği zararı azaltır"
     ],
     "dogru": 1,
@@ -886,8 +886,8 @@
     "konu": "adap",
     "metin": "Sürücü adaylarına verilen \"Trafik Adabı\" dersinin temel amacı aşağıdakilerden hangisidir?",
     "siklar": [
-      "Trafikte saygı, sabır ve sorumluluk gibi değerlere dayalı olumlu tutum ve davranışlar kazandırmak",
-      "Motor arızalarını giderme becerisi kazandırmak",
+      "Saygı, sabır ve sorumluluk gibi değerlere dayalı davranışlar kazandırmak",
+      "Seyir sırasında oluşabilecek motor arızalarını yol kenarında giderme becerisi kazandırmak",
       "İlk yardım uygulamalarını öğretmek",
       "Trafik cezalarının tutarlarını ezberletmek"
     ],

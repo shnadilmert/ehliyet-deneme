@@ -18,7 +18,7 @@
     "konu": "ilkyardim",
     "metin": "İlk yardım ile acil tedaviyi birbirinden ayıran temel özellik aşağıdakilerden hangisidir?",
     "siklar": [
-      "İlk yardımın yalnızca hastanede, acil tedavinin ise olay yerinde yapılması",
+      "İlk yardımın yalnızca hastanede doktorlar tarafından, acil tedavinin ise olay yerinde çevredeki kişilerce yapılması",
       "İlk yardımın ilaçsız ve eldeki malzemelerle, acil tedavinin ise sağlık personelince tıbbi yöntemlerle yapılması",
       "Acil tedavide hiçbir tıbbi araç gereç kullanılmaması",
       "İlk yardımın yalnızca doktorlar tarafından uygulanabilmesi"
@@ -33,7 +33,7 @@
     "metin": "Aşağıdakilerden hangisi ilk yardımın öncelikli amaçlarından biri değildir?",
     "siklar": [
       "İyileşmeyi kolaylaştırmak",
-      "Hasta veya yaralının durumunun kötüleşmesini önlemek",
+      "Hasta veya yaralının durumunun daha da kötüye gitmesini önlemeye çalışmak",
       "Hasta veya yaralının kesin tedavisini olay yerinde tamamlamak",
       "Yaşamsal fonksiyonların sürdürülmesini sağlamak"
     ],
@@ -63,7 +63,7 @@
       "Yaralıyı en yakın hastaneye götürmek",
       "Olay yerinde yeni tehlikeleri önlemek için güvenlik önlemleri almak",
       "Yaralının üzerini battaniye ile örtmek",
-      "Olayı telefonla sağlık kuruluşuna bildirmek"
+      "Olayı telefonla en yakın sağlık kuruluşuna eksiksiz biçimde bildirmek"
     ],
     "dogru": 1,
     "aciklama": "Koruma, kaza sonrası oluşabilecek ikinci bir kazayı ve yeni tehlikeleri önlemek için olay yerinin güvenliğini sağlamaktır.",
@@ -88,7 +88,7 @@
     "konu": "ilkyardim",
     "metin": "112 arandığında aşağıdakilerden hangisinin yapılması yanlıştır?",
     "siklar": [
-      "Olayı kısaca söyleyip karşı tarafın sorularını beklemeden telefonu kapatmak",
+      "Soruları beklemeden telefonu hemen kapatmak",
       "Yaralı sayısını ve yaralıların durumunu bildirmek",
       "Sakin olmak ve sorulara net cevap vermek",
       "Olay yerinin adresini bilinen noktalarla tarif etmek"
@@ -188,7 +188,7 @@
     "siklar": [
       "Yaralıların eşyalarını toplamak",
       "Kendisinin ve çevredekilerin can güvenliğini sağlamak",
-      "Yaralıları hemen araçtan dışarı çıkarmak",
+      "Yaralıları vakit kaybetmeden araçtan dışarı çıkarıp uzaklaştırmak",
       "Kazanın nasıl olduğunu araştırmak"
     ],
     "dogru": 1,
@@ -201,8 +201,8 @@
     "metin": "Kaza yerinde ilk yardımcının aşağıdakilerden hangisini yapması yanlıştır?",
     "siklar": [
       "Olay yerini görünür biçimde işaretlemesi",
-      "Yaralıların hepsini hemen kucaklayıp yol kenarına taşıması",
-      "Meraklı kişileri olay yerinden uzaklaştırması",
+      "Yaralıları hemen kucaklayıp yol kenarına taşıması",
+      "Meraklı kişileri olay yerinden uzak tutmaya çalışması",
       "Kazaya karışan aracın kontağını kapatması"
     ],
     "dogru": 1,
@@ -273,7 +273,7 @@
       "Bilinci kapalı olan",
       "Solunum güçlüğü çeken",
       "Bacağında sıyrık ve hafif ezik olan",
-      "Şiddetli dış kanaması olan"
+      "Kolunda şiddetli atardamar kanaması olan"
     ],
     "dogru": 2,
     "aciklama": "Hayati tehlikesi bulunmayan hafif yaralılar, ağır yaralılardan sonra sevk edilir.",
@@ -287,7 +287,7 @@
       "Ayağa kaldırılıp yürütülmeye çalışılır",
       "Yüzüne soğuk su dökülür",
       "Omuzlarına hafifçe dokunup yüksek sesle \"İyi misiniz?\" diye sorulur",
-      "Ağzına su verilerek yutup yutmadığına bakılır"
+      "Yutup yutamadığını anlamak için ağzına bir miktar su verilerek beklenir"
     ],
     "dogru": 2,
     "aciklama": "Bilinç, omuzlara hafifçe dokunup seslenerek kontrol edilir; tepki vermiyorsa bilinci kapalı kabul edilir.",
@@ -452,9 +452,9 @@
     "konu": "ilkyardim",
     "metin": "Aşağıdakilerden hangisi kazazedenin ikinci değerlendirmesi kapsamında yapılır?",
     "siklar": [
-      "Solunumun 10 saniye kontrol edilmesi",
+      "Solunumun Bak - Dinle - Hisset ile kontrol edilmesi",
       "Kalp masajına başlanması",
-      "Baştan aşağı kontrol edilerek yara, kırık ve kanama aranması",
+      "Baştan ayağa yara, kırık ve kanama aranması",
       "Hava yolunun açılması"
     ],
     "dogru": 2,
@@ -538,7 +538,7 @@
     "siklar": [
       "Karın boşluğunun üzerine",
       "Göğüs kemiğinin alt yarısına, göğsün ortasına",
-      "Sol köprücük kemiğinin üzerine",
+      "Sol meme başının altına, kalbin tam üzerine denk gelen bölgeye",
       "Boynun ön yüzüne"
     ],
     "dogru": 1,
@@ -565,7 +565,7 @@
     "metin": "Yetişkine dış kalp masajı yaparken ilk yardımcının kolları nasıl olmalıdır?",
     "siklar": [
       "Dirsekler bükülü ve gevşek",
-      "Bir kol gergin, diğeri yaralının alnında",
+      "Bir kol gergin, diğer el yaralının alnında olacak şekilde",
       "Dirsekler bükülmeden, kollar gergin ve göğse dik",
       "Kollar göğse yatay konumda"
     ],
@@ -621,7 +621,7 @@
     "metin": "Yetişkine ağızdan ağza yapay solunum yapılırken kazazedenin burnu neden kapatılır?",
     "siklar": [
       "Kazazedenin bilincini açmak için",
-      "Mideye hava gitmesini sağlamak için",
+      "Verilen havanın akciğerler yerine mideye gitmesini sağlamak için",
       "Verilen havanın burundan dışarı kaçmasını önlemek için",
       "Burun kanamasını önlemek için"
     ],
@@ -648,10 +648,10 @@
     "konu": "ilkyardim",
     "metin": "Temel yaşam desteğine başlayan ilk yardımcı uygulamayı ne zamana kadar sürdürmelidir?",
     "siklar": [
-      "Kazazedenin yakınları gelene kadar",
+      "Kazazedenin yakınları olay yerine gelip onu teslim alana kadar",
       "En fazla 2 dakika boyunca",
       "İlk 30 bası tamamlanana kadar",
-      "Kazazede normal solumaya başlayana veya sağlık ekibi gelene kadar"
+      "Normal solunum dönene veya sağlık ekibi gelene kadar"
     ],
     "dogru": 3,
     "aciklama": "Temel yaşam desteği; yaşam belirtileri geri dönene, sağlık ekibi devralana ya da ilk yardımcı tükenene kadar kesintisiz sürdürülür.",
@@ -665,7 +665,7 @@
       "Ayakları 30 cm yükseltilmelidir",
       "30 kalp masajı ile temel yaşam desteğine başlanmalıdır",
       "Ağzından su verilmelidir",
-      "Koma pozisyonuna getirilmelidir"
+      "Koma pozisyonuna getirilip sağlık ekibi gelene kadar beklenmelidir"
     ],
     "dogru": 1,
     "aciklama": "Solunumu olmayan bilinçsiz kişiye vakit kaybetmeden 30 kalp masajı - 2 yapay solunum döngüsüyle temel yaşam desteği uygulanır.",
@@ -788,7 +788,7 @@
     "konu": "ilkyardim",
     "metin": "Heimlich manevrası uygulanırken kazazedenin bilinci kapanır ve solunumu durursa ne yapılmalıdır?",
     "siklar": [
-      "Koma pozisyonuna getirilip beklenmelidir",
+      "Koma pozisyonuna getirilip solunumun kendiliğinden dönmesi beklenmelidir",
       "Karına basıya ayakta devam edilmelidir",
       "Ağzına su dökülmelidir",
       "Yere yatırılıp temel yaşam desteğine başlanmalıdır"
@@ -845,7 +845,7 @@
     "metin": "Dış kanamalarda ilk yardım olarak öncelikle aşağıdakilerden hangisi yapılır?",
     "siklar": [
       "Yara sıcak suyla yıkanır",
-      "Hemen turnike uygulanır",
+      "Kanayan bölgenin hemen üstüne vakit kaybetmeden turnike uygulanır",
       "Yara üzerine temiz bir bezle doğrudan baskı uygulanır",
       "Yaraya pamuk yapıştırılır"
     ],
@@ -902,7 +902,7 @@
     "siklar": [
       "Burun kanamasında",
       "Baştaki yüzeysel kesikte",
-      "Kılcal damar kanamasında",
+      "Kendiliğinden durabilen sızıntı tarzındaki kılcal damar kanamasında",
       "Uzuv kopması ile birlikte durdurulamayan kanamada"
     ],
     "dogru": 3,
@@ -958,8 +958,8 @@
     "siklar": [
       "Sıcak suyla dolu bir kaba konularak",
       "Açıkta, bir gazete kâğıdına sarılarak",
-      "Temiz, su geçirmez bir torbaya konup bu torba buzlu su bulunan ikinci bir torbaya yerleştirilerek",
-      "Doğrudan buz kalıplarının arasına gömülerek"
+      "Su geçirmez temiz bir torbaya konup buzlu su dolu ikinci bir torbaya yerleştirilerek",
+      "Herhangi bir torbaya veya beze sarılmadan, doğrudan buz kalıplarının arasına gömülerek"
     ],
     "dogru": 2,
     "aciklama": "Kopan parça buzla doğrudan temas etmemelidir; su geçirmez torbaya konur, bu torba buzlu suda taşınır ve yaralıyla aynı araçla sevk edilir.",
@@ -1069,7 +1069,7 @@
     "metin": "Şok pozisyonu aşağıdakilerden hangisidir?",
     "siklar": [
       "Sırtüstü yatırıp bacakları yaklaşık 30 cm yukarı kaldırmak",
-      "Yüzüstü yatırıp başı yana çevirmek",
+      "Yüzüstü yatırıp başı yana çevirerek kolları başın üzerine doğru uzatmak",
       "Yan yatırıp dizleri karna çekmek",
       "Oturtup başı öne eğmek"
     ],
@@ -1083,8 +1083,8 @@
     "metin": "Şok pozisyonunda bacakların yukarı kaldırılmasının amacı nedir?",
     "siklar": [
       "Vücut ısısını düşürmek",
-      "Bacaklardaki kırığın kaynamasını sağlamak",
-      "Beyin ve kalp gibi hayati organlara giden kan miktarını artırmak",
+      "Bacaklardaki olası kırığın daha kolay kaynamasını sağlamak",
+      "Hayati organlara giden kan miktarını artırmak",
       "Yaralının rahat uyumasını sağlamak"
     ],
     "dogru": 2,
@@ -1166,7 +1166,7 @@
     "konu": "ilkyardim",
     "metin": "Başının döndüğünü ve bayılacağını söyleyen kişiye nasıl ilk yardım uygulanır?",
     "siklar": [
-      "Sıcak bir ortama alınıp üzeri kalın örtülür",
+      "Sıcak bir ortama alınıp ayakları sarkıtılarak üzeri kalınca örtülür",
       "Sırtüstü yatırılıp ayakları 30 cm kadar yükseltilir",
       "Yüzüne tokat atılır",
       "Ayakta tutulup yürütülür"
@@ -1194,7 +1194,7 @@
     "konu": "ilkyardim",
     "metin": "Sara (epilepsi) krizi geçiren kişiye yapılan aşağıdaki uygulamalardan hangisi doğrudur?",
     "siklar": [
-      "Kasılmalarını engellemek için kollarını ve bacaklarını sıkıca tutmak",
+      "Kasılmaları durdurmak için üzerine abanıp kollarını ve bacaklarını sıkıca tutmak",
       "Kendine gelmesi için soğan veya kolonya koklatmak",
       "Kilitlenen çenesini açmak için ağzına kaşık sokmak",
       "Başını çarpmaması için çevresindeki sert ve kesici cisimleri uzaklaştırmak"
@@ -1279,7 +1279,7 @@
     "metin": "Vücuda saplanmış bıçak, cam gibi yabancı cisimlere nasıl müdahale edilir?",
     "siklar": [
       "Cisim daha derine itilir",
-      "Cisim sağa sola oynatılarak gevşetilir",
+      "Cisim sağa sola hafifçe oynatılarak gevşetilir ve yavaşça çekilip çıkarılır",
       "Cisim çıkarılmaz, çevresi sargı beziyle desteklenerek sabitlenir",
       "Cisim hemen çekilip çıkarılır"
     ],
@@ -1322,7 +1322,7 @@
     "siklar": [
       "Organlar içeri sokulmaz, üzeri temiz ve nemli bir bezle örtülür",
       "Organların üzeri kuru pamukla kapatılır",
-      "Organlar elle yerine yerleştirilir",
+      "Organlar temiz bir bezle tutularak nazikçe karın boşluğuna geri yerleştirilir",
       "Yaralıya bol su içirilir"
     ],
     "dogru": 0,
@@ -1376,7 +1376,7 @@
     "konu": "ilkyardim",
     "metin": "Kaza geçiren ve bilinci açık olan motosiklet sürücüsünün kaskı ile ilgili doğru davranış hangisidir?",
     "siklar": [
-      "Kask sağa sola çevrilerek gevşetilir",
+      "Kask, boyun hareket ettirilerek sağa sola çevrilip yavaşça çıkarılır",
       "Solunumu engelleyen bir durum yoksa kask çıkarılmaz",
       "Kaskın içine su dökülür",
       "Kask hızlıca çekilerek hemen çıkarılır"
@@ -1391,8 +1391,8 @@
     "metin": "Paslı bir çivi ayağına batan kişi için aşağıdakilerden hangisi önerilir?",
     "siklar": [
       "Yaraya tentürdiyot sürüp evde beklemesi",
-      "Yaranın üzerine sıcak su torbası koyması",
-      "Tetanos aşısı yönünden değerlendirilmek üzere sağlık kuruluşuna başvurması",
+      "Yaranın üzerine sıcak su torbası koyup şişmesini beklemesi",
+      "Tetanos yönünden sağlık kuruluşuna başvurması",
       "Yarayı toprakla kapatması"
     ],
     "dogru": 2,
@@ -1505,7 +1505,7 @@
       "Yaralının sıcak tutulması",
       "Kırık kemik uçlarının çekilerek yerine oturtulmaya çalışılması",
       "Kırık bölgenin hareketsiz hâle getirilmesi",
-      "Açık kırıkta yaranın temiz bir bezle kapatılması"
+      "Açık kırıkta yaranın üzerinin temiz bir bezle kapatılıp korunması"
     ],
     "dogru": 1,
     "aciklama": "Kırığı düzeltmeye çalışmak damar ve sinirleri yaralayabilir; kırık, bulunduğu şekilde tespit edilir.",
@@ -1518,8 +1518,8 @@
     "siklar": [
       "Ekleme sıcak su torbası konur",
       "Eklem ovularak hareket ettirilir",
-      "Eklem bulunduğu şekilde tespit edilip yaralı sağlık kuruluşuna sevk edilir",
-      "Eklem çekilerek yerine oturtulur"
+      "Eklem bulunduğu şekilde tespit edilip yaralı sevk edilir",
+      "Eklem yavaşça çekilip döndürülerek yerine oturtulmaya çalışılır"
     ],
     "dogru": 2,
     "aciklama": "Çıkık yerine oturtulmaya çalışılmaz; bulunduğu pozisyonda sabitlenir, çünkü yanlış müdahale damar ve sinirlere zarar verir.",
@@ -1615,7 +1615,7 @@
     "metin": "Sıcak su dökülmesi sonucu elinde yanık oluşan kişiye ilk olarak ne yapılmalıdır?",
     "siklar": [
       "Yanık bölge pamukla sıkıca sarılmalıdır",
-      "Yanık bölgeye yoğurt veya salça sürülmelidir",
+      "Yanık bölgeye serinletmesi için yoğurt veya salça sürülmelidir",
       "Yanık bölge akan temiz su altında tutulmalıdır",
       "Yanık bölgeye diş macunu sürülmelidir"
     ],
@@ -1629,7 +1629,7 @@
     "metin": "Yanık nedeniyle deride oluşan içi su dolu kabarcıklar için doğru davranış hangisidir?",
     "siklar": [
       "Üzerine tuz dökülmelidir",
-      "İğneyle patlatılıp suyu boşaltılmalıdır",
+      "Steril bir iğneyle patlatılıp içindeki sıvı tamamen boşaltılmalıdır",
       "Üzeri kesilerek alınmalıdır",
       "Patlatılmamalı, üzeri temiz ve nemli bir bezle örtülmelidir"
     ],
@@ -1825,7 +1825,7 @@
     "metin": "Kedi veya köpek tarafından ısırılan kişinin yarasına ilk olarak ne yapılmalıdır?",
     "siklar": [
       "Yara hemen dikilmelidir",
-      "Yara sıkıca sarılıp birkaç gün açılmamalıdır",
+      "Yara sıkıca sarılıp hiç yıkanmadan birkaç gün kapalı tutulmalıdır",
       "Yara sabun ve bol suyla en az 5 dakika yıkanmalıdır",
       "Yaraya kül basılmalıdır"
     ],
@@ -1840,7 +1840,7 @@
     "siklar": [
       "Sokulan bölge sertçe ovulur",
       "Sokulan bölgeye sıcak su dökülür",
-      "Sokulan bölge kesilip kanatılır",
+      "Zehrin akması için sokulan bölge kesilip kanatılır",
       "Sokulan bölgeye soğuk uygulama yapılır"
     ],
     "dogru": 3,
@@ -2022,7 +2022,7 @@
     "siklar": [
       "Koltuğu yatırılıp ayakları yükseltilir",
       "Araç içinde koma pozisyonu verilir",
-      "Ambulans gelene kadar araç içinde bekletilir",
+      "Boynu sabitlenip ambulans gelene kadar araç içinde oturur durumda bekletilir",
       "Rentek manevrasıyla araçtan çıkarılıp temel yaşam desteğine başlanır"
     ],
     "dogru": 3,
