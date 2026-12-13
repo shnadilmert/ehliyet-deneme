@@ -31,18 +31,6 @@ test('şık seçilince onDegis yeni cevapla çağrılır', () => {
   expect(yeni.cevaplar.slice(1)).toEqual(Array(49).fill(null));
   expect(yeni).not.toBe(deneme);
 });
-test('deneme sırasında doğru/yanlış bilgisi ve açıklama gösterilmez', () => {
-  const d = denemeOlustur(banka, 0);
-  kur({ ...d, cevaplar: d.cevaplar.map((c, i) => (i === 0 ? 0 : c)) });
-  expect(screen.queryByText(/Doğru cevap|Yanlış|Açıklama/)).toBeNull();
-});
-test('seçili şıkka tekrar basınca cevap silinir', () => {
-  const d = denemeOlustur(banka, 0);
-  const { onDegis } = kur({ ...d, cevaplar: d.cevaplar.map((c, i) => (i === 0 ? 2 : c)) });
-  expect((sik('C') as HTMLInputElement).checked).toBe(true);
-  fireEvent.click(sik('C'));
-  expect(onDegis.mock.calls[0][0].cevaplar[0]).toBeNull();
-});
 test('Sonraki ve Önceki sorular arasında gezdirir', () => {
   kur();
   fireEvent.click(screen.getByRole('button', { name: /Sonraki/ }));
@@ -56,13 +44,6 @@ test('ilk soruda Önceki, son soruda Sonraki devre dışıdır', () => {
   fireEvent.click(screen.getByRole('button', { name: /^Soru 50/ }));
   expect(screen.getByText('Soru 50/50')).toBeTruthy();
   expect((screen.getByRole('button', { name: /Sonraki/ }) as HTMLButtonElement).disabled).toBe(true);
-});
-test('gezgin cevaplanmış ve boş soruyu adıyla ayırt eder', () => {
-  const d = denemeOlustur(banka, 0);
-  kur({ ...d, cevaplar: d.cevaplar.map((c, i) => (i === 2 ? 0 : c)) });
-  const gezgin = screen.getByRole('navigation', { name: 'Soru gezgini' });
-  expect(within(gezgin).getByRole('button', { name: 'Soru 3, cevaplandı' })).toBeTruthy();
-  expect(within(gezgin).getByRole('button', { name: 'Soru 4, boş' })).toBeTruthy();
 });
 test('Sınavı Bitir boş soru sayısını söyler; "Devam et" bitirmez', () => {
   const d = denemeOlustur(banka, 0);
@@ -132,14 +113,6 @@ test('soru değişince odak yeni soruya taşınır', () => {
   fireEvent.click(screen.getByRole('button', { name: /^Soru 17/ }));
   expect(document.activeElement).toBe(screen.getByRole('region', { name: 'Soru 17' }));
 });
-test('seçili şık ve cevaplanmış gezgin hücresi renkten bağımsız işaret taşır', () => {
-  const d = denemeOlustur(banka, 0);
-  kur({ ...d, cevaplar: d.cevaplar.map((c, i) => (i === 0 ? 2 : c)) });
-  expect(sik('C').closest('label')!.textContent).toContain('✓');
-  expect(sik('A').closest('label')!.textContent).not.toContain('✓');
-  expect(screen.getByRole('button', { name: 'Soru 1, cevaplandı' }).textContent).toContain('✓');
-  expect(screen.getByRole('button', { name: 'Soru 2, boş' }).textContent).not.toContain('✓');
-});
 test('son 5 dakikada süre göstergesi yazıyla da uyarır', () => {
   kur(denemeOlustur(banka, 0), () => 2_500_000);
   expect(screen.getByRole('timer').textContent).toContain('Son 5 dk');
@@ -155,4 +128,52 @@ test('ilerleme çubuğu cevaplanan soru sayısını bildirir', () => {
   const cubuk = screen.getByRole('progressbar', { name: 'Cevaplanan soru' });
   expect(cubuk.getAttribute('aria-valuenow')).toBe('7');
   expect(cubuk.getAttribute('aria-valuemax')).toBe('50');
+});
+
+const cevapli = (cevaplar: Record<number, 0 | 1 | 2 | 3>) => {
+  const d = denemeOlustur(banka, 0);
+  return { ...d, cevaplar: d.cevaplar.map((c, i) => (i in cevaplar ? cevaplar[i] : c)) };
+};
+const sikSatiri = (harf: string) => sik(harf).closest('label')!;
+
+test('cevaplanmamış soruda doğru cevap ve açıklama görünmez', () => {
+  kur();
+  expect(screen.queryByText(/Doğru cevap|Senin cevabın|Açıklama/)).toBeNull();
+});
+test('doğru cevap verilince şık doğru olarak işaretlenir ve açıklama görünür', () => {
+  const { deneme } = kur(cevapli({ 0: 1 }));
+  expect(sikSatiri('B').textContent).toContain('✓ Doğru cevap');
+  expect(sikSatiri('B').className).toContain('dogru');
+  expect(screen.queryByText(/Senin cevabın/)).toBeNull();
+  expect(screen.getByText(new RegExp(`Açıklama ${deneme.soruIdleri[0]}`))).toBeTruthy();
+});
+test('yanlış cevap verilince seçilen şık yanlış, doğru şık doğru olarak gösterilir', () => {
+  kur(cevapli({ 0: 3 }));
+  expect(sikSatiri('D').textContent).toContain('✗ Senin cevabın');
+  expect(sikSatiri('D').className).toContain('yanlis');
+  expect(sikSatiri('B').textContent).toContain('✓ Doğru cevap');
+  expect(sikSatiri('B').className).toContain('dogru');
+  expect(sikSatiri('A').className).not.toMatch(/dogru|yanlis/);
+});
+test('cevaplanan soru kilitlenir; başka şık seçilemez', () => {
+  const { onDegis } = kur(cevapli({ 0: 3 }));
+  expect((sik('A') as HTMLInputElement).disabled).toBe(true);
+  fireEvent.click(sik('A'));
+  fireEvent.click(sik('D'));
+  expect(onDegis).not.toHaveBeenCalled();
+  expect(screen.queryByRole('button', { name: 'Cevabı sil' })).toBeNull();
+});
+test('üstteki sayaç doğru, yanlış ve boş sayılarını gösterir', () => {
+  kur(cevapli({ 0: 1, 1: 1, 2: 0 }));
+  const sayac = screen.getByRole('list', { name: 'Durum' });
+  expect(sayac.textContent).toMatch(/Doğru\s*2/);
+  expect(sayac.textContent).toMatch(/Yanlış\s*1/);
+  expect(sayac.textContent).toMatch(/Boş\s*47/);
+});
+test('gezgin doğru, yanlış ve boş soruyu adıyla ve işaretiyle ayırt eder', () => {
+  kur(cevapli({ 0: 1, 2: 0 }));
+  const gezgin = screen.getByRole('navigation', { name: 'Soru gezgini' });
+  expect(within(gezgin).getByRole('button', { name: 'Soru 1, doğru' }).textContent).toContain('✓');
+  expect(within(gezgin).getByRole('button', { name: 'Soru 3, yanlış' }).textContent).toContain('✗');
+  expect(within(gezgin).getByRole('button', { name: 'Soru 2, boş' }).textContent).not.toMatch(/[✓✗]/);
 });

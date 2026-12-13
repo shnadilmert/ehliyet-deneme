@@ -52,7 +52,11 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
   const cevap = deneme.cevaplar[sira];
   const kalan = kalanSaniye(deneme, an);
   const sureAz = kalan <= SON_DAKIKALAR_SN;
-  const bosSayisi = deneme.cevaplar.filter(c => c === null).length;
+  const cevaplandi = cevap !== null;
+  const durumlar = deneme.cevaplar.map((c, i) =>
+    c === null ? 'bos' : harita.get(deneme.soruIdleri[i])?.dogru === c ? 'dogru' : 'yanlis');
+  const say = (d: string) => durumlar.filter(x => x === d).length;
+  const bosSayisi = say('bos');
 
   const cevapla = (yeni: Cevap) =>
     onDegis({ ...deneme, cevaplar: deneme.cevaplar.map((c, i) => (i === sira ? yeni : c)) });
@@ -66,6 +70,11 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
           <span aria-hidden="true">⏱ </span>{sureyiBicimle(kalan)}
         </span>
       </header>
+      <ul className="sayac" aria-label="Durum">
+        <li className="dogru"><span aria-hidden="true">✓ </span>Doğru <strong>{say('dogru')}</strong></li>
+        <li className="yanlis"><span aria-hidden="true">✗ </span>Yanlış <strong>{say('yanlis')}</strong></li>
+        <li className="bos">Boş <strong>{bosSayisi}</strong></li>
+      </ul>
       <div
         className="yol"
         role="progressbar"
@@ -85,24 +94,32 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
             <p className="soru-metni">{soru.metin}</p>
             {soru.gorsel && <img className="soru-gorseli" src={`gorseller/${soru.gorsel}`} alt="Soru görseli" />}
             <div className="siklar" role="radiogroup" aria-label="Şıklar">
-              {soru.siklar.map((metin, i) => (
-                <label key={i} className={`sik ${cevap === i ? 'secili' : ''}`}>
-                  <input
-                    type="radio"
-                    name={`soru-${sira}`}
-                    checked={cevap === i}
-                    onChange={() => {}}
-                    onClick={() => cevapla(cevap === i ? null : (i as Cevap))}
-                  />
-                  <span className="sik-harf">{HARFLER[i]}</span>{' '}
-                  <span className="sik-metin">{metin}</span>
-                  {cevap === i && <span className="sik-secildi" aria-hidden="true">✓</span>}
-                </label>
-              ))}
+              {soru.siklar.map((metin, i) => {
+                // Cevap verilince soru kilitlenir; doğru şık ve (yanlışsa) seçilen şık işaretlenir.
+                const dogruSik = cevaplandi && i === soru.dogru;
+                const yanlisSik = cevaplandi && i === cevap && i !== soru.dogru;
+                return (
+                  <label
+                    key={i}
+                    className={`sik ${cevaplandi ? 'kilitli' : ''} ${dogruSik ? 'dogru' : ''} ${yanlisSik ? 'yanlis' : ''}`}
+                  >
+                    <input
+                      type="radio"
+                      name={`soru-${sira}`}
+                      checked={cevap === i}
+                      disabled={cevaplandi}
+                      onChange={() => {}}
+                      onClick={() => { if (!cevaplandi) cevapla(i as Cevap); }}
+                    />
+                    <span className="sik-harf">{HARFLER[i]}</span>{' '}
+                    <span className="sik-metin">{metin}</span>
+                    {dogruSik && <span className="isaret">✓ Doğru cevap{cevap === i ? ' (senin seçimin)' : ''}</span>}
+                    {yanlisSik && <span className="isaret">✗ Senin cevabın</span>}
+                  </label>
+                );
+              })}
             </div>
-            {cevap !== null && (
-              <button type="button" className="baglanti" onClick={() => cevapla(null)}>Cevabı sil</button>
-            )}
+            {cevaplandi && <p className="aciklama"><strong>Açıklama:</strong> {soru.aciklama}</p>}
           </>
         ) : (
           <p className="soru-metni">Bu soru artık mevcut değil. Sonraki soruya geçebilirsin.</p>
@@ -119,22 +136,22 @@ export function DenemeEkrani({ deneme, harita, onDegis, onBitir, simdi = Date.no
       </div>
 
       <nav className="gezgin" aria-label="Soru gezgini">
-        {deneme.cevaplar.map((c, i) => (
+        {durumlar.map((d, i) => (
           <button
             key={i}
             type="button"
-            className={`gezgin-no ${c !== null ? 'dolu' : ''}`}
-            aria-label={`Soru ${i + 1}, ${c !== null ? 'cevaplandı' : 'boş'}`}
+            className={`gezgin-no ${d}`}
+            aria-label={`Soru ${i + 1}, ${d === 'dogru' ? 'doğru' : d === 'yanlis' ? 'yanlış' : 'boş'}`}
             aria-current={i === sira ? 'true' : undefined}
             onClick={() => setSira(i)}
           >
             {i + 1}
-            {c !== null && <span className="gezgin-tik" aria-hidden="true">✓</span>}
+            {d !== 'bos' && <span className="gezgin-tik" aria-hidden="true">{d === 'dogru' ? '✓' : '✗'}</span>}
           </button>
         ))}
       </nav>
       <p className="gezgin-aciklama" aria-hidden="true">
-        <span className="ornek dolu">✓</span> cevaplandı <span className="ornek" /> boş
+        <span className="ornek dogru">✓</span> doğru <span className="ornek yanlis">✗</span> yanlış <span className="ornek" /> boş
         <span className="gezgin-sayim">{SORU_SAYISI - bosSayisi} / {SORU_SAYISI} cevaplandı</span>
       </p>
 

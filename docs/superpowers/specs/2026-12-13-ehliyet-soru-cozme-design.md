@@ -73,8 +73,10 @@ D/Y/B sayıları. Geçmiş boşsa kısa bir boş durum metni. "Geçmişi temizle
 │ [Sınavı Bitir]                  │
 └─────────────────────────────────┘
 ```
-- Gerçek sınav gibi: cevap verince doğru/yanlış GÖSTERİLMEZ; sonuç sonda.
-- Cevap değiştirilebilir, boş bırakılabilir, sorular arasında serbest gezilir.
+- (2026-12-13 kullanıcı kararıyla değişti) Cevap verilince anında gösterilir: doğru şık
+  yeşil, yanlış seçilen şık kırmızı, açıklama görünür; cevaplanan soru kilitlenir.
+  Üstte doğru / yanlış / boş sayacı durur.
+- Soru boş bırakılabilir, sorular arasında serbest gezilir; verilen cevap değiştirilemez.
 - Soru gezgininde cevaplanan / boş / bulunulan soru ayırt edilir.
 - "Sınavı Bitir" onay sorar (kaç boş soru kaldığını söyler). Süre bitince
   otomatik biter.
@@ -87,6 +89,8 @@ kullanılan süre, konu bazında "doğru / toplam" tablosu, altında soru soru
 inceleme: her soruda verilen cevap, doğru cevap (renk + ikon ile, yalnızca
 renge dayanmadan) ve kısa açıklama. "Yalnızca yanlışlar ve boşlar" filtresi.
 "Yeni Deneme" ve "Ana Ekran" düğmeleri.
+(2026-12-13 kullanıcı kararı: incelemede yalnızca çözülen sorular listelenir; boş
+bırakılanlar yalnızca sayıyla bildirilir, filtre "Yalnızca yanlışlar" olur.)
 
 ## Kurallar
 

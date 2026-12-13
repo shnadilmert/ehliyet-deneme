@@ -15,9 +15,11 @@ const HARFLER = ['A', 'B', 'C', 'D'] as const;
 export function SonucEkrani({ kayit, harita, onYeniDeneme, onAnaEkran }: Props) {
   const [yalnizHatalar, setYalnizHatalar] = useState(false);
 
-  const sorular = kayit.soruIdleri
+  // İncelemede yalnızca çözülen (cevap verilen) sorular yer alır.
+  const cozulenler = kayit.soruIdleri
     .map((id, i) => ({ no: i + 1, soru: harita.get(id), cevap: kayit.cevaplar[i] ?? null }))
-    .filter(({ soru, cevap }) => !yalnizHatalar || !soru || cevap !== soru.dogru);
+    .filter(({ cevap }) => cevap !== null);
+  const sorular = cozulenler.filter(({ soru, cevap }) => !yalnizHatalar || !soru || cevap !== soru.dogru);
 
   return (
     <main className="sonuc">
@@ -59,14 +61,21 @@ export function SonucEkrani({ kayit, harita, onYeniDeneme, onAnaEkran }: Props) 
 
       <section>
         <div className="inceleme-ust">
-          <h2>Soruların incelemesi</h2>
-          <label className="onay-kutusu">
-            <input type="checkbox" checked={yalnizHatalar} onChange={e => setYalnizHatalar(e.target.checked)} />
-            Yalnızca yanlışlar ve boşlar
-          </label>
+          <h2>Çözdüğün sorular</h2>
+          {cozulenler.length > 0 && (
+            <label className="onay-kutusu">
+              <input type="checkbox" checked={yalnizHatalar} onChange={e => setYalnizHatalar(e.target.checked)} />
+              Yalnızca yanlışlar
+            </label>
+          )}
         </div>
-        {sorular.length === 0 && <p className="soluk">Yanlış ya da boş soru yok.</p>}
-        <ol className="inceleme" aria-label="Soru incelemesi">
+        {cozulenler.length === 0 && <p className="bos-durum">Hiç soru çözmedin.</p>}
+        {cozulenler.length > 0 && kayit.bos > 0 && (
+          <p className="soluk inceleme-notu">{kayit.bos} soruyu boş bıraktın; aşağıda yalnızca çözdüğün sorular var.</p>
+        )}
+        {cozulenler.length > 0 && sorular.length === 0 && <p className="soluk inceleme-notu">Yanlış cevabın yok.</p>}
+        {sorular.length > 0 && (
+        <ol className="inceleme" aria-label="Çözdüğün sorular">
           {sorular.map(({ no, soru, cevap }) => (
             <li key={no} className="kart inceleme-soru">
               <h3>
@@ -93,13 +102,13 @@ export function SonucEkrani({ kayit, harita, onYeniDeneme, onAnaEkran }: Props) 
                       );
                     })}
                   </ul>
-                  {cevap === null && <p className="bos-notu">— Boş bırakıldı</p>}
                   <p className="aciklama"><strong>Açıklama:</strong> {soru.aciklama}</p>
                 </>
               )}
             </li>
           ))}
         </ol>
+        )}
       </section>
     </main>
   );

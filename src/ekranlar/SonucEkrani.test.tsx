@@ -50,23 +50,6 @@ test('yanlış soruda senin cevabın, doğru cevap ve açıklama görünür', ()
   expect(within(madde).getByText(/Doğru cevap/).closest('li')!.textContent).toContain(`${k.soruIdleri[0]} B`);
   expect(madde.textContent).toContain(`Açıklama ${k.soruIdleri[0]}`);
 });
-test('boş soruda "Boş bırakıldı" görünür', () => {
-  ciz(kayit(49, 0));
-  expect(screen.getAllByText(/Boş bırakıldı/)).toHaveLength(1);
-});
-test('filtre yalnızca yanlış ve boş soruları bırakır', () => {
-  ciz(kayit(40, 6));
-  const inceleme = () => within(screen.getByRole('list', { name: 'Soru incelemesi' })).getAllByRole('heading');
-  expect(inceleme()).toHaveLength(50);
-  fireEvent.click(screen.getByRole('checkbox', { name: 'Yalnızca yanlışlar ve boşlar' }));
-  expect(inceleme()).toHaveLength(10);
-  expect(inceleme()[0].textContent).toContain('41');
-});
-test('hepsi doğruyken filtre açılınca bilgi metni çıkar', () => {
-  ciz(kayit(50, 0));
-  fireEvent.click(screen.getByRole('checkbox', { name: 'Yalnızca yanlışlar ve boşlar' }));
-  expect(screen.getByText('Yanlış ya da boş soru yok.')).toBeTruthy();
-});
 test('bankada olmayan soru "Soru artık mevcut değil" gösterir', () => {
   const k = kayit(5, 0);
   const eksik = new Map(harita);
@@ -82,4 +65,36 @@ test('Yeni Deneme ve Ana Ekran düğmeleri geri çağrıları tetikler', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Ana Ekran' }));
   expect(onYeniDeneme).toHaveBeenCalledTimes(1);
   expect(onAnaEkran).toHaveBeenCalledTimes(1);
+});
+
+const incelenenler = () => within(screen.getByRole('list', { name: 'Çözdüğün sorular' })).getAllByRole('heading');
+
+test('incelemede yalnızca çözülen sorular listelenir; boş bırakılanlar sayıyla bildirilir', () => {
+  ciz(kayit(3, 2));
+  expect(incelenenler()).toHaveLength(5);
+  expect(screen.getByText('45 soruyu boş bıraktın; aşağıda yalnızca çözdüğün sorular var.')).toBeTruthy();
+  expect(screen.queryByText(/Boş bırakıldı/)).toBeNull();
+});
+test('boş soru yokken boş bırakma notu görünmez', () => {
+  ciz(kayit(48, 2));
+  expect(incelenenler()).toHaveLength(50);
+  expect(screen.queryByText(/boş bıraktın/)).toBeNull();
+});
+test('hiç soru çözülmemişse bunu söyler ve liste göstermez', () => {
+  ciz(kayit(0, 0));
+  expect(screen.getByText('Hiç soru çözmedin.')).toBeTruthy();
+  expect(screen.queryByRole('list', { name: 'Çözdüğün sorular' })).toBeNull();
+  expect(screen.queryByRole('checkbox')).toBeNull();
+});
+test('"Yalnızca yanlışlar" filtresi doğru cevapları gizler', () => {
+  ciz(kayit(40, 6));
+  expect(incelenenler()).toHaveLength(46);
+  fireEvent.click(screen.getByRole('checkbox', { name: 'Yalnızca yanlışlar' }));
+  expect(incelenenler()).toHaveLength(6);
+  expect(incelenenler()[0].textContent).toContain('41');
+});
+test('yanlış yokken filtre açılınca bilgi metni çıkar', () => {
+  ciz(kayit(50, 0));
+  fireEvent.click(screen.getByRole('checkbox', { name: 'Yalnızca yanlışlar' }));
+  expect(screen.getByText('Yanlış cevabın yok.')).toBeTruthy();
 });

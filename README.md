@@ -66,8 +66,10 @@ gibi hataları yakalar.
 | Araç Tekniği | 9 |
 | Trafik Adabı | 6 |
 
-Her soru 2 puan, yanlış doğruyu götürmez. Deneme sırasında doğru cevap
-gösterilmez; sonuç ve açıklamalar deneme bitince görünür. Yarım kalan deneme
+Her soru 2 puan, yanlış doğruyu götürmez. Cevap verilince doğru şık yeşil,
+yanlış seçilen şık kırmızı gösterilir ve açıklama çıkar; cevaplanan soru
+değiştirilemez. Üstte doğru / yanlış / boş sayacı durur. Deneme bitince sonuç
+ekranında yalnızca çözülen sorular listelenir. Yarım kalan deneme
 sayfa kapatılsa da kaldığı yerden sürer (süre işlemeye devam eder).
 
 Arayüz varsayılan olarak açık (beyaz) temadadır; sağ üstteki düğmeyle koyu tema
